@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.Basic
-import Lib.Adelic.QuotientMeasure.Basic
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.Adelic.Adeles.Basic
+public import Lib.Adelic.QuotientMeasure.Basic
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # The additive character, Haar measures and the rational lattice in the adeles

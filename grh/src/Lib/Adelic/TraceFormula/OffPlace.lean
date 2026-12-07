@@ -1,6 +1,10 @@
-import Lib.Adelic.TraceFormula.TestFunction
-import Lib.Shimura.HeckeTower.HeckeData
-import Lib.Weil.Unramified.SplitHecke
+module
+
+public import Lib.Adelic.TraceFormula.TestFunction
+public import Lib.Shimura.HeckeTower.HeckeData
+public import Lib.Weil.Unramified.SplitHecke
+
+@[expose] public section
 
 /-!
 # Test functions with a deeper level at an auxiliary place

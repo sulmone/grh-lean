@@ -1,5 +1,9 @@
-import Lib.Adelic.QuotientMeasure.UnfoldingInStages
-import New.Spanning.Unfolding.AmplitudeSums
+module
+
+public import Lib.Adelic.QuotientMeasure.UnfoldingInStages
+public import New.Spanning.Unfolding.AmplitudeSums
+
+@[expose] public section
 
 /-!
 # Residue lifts, lattice charts and common flag vectors: which filling terms contribute
@@ -574,6 +578,7 @@ lemma integral_besselKernel_eq_zero_of_not_charsAgree {γ : S.G E} (side : FullO
   exact integral_quotMeasure_eq_zero_of_twist volume (fun g hg ↦ h_inv ⟨g, hg⟩)
     continuous_besselKernel (by simp [unipotentChar]) (mt eq_of_inv_mul_eq_one h_ne) h_twist
 
+set_option synthInstance.maxHeartbeats 100000 in
 /-- Let `E` contain a primitive root of unity of order `5040`, let the filling data satisfy the
 standing hypotheses `S.IsAdmissible`, and let `T` be a set of rational elements that is stable under
 multiplication by the unipotent group `besselU` on both sides. Suppose that no `γ` in `T` has
@@ -608,7 +613,9 @@ lemma amplitudeSum_eq_zero_of_not_charsAgree [HasPrimitiveRoot5040 E]
       ∑' u : S.classUnipotent c × S.classUnipotent c',
         wt (u.1 * γ * u.2⁻¹) (S.ratToInf u.1 * y) = 1 := by
     let x : S.G E ⧸ S.classUnipotent c' := γ
-    have coe_mul (u : S.classUnipotent c) : (↑(u * γ) : S.G E ⧸ S.classUnipotent c') = u • x := rfl
+    have coe_mul (u : S.classUnipotent c) :
+        (((u : S.G E) * γ : S.G E) : S.G E ⧸ S.classUnipotent c') =
+          (u • x : S.G E ⧸ S.classUnipotent c') := rfl
     calc _ = ∑' u : S.classUnipotent c, reps.indicator 1 (u • x) * φ (u • x)
            (S.ratToInf u * y) := by
           simp [wt, tsum_classCutoff_eq_one, coe_mul, ENNReal.tsum_prod', ENNReal.tsum_mul_right]

@@ -1,5 +1,9 @@
-import Lib.Cohomology.Hodge.Site
-import Lib.PadicComparison.Descent.AlmostDescent
+module
+
+public import Lib.Cohomology.Hodge.Site
+public import Lib.PadicComparison.Descent.AlmostDescent
+
+@[expose] public section
 
 /-!
 # Vanishing of Hodge cohomology with supports below the depth, and Zariski descent

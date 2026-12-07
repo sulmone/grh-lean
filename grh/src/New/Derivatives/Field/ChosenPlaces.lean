@@ -1,4 +1,8 @@
-import New.Reduction.Data.Magnitudes
+module
+
+public import New.Reduction.Data.Magnitudes
+
+@[expose] public section
 
 /-!
 # Chosen places, characters of given weight, finiteness of pairs and sizes of the different

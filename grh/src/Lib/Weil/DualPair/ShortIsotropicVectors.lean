@@ -1,5 +1,9 @@
-import Lib.Adelic.Reduction.FirstMinimumShortBases
-import Lib.Weil.DualPair.Defs
+module
+
+public import Lib.Adelic.Reduction.FirstMinimumShortBases
+public import Lib.Weil.DualPair.Defs
+
+@[expose] public section
 
 /-!
 # Short isotropic vectors and means of theta functionals over isotropic subspaces

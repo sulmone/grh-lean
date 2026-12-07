@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
-import New.Appendix.DiscreteSeries.OneMinor
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
+public import New.Appendix.DiscreteSeries.OneMinor
+
+@[expose] public section
 
 /-!
 # The Gaussian shape of the coefficient

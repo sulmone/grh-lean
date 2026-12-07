@@ -1,5 +1,9 @@
-import Lib.General.Geometry.LineBundles
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.General.Geometry.LineBundles
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # Abelian schemes: base change, finite kernels and constant functions

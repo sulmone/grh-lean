@@ -1,5 +1,9 @@
-import New.Congruences.FirstOrder.RibetLemma
-import New.Congruences.FirstOrder.TraceRelations
+module
+
+public import New.Congruences.FirstOrder.RibetLemma
+public import New.Congruences.FirstOrder.TraceRelations
+
+@[expose] public section
 
 /-!
 # Ribet's element for conjugate self-dual representations

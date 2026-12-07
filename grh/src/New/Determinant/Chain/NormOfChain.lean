@@ -1,5 +1,9 @@
-import New.Determinant.Chain.ChainNorms
-import New.Spanning.Multiplicities.EqualMultiplicities
+module
+
+public import New.Determinant.Chain.ChainNorms
+public import New.Spanning.Multiplicities.EqualMultiplicities
+
+@[expose] public section
 
 /-!
 # The volume of ι on the target forms as a product of volumes of theta lifts

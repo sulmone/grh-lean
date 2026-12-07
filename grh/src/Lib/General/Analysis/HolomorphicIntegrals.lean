@@ -1,7 +1,11 @@
-import Lib.General.Analysis.GaussianIntegral
-import Lib.General.Groups.CongruenceSubgroups
-import Lib.General.Measure.HaarNormalisation
-import Lib.General.Topology
+module
+
+public import Lib.General.Analysis.GaussianIntegral
+public import Lib.General.Groups.CongruenceSubgroups
+public import Lib.General.Measure.HaarNormalisation
+public import Lib.General.Topology
+
+@[expose] public section
 
 /-!
 # Strong operator integrals, analyticity of parameter integrals, and Hua's integral bound
@@ -231,14 +235,30 @@ lemma isAnalyticFamily_of_continuousAt_of_differentiableAt [R1Space K] {f : E �
     let param (θ : ℝ) : sphere (e p).1 r :=
       ⟨circleMap (e p).1 r θ, circleMap_mem_sphere (e p).1 hr.le θ⟩
     let ν : Measure (sphere (e p).1 r) := (volume.restrict (.Icc 0 (2 * π))).map param
+    let μ : AbstractMeasure (sphere (e p).1 r) ℂ ℂ := strongIntegral ν (evalCLM ℂ)
     let avg : C(K × sphere (e p).1 r, ℂ) →L[ℂ] C(K, ℂ) :=
-      contractSndCLM (strongIntegral ν (evalCLM ℂ))
+      ⟨AbstractMeasure.contractSnd μ, by
+        refine continuous_of_continuous_uncurry _ ?_
+        have hfun : Function.uncurry (fun (f : C(K × sphere (e p).1 r, ℂ)) (k : K) ↦
+            AbstractMeasure.contractSnd μ f k) =
+            fun q : C(K × sphere (e p).1 r, ℂ) × K ↦ μ (q.1.curry q.2) := by
+          funext ⟨f, k⟩
+          exact μ.contractSnd_apply f k
+        change Continuous (Function.uncurry (fun (f : C(K × sphere (e p).1 r, ℂ)) (k : K) ↦
+            AbstractMeasure.contractSnd μ f k))
+        rw [hfun]
+        refine μ.continuous.comp ?_
+        apply continuous_of_continuous_uncurry
+        rw [← (Homeomorph.prodAssoc C(K × sphere (e p).1 r, ℂ) K (sphere (e p).1 r)).symm.comp_continuous_iff']
+        exact ContinuousEval.continuous_eval⟩
     refine ⟨fun y : E ↦ avg (Ring.inverse (u (e y).1) * H (e y).2),
       (avg.analyticAt _).comp h_integrand, ?_⟩
     filter_upwards [e.continuousAt
       (prod_mem_nhds (ball_mem_nhds (e p).1 hr) (hH_eq.and (closedBall_mem_nhds (e p).2 hr)))] with
       y ⟨hw, hH, hx⟩
     ext k
+    change AbstractMeasure.contractSnd μ (Ring.inverse (u (e y).1) * H (e y).2) k = f y k
+    rw [AbstractMeasure.contractSnd_apply]
     change strongIntegral ν (evalCLM ℂ) ((Ring.inverse (u (e y).1) * H (e y).2).curry k) = f y k
     rw [strongIntegral_eval, integral_map (by fun_prop) (by fun_prop)]
     -- What remains is Cauchy's integral formula for `z ↦ f (e.symm (z, (e y).2)) k` at `(e y).1`.

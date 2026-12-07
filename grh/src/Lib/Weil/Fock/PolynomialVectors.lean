@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Theta.FockDualPair
-import Lib.General.LinearAlgebra.MatricesNearIdentity
-import Lib.Weil.Fock.WeightedNorms
+module
+
+public import Lib.DiscreteSeries.Theta.FockDualPair
+public import Lib.General.LinearAlgebra.MatricesNearIdentity
+public import Lib.Weil.Fock.WeightedNorms
+
+@[expose] public section
 
 /-!
 # Polynomial vectors in Fock space: inner product, density and Weil derivative

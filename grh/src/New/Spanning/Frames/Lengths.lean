@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Bruhat.FloorGroups
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorGroups
+
+@[expose] public section
 
 /-!
 # Sizes, lengths and balanced frames

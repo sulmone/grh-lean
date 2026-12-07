@@ -1,4 +1,8 @@
-import Lib.Cohomology.SmoothBaseChange
+module
+
+public import Lib.Cohomology.SmoothBaseChange
+
+@[expose] public section
 
 /-!
 # The primitive comparison theorem and finiteness of p-adic cohomology

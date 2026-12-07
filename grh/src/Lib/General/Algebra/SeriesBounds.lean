@@ -1,5 +1,9 @@
-import Lib.CM.FormalGroup.IntegralParameter
-import Lib.General.Algebra.AbsIntegrallyClosed
+module
+
+public import Lib.CM.FormalGroup.IntegralParameter
+public import Lib.General.Algebra.AbsIntegrallyClosed
+
+@[expose] public section
 
 /-!
 # Integrality of exponentials, logarithms and roots of power series

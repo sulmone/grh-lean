@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.SchurNorm
+module
+
+public import Lib.GLn.SchurModule.SchurNorm
+
+@[expose] public section
 
 /-!
 # Algebraic modular forms: delta forms, unitary translation and spanning by Hecke eigenforms

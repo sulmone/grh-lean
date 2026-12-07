@@ -1,5 +1,9 @@
-import Lib.General.Algebra.AdicCompletion
-import Lib.General.Algebra.FittingIdealsAndLengths
+module
+
+public import Lib.General.Algebra.AdicCompletion
+public import Lib.General.Algebra.FittingIdealsAndLengths
+
+@[expose] public section
 
 /-!
 # Coefficient rings of ℓ-adic lattices, and length versus cardinality of modules

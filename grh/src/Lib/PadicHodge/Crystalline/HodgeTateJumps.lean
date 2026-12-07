@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Crystalline.HodgeTateForms
+module
+
+public import Lib.PadicHodge.Crystalline.HodgeTateForms
+
+@[expose] public section
 
 /-!
 # Hodge frames and Hodge–Tate jumps under operations on representations

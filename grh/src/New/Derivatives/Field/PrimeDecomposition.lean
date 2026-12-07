@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.ValuationSubrings
-import New.Reduction.Data.FieldsAndPlaces
+module
+
+public import Lib.ClassField.Places.ValuationSubrings
+public import New.Reduction.Data.FieldsAndPlaces
+
+@[expose] public section
 
 /-!
 # Different and prime decomposition of the CM field E = K(ζ)

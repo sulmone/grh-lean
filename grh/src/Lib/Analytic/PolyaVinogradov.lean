@@ -1,4 +1,8 @@
-import Lib.Analytic.ZeroSymmetry
+module
+
+public import Lib.Analytic.ZeroSymmetry
+
+@[expose] public section
 
 /-!
 # Gauss sums of primitive characters and the Pólya–Vinogradov bound

@@ -1,4 +1,8 @@
-import New.OneLift.ComparisonOperator.ExchangeData
+module
+
+public import New.OneLift.ComparisonOperator.ExchangeData
+
+@[expose] public section
 
 /-!
 # Products of determinants and first-column coordinates under substitution

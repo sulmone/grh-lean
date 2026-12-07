@@ -1,5 +1,9 @@
-import Lib.General.Algebra.SeriesCongruences
-import New.Derivatives.FormalGroup.FrobeniusCongruence
+module
+
+public import Lib.General.Algebra.SeriesCongruences
+public import New.Derivatives.FormalGroup.FrobeniusCongruence
+
+@[expose] public section
 
 /-!
 # The exponent on one curve

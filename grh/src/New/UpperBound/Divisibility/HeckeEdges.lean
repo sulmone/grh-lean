@@ -1,5 +1,9 @@
-import New.UpperBound.Divisibility.MarkedPrimes
-import New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem
+module
+
+public import New.UpperBound.Divisibility.MarkedPrimes
+public import New.UpperBound.ElementaryDivisors.ElementaryDivisorTheorem
+
+@[expose] public section
 
 /-!
 # Elementary divisor bound for the scaled Hecke operator via edges

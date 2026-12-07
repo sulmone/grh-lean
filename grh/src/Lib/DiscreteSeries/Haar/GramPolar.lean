@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Haar.GramCoordinates
+module
+
+public import Lib.DiscreteSeries.Haar.GramCoordinates
+
+@[expose] public section
 
 /-!
 # The polar formula for the Gram map on bases

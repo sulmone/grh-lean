@@ -1,4 +1,8 @@
-import Lib.Cohomology.Hodge.Site
+module
+
+public import Lib.Cohomology.Hodge.Site
+
+@[expose] public section
 
 /-!
 # Ext¹ classes of cocycles of functors, and contraction on exterior algebras

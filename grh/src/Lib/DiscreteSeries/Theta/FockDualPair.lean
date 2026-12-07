@@ -1,7 +1,11 @@
-import Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs
-import Lib.GLn.SchurModule.Basic
-import Lib.General.Algebra.MultivariatePolynomials
-import Lib.Weil.Fock.Basic
+module
+
+public import Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs
+public import Lib.GLn.SchurModule.Basic
+public import Lib.General.Algebra.MultivariatePolynomials
+public import Lib.Weil.Fock.Basic
+
+@[expose] public section
 
 /-!
 # Fock space oscillator actions, joint harmonics and Fischer decomposition

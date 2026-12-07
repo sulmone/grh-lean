@@ -1,6 +1,10 @@
-import Lib.SiegelWeil.Reproduction
-import New.Determinant.Exchange.ExplicitMatching
-import New.OneLift.ComparisonOperator.FirstFactors
+module
+
+public import Lib.SiegelWeil.Reproduction
+public import New.Determinant.Exchange.ExplicitMatching
+public import New.OneLift.ComparisonOperator.FirstFactors
+
+@[expose] public section
 
 /-!
 # Three exchanges: the carrier, the third exchange and its left side as a theta series

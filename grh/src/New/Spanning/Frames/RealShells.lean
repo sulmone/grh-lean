@@ -1,6 +1,10 @@
-import New.Spanning.Bessel.Orthonormality
-import New.Spanning.Frames.RealPlaceGauge
-import New.Spanning.Frames.Shells
+module
+
+public import New.Spanning.Bessel.Orthonormality
+public import New.Spanning.Frames.RealPlaceGauge
+public import New.Spanning.Frames.Shells
+
+@[expose] public section
 
 /-!
 # Cut Bessel functions at ℂ: integration of the local estimates over shells

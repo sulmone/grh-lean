@@ -1,5 +1,9 @@
-import New.Derivatives.FormalGroup.ThetaProducts
-import New.UpperBound.Size.ShortColumns
+module
+
+public import New.Derivatives.FormalGroup.ThetaProducts
+public import New.UpperBound.Size.ShortColumns
+
+@[expose] public section
 
 /-!
 # Near pairs of `b`-places and the losses in the sharpness bound

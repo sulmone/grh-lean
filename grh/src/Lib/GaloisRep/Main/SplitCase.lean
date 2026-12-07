@@ -1,6 +1,10 @@
-import Lib.GaloisRep.Main.AttachedRepresentations
-import Lib.GaloisRep.Main.SeedRepresentation
-import Lib.GaloisRep.WeightCongruence
+module
+
+public import Lib.GaloisRep.Main.AttachedRepresentations
+public import Lib.GaloisRep.Main.SeedRepresentation
+public import Lib.GaloisRep.WeightCongruence
+
+@[expose] public section
 
 /-!
 # Attached Galois representations in odd rank: the split case

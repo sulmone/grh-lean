@@ -1,5 +1,9 @@
-import Lib.Adelic.AutomorphicForms.AutomorphicAsAlgebraic
-import Lib.Weil.Periods.Grading
+module
+
+public import Lib.Adelic.AutomorphicForms.AutomorphicAsAlgebraic
+public import Lib.Weil.Periods.Grading
+
+@[expose] public section
 
 /-!
 # The character `ψ_U` and the function `𝒲_φ`

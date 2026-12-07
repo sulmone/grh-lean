@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Kisin.FrameTheorem
+module
+
+public import Lib.PadicHodge.Kisin.FrameTheorem
+
+@[expose] public section
 
 /-!
 # Lattices with prescribed orders, depth steps and the depth lemma

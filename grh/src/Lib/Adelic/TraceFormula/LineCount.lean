@@ -1,4 +1,8 @@
-import Lib.General.Groups.BesselGroups
+module
+
+public import Lib.General.Groups.BesselGroups
+
+@[expose] public section
 
 /-!
 # Lines and hyperplanes over a field

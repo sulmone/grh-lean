@@ -1,7 +1,11 @@
-import Lib.ClassField.HeckeCharacter.AlgebraicValues
-import Lib.ClassField.HeckeCharacter.SplitTameCharacters
-import Lib.PadicHodge.Characters
-import Lib.PadicHodge.Limit.CrystallineLimit
+module
+
+public import Lib.ClassField.HeckeCharacter.AlgebraicValues
+public import Lib.ClassField.HeckeCharacter.SplitTameCharacters
+public import Lib.PadicHodge.Characters
+public import Lib.PadicHodge.Limit.CrystallineLimit
+
+@[expose] public section
 
 /-!
 # Base change of U(1) and Hecke characters, their L-functions and parallel twists

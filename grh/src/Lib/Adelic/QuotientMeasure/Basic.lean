@@ -1,4 +1,8 @@
-import Lib.General.Measure.IdempotentKernel
+module
+
+public import Lib.General.Measure.IdempotentKernel
+
+@[expose] public section
 
 /-!
 # Quotient measures via cutoffs: unfolding, covolume, unimodularity, periodic means

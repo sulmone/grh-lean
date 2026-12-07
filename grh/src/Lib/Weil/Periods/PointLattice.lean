@@ -1,4 +1,8 @@
-import Lib.Weil.Periods.Grading
+module
+
+public import Lib.Weil.Periods.Grading
+
+@[expose] public section
 
 /-!
 # The lattice of a finite point of a graded space

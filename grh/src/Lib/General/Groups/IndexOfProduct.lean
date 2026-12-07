@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # The index of a product of subgroups is the product of the indices

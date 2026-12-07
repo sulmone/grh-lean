@@ -1,4 +1,8 @@
-import Lib.LocalGL.Green.CuspidalFunctions
+module
+
+public import Lib.LocalGL.Green.CuspidalFunctions
+
+@[expose] public section
 
 /-!
 # Green's characters of GL_n over a finite field: θ_x, τ_P, labels and their degrees

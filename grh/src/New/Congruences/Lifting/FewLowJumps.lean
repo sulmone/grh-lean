@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.DeepPoints
+module
+
+public import New.Congruences.Lifting.DeepPoints
+
+@[expose] public section
 
 /-!
 # Few low jumps: length lost to depth and a submodule cupping to zero

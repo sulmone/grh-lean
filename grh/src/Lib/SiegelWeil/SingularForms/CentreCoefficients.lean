@@ -1,6 +1,10 @@
-import Lib.Adelic.Witt.IwasawaDecomposition
-import Lib.ClassField.HeckeCharacter.SplitTameCharacters
-import Lib.Weil.MixedModel.ZeroTerm
+module
+
+public import Lib.Adelic.Witt.IwasawaDecomposition
+public import Lib.ClassField.HeckeCharacter.SplitTameCharacters
+public import Lib.Weil.MixedModel.ZeroTerm
+
+@[expose] public section
 
 /-!
 # Fourier coefficients along the centre of a unipotent radical and their partial means

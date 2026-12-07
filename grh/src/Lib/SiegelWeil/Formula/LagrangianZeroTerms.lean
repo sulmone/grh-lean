@@ -1,5 +1,9 @@
-import Lib.Weil.DualPair.MixedModel
-import Lib.Weil.Unramified.HeckeTransfer
+module
+
+public import Lib.Weil.DualPair.MixedModel
+public import Lib.Weil.Unramified.HeckeTransfer
+
+@[expose] public section
 
 /-!
 # Lagrangians, zero terms of the Weil representation and vanishing of dominated functionals

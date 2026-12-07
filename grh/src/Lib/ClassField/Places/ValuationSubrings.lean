@@ -1,7 +1,11 @@
-import Lib.Adelic.Adeles.Basic
-import Lib.ClassField.Places.ProfiniteGalois
-import Lib.General.Algebra.AdicCompletion
-import Lib.General.Topology
+module
+
+public import Lib.Adelic.Adeles.Basic
+public import Lib.ClassField.Places.ProfiniteGalois
+public import Lib.General.Algebra.AdicCompletion
+public import Lib.General.Topology
+
+@[expose] public section
 
 /-!
 # Valuation subrings over primes, primes from p-adic embeddings, and the efg formula
@@ -208,7 +212,7 @@ private lemma absNorm_span_natCast_rat {p : ℕ} : absNorm (span {(p : 𝓞 ℚ)
   simp [↓absNorm_span_natCast, rank]
 
 /-- For a prime number `p`, the ideal `(p)` of `𝓞 ℚ` is prime, as its norm `p` is prime. -/
-private lemma prime_span_natCast_rat {p : ℕ} (hp : p.Prime) : _root_.Prime (span {(p : 𝓞 ℚ)}) := by
+lemma prime_span_natCast_rat {p : ℕ} (hp : p.Prime) : _root_.Prime (span {(p : 𝓞 ℚ)}) := by
   have h_irred : Irreducible (absNorm (span {(p : 𝓞 ℚ)})) := by rwa [absNorm_span_natCast_rat]
   exact (irreducible_of_irreducible_absNorm h_irred).prime
 

@@ -1,4 +1,8 @@
-import New.Reduction.Data.LevelAndTwists
+module
+
+public import New.Reduction.Data.LevelAndTwists
+
+@[expose] public section
 
 /-!
 # Harish-Chandra parameters, weights and lift diagrams of the definite spaces

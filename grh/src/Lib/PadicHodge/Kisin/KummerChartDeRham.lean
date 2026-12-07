@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+module
+
+public import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+
+@[expose] public section
 
 /-!
 # Kummer charts: the different, the primes φ^a E of A_inf and their images in B_dR

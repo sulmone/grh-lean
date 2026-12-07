@@ -1,6 +1,10 @@
-import New.OneLift.ComparisonOperator.GluedLattices
-import New.OneLift.HeckeValues.CharacterLiftNorm
-import New.UpperBound.Size.ShortColumns
+module
+
+public import New.OneLift.ComparisonOperator.GluedLattices
+public import New.OneLift.HeckeValues.CharacterLiftNorm
+public import New.UpperBound.Size.ShortColumns
+
+@[expose] public section
 
 /-!
 # Central action on lifts from U(1) and a rank-one denominator bound

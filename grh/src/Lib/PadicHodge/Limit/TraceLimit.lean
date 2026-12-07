@@ -1,6 +1,10 @@
-import Lib.GaloisRep.Main.LocalConditions
-import Lib.General.LinearAlgebra.TensorChains
-import Lib.PadicHodge.Limit.CrystallineLimit
+module
+
+public import Lib.GaloisRep.Main.LocalConditions
+public import Lib.General.LinearAlgebra.TensorChains
+public import Lib.PadicHodge.Limit.CrystallineLimit
+
+@[expose] public section
 
 /-!
 # Hodge–Tate jumps with bounded denominators and local conditions at limits of traces

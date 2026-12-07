@@ -1,5 +1,9 @@
-import Lib.Adelic.Landherr
-import Lib.Weil.MixedModel.ThetaInvariance
+module
+
+public import Lib.Adelic.Landherr
+public import Lib.Weil.MixedModel.ThetaInvariance
+
+@[expose] public section
 
 /-!
 # Independence of the theta functional of the chosen group element; transport and sums

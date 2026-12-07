@@ -1,6 +1,10 @@
-import Lib.ClassField.Global.CMSplittingCharacters
-import Lib.ClassField.HeckeCharacter.AlgebraicValues
-import New.Derivatives.Field.PrimeDecomposition
+module
+
+public import Lib.ClassField.Global.CMSplittingCharacters
+public import Lib.ClassField.HeckeCharacter.AlgebraicValues
+public import New.Derivatives.Field.PrimeDecomposition
+
+@[expose] public section
 
 /-!
 # Weil data of the CM field E = K(ζ) and the number s₀

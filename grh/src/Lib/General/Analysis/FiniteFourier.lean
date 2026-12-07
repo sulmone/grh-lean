@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Orthogonality, Fourier inversion and matrix Gauss sums over a finite ring

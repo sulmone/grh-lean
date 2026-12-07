@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Matrix norm estimates, the Ostrowski–Taussky inequality, and the complex Gaussian integral

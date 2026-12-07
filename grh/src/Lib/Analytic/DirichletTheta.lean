@@ -1,4 +1,8 @@
-import Lib.Analytic.PolyaVinogradov
+module
+
+public import Lib.Analytic.PolyaVinogradov
+
+@[expose] public section
 
 /-!
 # Theta series of Dirichlet characters, Poisson summation, and `L(s, χ)` as a Mellin transform

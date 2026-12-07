@@ -1,4 +1,8 @@
-import Lib.Weil.Periods.PointLattice
+module
+
+public import Lib.Weil.Periods.PointLattice
+
+@[expose] public section
 
 /-!
 # Finitely many orbits of lattices satisfy the bounds

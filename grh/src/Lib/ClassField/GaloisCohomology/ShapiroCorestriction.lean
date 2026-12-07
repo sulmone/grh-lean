@@ -1,4 +1,8 @@
-import Lib.General.Groups.ProfiniteCharacters
+module
+
+public import Lib.General.Groups.ProfiniteCharacters
+
+@[expose] public section
 
 /-!
 # Shapiro's lemma, corestriction and reduction of H² statements to steps of prime index
@@ -58,7 +62,7 @@ variable {R Γ : Type} {H : Type*} [CommRing R] [Group Γ] [TopologicalSpace Γ]
 
 /-- For a continuous homomorphism φ: H → Γ, the additive map from continuous ℚ/ℤ-valued
 characters of Γ to those of H, χ ↦ χ∘φ. -/
-def New.QZChar.comap : QZChar Γ →+ QZChar H := pairMapZ1 φ LinearMap.id
+def New.QZChar.comap : QZChar Γ →+ QZChar H := pairMapZ1 φ LinearMap.id (fun _ _ ↦ rfl)
 
 omit [IsTopologicalGroup Γ] [CompactSpace Γ] in
 lemma New.QZChar.comap_val_apply (χ : ↥(QZChar Γ)) (h : H) :
@@ -325,7 +329,7 @@ lemma resH2_subgroupOf_eq_zero_symm {U V : Subgroup Γ} {α : M.H2} :
   -- By definition, restricting to `U` and then to `U ⊓ V` is the pull-back along `swap` of
   -- restricting to `V` and then to `U ⊓ V`.
   have h_comp : (M.restrictTo U).resH2 (V.subgroupOf U) (M.resH2 U α) =
-      (pairMapH2 swap LinearMap.id) ((M.restrictTo V).resH2 (U.subgroupOf V) (M.resH2 V α)) := by
+      (pairMapH2 swap LinearMap.id (fun _ _ ↦ rfl)) ((M.restrictTo V).resH2 (U.subgroupOf V) (M.resH2 V α)) := by
     induction α using QuotientAddGroup.induction_on
     rfl
   rw [h_comp, h_zero, map_zero]

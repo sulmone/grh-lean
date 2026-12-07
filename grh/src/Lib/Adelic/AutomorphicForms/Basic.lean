@@ -1,4 +1,8 @@
-import Lib.Adelic.Reduction.DefiniteClassSums
+module
+
+public import Lib.Adelic.Reduction.DefiniteClassSums
+
+@[expose] public section
 
 /-!
 # Automorphic forms on adelic unitary groups, the Petersson product and rapid decay

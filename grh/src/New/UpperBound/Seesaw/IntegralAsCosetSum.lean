@@ -1,4 +1,8 @@
-import Lib.Weil.Periods.BesselIntegral
+module
+
+public import Lib.Weil.Periods.BesselIntegral
+
+@[expose] public section
 
 /-!
 # Integrals over a quotient as finite sums over cosets with controlled multiplicity

@@ -1,5 +1,9 @@
-import New.UpperBound.ElementaryDivisors.Edges
-import New.UpperBound.ElementaryDivisors.FrobeniusFactors
+module
+
+public import New.UpperBound.ElementaryDivisors.Edges
+public import New.UpperBound.ElementaryDivisors.FrobeniusFactors
+
+@[expose] public section
 
 /-!
 # Averaging: removing the terms of large defect in all Levi translates at once

@@ -1,5 +1,9 @@
-import Lib.Cohomology.ProjectiveLine.PerfectLine
-import Lib.Cohomology.ProperBaseChange.Theorem
+module
+
+public import Lib.Cohomology.ProjectiveLine.PerfectLine
+public import Lib.Cohomology.ProperBaseChange.Theorem
+
+@[expose] public section
 
 /-!
 # Leray–Hirsch bases and the projective line formula for the tilted theory

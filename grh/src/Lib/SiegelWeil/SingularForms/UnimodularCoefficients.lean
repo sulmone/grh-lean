@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.SingularForms.CentreCoefficients
-import Lib.Weil.MixedModel.AdaptedSplitting
+module
+
+public import Lib.SiegelWeil.SingularForms.CentreCoefficients
+public import Lib.Weil.MixedModel.AdaptedSplitting
+
+@[expose] public section
 
 /-!
 # Singular forms governed by unimodular coefficients

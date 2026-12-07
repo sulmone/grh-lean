@@ -1,4 +1,8 @@
-import New.Spanning.Unfolding.Climbing
+module
+
+public import New.Spanning.Unfolding.Climbing
+
+@[expose] public section
 
 /-!
 # The finite groups `Ū`, `H̄` and `R̄`

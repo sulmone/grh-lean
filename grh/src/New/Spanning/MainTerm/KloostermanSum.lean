@@ -1,4 +1,8 @@
-import New.Spanning.Frames.BesselVector
+module
+
+public import New.Spanning.Frames.BesselVector
+
+@[expose] public section
 
 /-!
 # The orbital integral at the finite places is a Kloosterman sum

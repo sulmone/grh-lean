@@ -1,7 +1,11 @@
-import Lib.General.Algebra.MultivariatePolynomials
-import Lib.General.Geometry.PointsOfProperSchemes
-import Lib.General.Geometry.ProjectiveSpace
-import Lib.PadicComparison.Descent.TestCategory
+module
+
+public import Lib.General.Algebra.MultivariatePolynomials
+public import Lib.General.Geometry.PointsOfProperSchemes
+public import Lib.General.Geometry.ProjectiveSpace
+public import Lib.PadicComparison.Descent.TestCategory
+
+@[expose] public section
 
 /-!
 # Projective Noether normalisation and homogeneous coordinates of embedded points

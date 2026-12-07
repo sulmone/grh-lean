@@ -1,8 +1,12 @@
-import New.Congruences.FirstOrder.AuxiliaryPrimeTie
-import New.Congruences.FirstOrder.HeckeStrings
-import New.Congruences.FirstOrder.RibetElement
-import New.Congruences.FirstOrder.TrianglePrimes
-import New.Congruences.GaloisRepresentations.BaseLevelOfLabel
+module
+
+public import New.Congruences.FirstOrder.AuxiliaryPrimeTie
+public import New.Congruences.FirstOrder.HeckeStrings
+public import New.Congruences.FirstOrder.RibetElement
+public import New.Congruences.FirstOrder.TrianglePrimes
+public import New.Congruences.GaloisRepresentations.BaseLevelOfLabel
+
+@[expose] public section
 
 /-!
 # The bound for denominators

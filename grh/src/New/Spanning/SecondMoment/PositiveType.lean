@@ -1,6 +1,10 @@
-import Lib.Adelic.Unitary.Defs
-import Lib.General.Analysis.FiniteFourier
-import Lib.General.LinearAlgebra.IntegralLattices
+module
+
+public import Lib.Adelic.Unitary.Defs
+public import Lib.General.Analysis.FiniteFourier
+public import Lib.General.LinearAlgebra.IntegralLattices
+
+@[expose] public section
 
 /-!
 # Functions of positive type and singular minors

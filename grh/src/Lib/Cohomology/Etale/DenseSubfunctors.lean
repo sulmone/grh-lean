@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.BijectiveComparisons
+module
+
+public import Lib.Cohomology.Etale.BijectiveComparisons
+
+@[expose] public section
 
 /-!
 # Dense subfunctors, Mayer–Vietoris and partitions along idempotents

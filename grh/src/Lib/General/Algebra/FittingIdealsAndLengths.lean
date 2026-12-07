@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.HermiteForm
+module
+
+public import Lib.General.LinearAlgebra.HermiteForm
+
+@[expose] public section
 
 /-!
 # Relations, relative lengths and Fitting ideals for Selmer group estimates

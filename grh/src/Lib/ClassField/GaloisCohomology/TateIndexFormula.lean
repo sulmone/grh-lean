@@ -1,4 +1,8 @@
-import Lib.ClassField.Places.DecompositionCyclotomic
+module
+
+public import Lib.ClassField.Places.DecompositionCyclotomic
+
+@[expose] public section
 
 /-!
 # Coker/ker indices and Tate's index formula for cyclic actions of prime order

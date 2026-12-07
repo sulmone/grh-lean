@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
-import New.Spanning.Unfolding.Packing
+module
+
+public import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+public import New.Spanning.Unfolding.Packing
+
+@[expose] public section
 
 /-!
 # The Bessel kernel and the integral of a class cutoff over the real unipotent group

@@ -1,6 +1,10 @@
-import Lib.GaloisRep.Main.DivisibleSelmerModules
-import New.Congruences.Selmer.Mirror
-import New.Congruences.Selmer.OneSystem
+module
+
+public import Lib.GaloisRep.Main.DivisibleSelmerModules
+public import New.Congruences.Selmer.Mirror
+public import New.Congruences.Selmer.OneSystem
+
+@[expose] public section
 
 /-!
 # The descent

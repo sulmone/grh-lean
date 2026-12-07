@@ -1,4 +1,8 @@
-import New.Reduction.OneSidedBound
+module
+
+public import New.Reduction.OneSidedBound
+
+@[expose] public section
 
 /-!
 # From non-vanishing in Re s > 1/2 to zeros on the critical line

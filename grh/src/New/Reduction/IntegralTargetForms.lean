@@ -1,5 +1,9 @@
-import New.Determinant.Chain.NormOfChain
-import New.Reduction.Lattices.TwistedLattice
+module
+
+public import New.Determinant.Chain.NormOfChain
+public import New.Reduction.Lattices.TwistedLattice
+
+@[expose] public section
 
 /-!
 # The target forms as a twisted lattice

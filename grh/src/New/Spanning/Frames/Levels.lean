@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.FloorMeasures
-import New.Spanning.Frames.Lengths
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorMeasures
+public import New.Spanning.Frames.Lengths
+
+@[expose] public section
 
 /-!
 # Place data, floor measures and depth

@@ -1,9 +1,13 @@
-import Lib.DiscreteSeries.Character.WeylCharacterFormula
-import Lib.GLn.SchurModule.SchurNorm
-import Lib.Shimura.TraceFormula.DefiniteTrace
-import Lib.Shimura.TraceFormula.MarkedDefiniteSums
-import Lib.Shimura.TraceFormula.TestFunction
-import Lib.Shimura.Transfer.Lefschetz
+module
+
+public import Lib.DiscreteSeries.Character.WeylCharacterFormula
+public import Lib.GLn.SchurModule.SchurNorm
+public import Lib.Shimura.TraceFormula.DefiniteTrace
+public import Lib.Shimura.TraceFormula.MarkedDefiniteSums
+public import Lib.Shimura.TraceFormula.TestFunction
+public import Lib.Shimura.Transfer.Lefschetz
+
+@[expose] public section
 
 /-!
 # Coefficient systems from weights and the degrees where Hecke eigensystems occur

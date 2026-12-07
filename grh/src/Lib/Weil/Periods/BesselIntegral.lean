@@ -1,5 +1,9 @@
-import Lib.Adelic.QuotientMeasure.UnfoldingInStages
-import Lib.Weil.DualPair.WeilAction
+module
+
+public import Lib.Adelic.QuotientMeasure.UnfoldingInStages
+public import Lib.Weil.DualPair.WeilAction
+
+@[expose] public section
 
 /-!
 # Integrals over the Bessel subgroup and the orbits surviving unipotent twists

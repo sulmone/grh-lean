@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.BijectiveComparisons
+module
+
+public import Lib.Cohomology.Etale.BijectiveComparisons
+
+@[expose] public section
 
 /-!
 # Pointwise tensor product of functors, total Ext with Yoneda composition, external products

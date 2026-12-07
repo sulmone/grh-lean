@@ -1,5 +1,9 @@
-import New.Spanning.Frames.FiberMeasures
-import New.Spanning.Frames.TopCorrelation
+module
+
+public import New.Spanning.Frames.FiberMeasures
+public import New.Spanning.Frames.TopCorrelation
+
+@[expose] public section
 
 /-!
 # The density at the last entry

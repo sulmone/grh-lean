@@ -1,4 +1,8 @@
-import Lib.PadicComparison.Primitive.PeriodCoefficients
+module
+
+public import Lib.PadicComparison.Primitive.PeriodCoefficients
+
+@[expose] public section
 
 /-!
 # The perfect projective line glued from two perfect discs has the cohomology of a point

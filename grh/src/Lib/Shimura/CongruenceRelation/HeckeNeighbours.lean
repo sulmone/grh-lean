@@ -1,5 +1,9 @@
-import Lib.Shimura.CongruenceRelation.KernelReduction
-import Lib.Shimura.IntegralModel.UniversalFamily
+module
+
+public import Lib.Shimura.CongruenceRelation.KernelReduction
+public import Lib.Shimura.IntegralModel.UniversalFamily
+
+@[expose] public section
 
 /-!
 # Hecke elements on adelic torsion and reductions of Frobenius twists of Hecke neighbours

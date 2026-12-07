@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.DecompositionCyclotomic
-import Lib.General.NumberTheory.ImaginaryQuadraticField
+module
+
+public import Lib.ClassField.Places.DecompositionCyclotomic
+public import Lib.General.NumberTheory.ImaginaryQuadraticField
+
+@[expose] public section
 
 /-!
 # The parameters q₀ and d, the field E = K(ζ), its infinite places and its roots of unity

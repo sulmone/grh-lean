@@ -1,4 +1,8 @@
-import Lib.General.Algebra.AdicCompletion
+module
+
+public import Lib.General.Algebra.AdicCompletion
+
+@[expose] public section
 
 /-!
 # Power series with prime power exponents, congruences and convergent sums

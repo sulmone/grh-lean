@@ -1,4 +1,8 @@
-import Lib.Adelic.Hecke.Basic
+module
+
+public import Lib.Adelic.Hecke.Basic
+
+@[expose] public section
 
 /-!
 # The elements of a group algebra that keep a level

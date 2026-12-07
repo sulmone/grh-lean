@@ -1,5 +1,9 @@
-import Lib.Weil.Periods.BesselIntegral
-import Lib.Weil.Periods.Equivariant
+module
+
+public import Lib.Weil.Periods.BesselIntegral
+public import Lib.Weil.Periods.Equivariant
+
+@[expose] public section
 
 /-!
 # Real and finite points of the Bessel group

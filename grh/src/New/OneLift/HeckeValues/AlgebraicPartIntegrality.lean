@@ -1,5 +1,9 @@
-import New.OneLift.ComparisonOperator.FirstFactors
-import New.UpperBound.Divisibility.ChainValuation
+module
+
+public import New.OneLift.ComparisonOperator.FirstFactors
+public import New.UpperBound.Divisibility.ChainValuation
+
+@[expose] public section
 
 /-!
 # The lift of a character: denominators, and one group ring element for all twists

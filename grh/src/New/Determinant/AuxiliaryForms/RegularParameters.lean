@@ -1,4 +1,8 @@
-import New.UpperBound.Kernels.JetConjugatesAndBounds
+module
+
+public import New.UpperBound.Kernels.JetConjugatesAndBounds
+
+@[expose] public section
 
 /-!
 # Weights of regular parameters and bounds on boxes

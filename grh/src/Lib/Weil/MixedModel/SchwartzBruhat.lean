@@ -1,4 +1,8 @@
-import Lib.Weil.Construction.FiniteMultiplier
+module
+
+public import Lib.Weil.Construction.FiniteMultiplier
+
+@[expose] public section
 
 /-!
 # Schwartz–Bruhat functions on a set of places and the Schrödinger model there

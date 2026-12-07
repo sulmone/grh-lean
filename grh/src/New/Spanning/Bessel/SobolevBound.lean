@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bessel.SchurBound
-import New.Spanning.Bessel.MeanValue
+module
+
+public import Lib.DiscreteSeries.Bessel.SchurBound
+public import New.Spanning.Bessel.MeanValue
+
+@[expose] public section
 
 /-!
 # Unfolding bounds over G₁ and the L² bound at the section γ_Z via Sobolev

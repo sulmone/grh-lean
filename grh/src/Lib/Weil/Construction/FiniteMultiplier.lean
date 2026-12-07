@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.LocalFactors
+module
+
+public import Lib.Adelic.Adeles.LocalFactors
+
+@[expose] public section
 
 /-!
 # Finite Heisenberg datum, its lattice vacuum and the finite multiplier

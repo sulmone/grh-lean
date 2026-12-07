@@ -1,4 +1,8 @@
-import Lib.PadicComparison.HodgeTate.Map
+module
+
+public import Lib.PadicComparison.HodgeTate.Map
+
+@[expose] public section
 
 /-!
 # Galois twists and the weight of the Hodge–Tate map

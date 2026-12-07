@@ -1,4 +1,8 @@
-import New.UpperBound.Kernels.DefiniteKernelSize
+module
+
+public import New.UpperBound.Kernels.DefiniteKernelSize
+
+@[expose] public section
 
 /-!
 # The period of a determinant theta kernel (used in rank two for the L-value at z = 1)

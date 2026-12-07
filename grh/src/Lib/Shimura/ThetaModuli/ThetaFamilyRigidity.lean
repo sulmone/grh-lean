@@ -1,6 +1,10 @@
-import Lib.Shimura.AbelianScheme.TangentCoordinates
-import Lib.Shimura.ThetaGroup
-import Lib.Shimura.ThetaModuli.PELThetaTori
+module
+
+public import Lib.Shimura.AbelianScheme.TangentCoordinates
+public import Lib.Shimura.ThetaGroup
+public import Lib.Shimura.ThetaModuli.PELThetaTori
+
+@[expose] public section
 
 /-!
 # Theta objects of PEL moduli problems, their pull-backs, and rigidity over local rings

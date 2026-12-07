@@ -1,7 +1,11 @@
-import Lib.SiegelWeil.SingularForms.UnimodularCoefficients
-import Lib.SiegelWeil.Tower.LineTerms
-import Lib.SiegelWeil.Tower.PrincipalIdeles
-import Lib.Weil.DualPair.ThetaIntegrals
+module
+
+public import Lib.SiegelWeil.SingularForms.UnimodularCoefficients
+public import Lib.SiegelWeil.Tower.LineTerms
+public import Lib.SiegelWeil.Tower.PrincipalIdeles
+public import Lib.Weil.DualPair.ThetaIntegrals
+
+@[expose] public section
 
 /-!
 # The constant term of a theta integral, unfolded along isotropic lines

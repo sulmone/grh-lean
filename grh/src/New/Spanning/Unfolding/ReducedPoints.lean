@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.BorderedDeterminant
+module
+
+public import New.Spanning.RemainingTerms.BorderedDeterminant
+
+@[expose] public section
 
 /-!
 # Eichler-type unipotent elements, colouring bounds and reduced points

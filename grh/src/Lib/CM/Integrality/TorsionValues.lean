@@ -1,5 +1,9 @@
-import Lib.CM.GoodReduction
-import Lib.CM.Integrality.Doubling
+module
+
+public import Lib.CM.GoodReduction
+public import Lib.CM.Integrality.Doubling
+
+@[expose] public section
 
 /-!
 # Integrality of values of sections at torsion points

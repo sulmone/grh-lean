@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # The height of a family over all places: products, monotonicity and the product formula

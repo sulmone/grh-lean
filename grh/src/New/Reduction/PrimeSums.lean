@@ -1,4 +1,8 @@
-import New.Reduction.Data.Sizes
+module
+
+public import New.Reduction.Data.Sizes
+
+@[expose] public section
 
 /-!
 # Prime sums: main amount, expected value and total remainder

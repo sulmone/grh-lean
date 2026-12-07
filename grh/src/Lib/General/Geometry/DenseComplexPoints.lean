@@ -1,4 +1,8 @@
-import Lib.General.Geometry.ProjectiveSpace
+module
+
+public import Lib.General.Geometry.ProjectiveSpace
+
+@[expose] public section
 
 /-!
 # Dense families of complex points: reduced closures, separation of maps, and arcs

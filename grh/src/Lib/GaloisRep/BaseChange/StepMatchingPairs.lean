@@ -1,4 +1,8 @@
-import Lib.GaloisRep.BaseChange.CommutingHeckeFamilies
+module
+
+public import Lib.GaloisRep.BaseChange.CommutingHeckeFamilies
+
+@[expose] public section
 
 /-!
 # Hecke-stable matching pairs for a step E'/E at split matched places

@@ -1,5 +1,9 @@
-import Lib.GaloisRep.BaseChange.ShintaniLift
-import Lib.GaloisRep.LocalGlobal.IwahoriCompatibility
+module
+
+public import Lib.GaloisRep.BaseChange.ShintaniLift
+public import Lib.GaloisRep.LocalGlobal.IwahoriCompatibility
+
+@[expose] public section
 
 /-!
 # Tame exponents of inertia and local-global compatibility for labelled forms

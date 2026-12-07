@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.LocalFactors
-import Lib.General.LinearAlgebra.IdempotentRadical
-import Lib.Weil.Unramified.HeckeGL
+module
+
+public import Lib.Adelic.Adeles.LocalFactors
+public import Lib.General.LinearAlgebra.IdempotentRadical
+public import Lib.Weil.Unramified.HeckeGL
+
+@[expose] public section
 
 /-!
 # Test functions and the two local conditions of the comparison of traces

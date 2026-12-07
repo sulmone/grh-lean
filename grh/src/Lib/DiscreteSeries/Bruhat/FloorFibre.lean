@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.ComplexPlace
-import Lib.General.Measure.FibreMeasure
+module
+
+public import Lib.DiscreteSeries.Bruhat.ComplexPlace
+public import Lib.General.Measure.FibreMeasure
+
+@[expose] public section
 
 /-!
 # Measures of a floor below fibre measures, at the place ℂ

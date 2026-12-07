@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Chains of linear maps, tensor products of their data, and separation by forms

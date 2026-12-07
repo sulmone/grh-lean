@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Absolutely integrally closed rings and their stability properties; Frobenius powers

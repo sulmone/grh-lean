@@ -1,5 +1,9 @@
-import New.Spanning.RemainingTerms.Data
-import New.Spanning.Unfolding.TermStructure
+module
+
+public import New.Spanning.RemainingTerms.Data
+public import New.Spanning.Unfolding.TermStructure
+
+@[expose] public section
 
 /-!
 # The vectors `z⁺` and `Υ_γ⁻¹ z⁺`

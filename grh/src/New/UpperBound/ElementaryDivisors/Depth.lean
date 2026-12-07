@@ -1,5 +1,9 @@
-import Lib.General.Algebra.MultivariatePolynomials
-import New.UpperBound.ElementaryDivisors.TwistingData
+module
+
+public import Lib.General.Algebra.MultivariatePolynomials
+public import New.UpperBound.ElementaryDivisors.TwistingData
+
+@[expose] public section
 
 /-!
 # Few forms have only deep translates

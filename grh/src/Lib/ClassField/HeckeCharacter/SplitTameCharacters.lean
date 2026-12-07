@@ -1,5 +1,9 @@
-import Lib.Adelic.Adeles.SemilocalProducts
-import Lib.Weil.DualPair.Defs
+module
+
+public import Lib.Adelic.Adeles.SemilocalProducts
+public import Lib.Weil.DualPair.Defs
+
+@[expose] public section
 
 /-!
 # Splitting character on U(1), characters tamely ramified at split places, theta integrals

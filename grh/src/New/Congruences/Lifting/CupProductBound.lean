@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.HodgeExpansion
+module
+
+public import New.Congruences.Lifting.HodgeExpansion
+
+@[expose] public section
 
 /-!
 # Sides of a pairing, cokernel killers and the pairing lemma for cup products

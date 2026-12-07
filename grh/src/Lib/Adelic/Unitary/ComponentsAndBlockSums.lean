@@ -1,4 +1,8 @@
-import Lib.Adelic.Witt.WittTheorem
+module
+
+public import Lib.Adelic.Witt.WittTheorem
+
+@[expose] public section
 
 /-!
 # Components of unitary adelic points at places; sums and moves of hermitian spaces

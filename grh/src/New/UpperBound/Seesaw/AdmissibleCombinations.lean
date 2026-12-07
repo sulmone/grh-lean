@@ -1,7 +1,11 @@
-import Lib.Adelic.AutomorphicForms.PAdicGauge
-import Lib.ClassField.HeckeCharacter.AlgebraicValues
-import Lib.General.LinearAlgebra.TensorChains
-import Lib.Weil.DualPair.WeilAction
+module
+
+public import Lib.Adelic.AutomorphicForms.PAdicGauge
+public import Lib.ClassField.HeckeCharacter.AlgebraicValues
+public import Lib.General.LinearAlgebra.TensorChains
+public import Lib.Weil.DualPair.WeilAction
+
+@[expose] public section
 
 /-!
 # Graded lattices, integrality away from q and admissible combinations of translates

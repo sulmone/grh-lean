@@ -1,5 +1,9 @@
-import Lib.ClassField.GreenbergWiles.Relations
-import New.Congruences.Selmer.SelmerData
+module
+
+public import Lib.ClassField.GreenbergWiles.Relations
+public import New.Congruences.Selmer.SelmerData
+
+@[expose] public section
 
 /-!
 # The dual of a tied Selmer group and the count

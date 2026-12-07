@@ -1,4 +1,8 @@
-import Lib.CM.GoodReduction
+module
+
+public import Lib.CM.GoodReduction
+
+@[expose] public section
 
 /-!
 # Finitely many CM lattices

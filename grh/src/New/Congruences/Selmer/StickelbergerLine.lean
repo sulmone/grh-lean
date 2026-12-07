@@ -1,5 +1,9 @@
-import New.Congruences.Selmer.OneSystem
-import New.Congruences.Selmer.StickelbergerSystems
+module
+
+public import New.Congruences.Selmer.OneSystem
+public import New.Congruences.Selmer.StickelbergerSystems
+
+@[expose] public section
 
 /-!
 # Stickelberger systems on a line

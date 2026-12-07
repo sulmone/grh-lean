@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.BorderedDeterminant
+module
+
+public import New.Spanning.RemainingTerms.BorderedDeterminant
+
+@[expose] public section
 
 /-!
 # Orthogonal lifts and the two isotropic lists of a link

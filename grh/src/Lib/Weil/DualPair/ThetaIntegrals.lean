@@ -1,7 +1,11 @@
-import Lib.SiegelWeil.SingularForms.CentreCoefficients
-import Lib.Weil.DualPair.FiniteAction
-import Lib.Weil.DualPair.KernelDecay
-import Lib.Weil.DualPair.MixedModel
+module
+
+public import Lib.SiegelWeil.SingularForms.CentreCoefficients
+public import Lib.Weil.DualPair.FiniteAction
+public import Lib.Weil.DualPair.KernelDecay
+public import Lib.Weil.DualPair.MixedModel
+
+@[expose] public section
 
 /-!
 # Terms of theta kernels at rational matrices and basic laws of theta integrals

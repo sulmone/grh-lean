@@ -1,5 +1,9 @@
-import Lib.Weil.Construction.CanonicalTheta
-import Lib.Weil.DualPair.WeilAction
+module
+
+public import Lib.Weil.Construction.CanonicalTheta
+public import Lib.Weil.DualPair.WeilAction
+
+@[expose] public section
 
 /-!
 # Weil representation of unitary pairs: finite action, sums, negation and change of point

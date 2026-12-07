@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.Basic
+module
+
+public import Lib.Cohomology.Etale.Basic
+
+@[expose] public section
 
 /-!
 # Multivariate polynomials: cost of vanishing, homogenization, Nullstellensatz, Hensel

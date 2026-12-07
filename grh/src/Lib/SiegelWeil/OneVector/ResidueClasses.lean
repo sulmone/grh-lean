@@ -1,4 +1,8 @@
-import Lib.SiegelWeil.OneVector.FinitePlaceDensity
+module
+
+public import Lib.SiegelWeil.OneVector.FinitePlaceDensity
+
+@[expose] public section
 
 /-!
 # Classes modulo a lattice at a finite place

@@ -1,5 +1,9 @@
-import New.Congruences.GaloisRepresentations.SelmerHypotheses
-import New.OneLift.HeckeValues.TwistedRatio
+module
+
+public import New.Congruences.GaloisRepresentations.SelmerHypotheses
+public import New.OneLift.HeckeValues.TwistedRatio
+
+@[expose] public section
 
 /-!
 # Lift settings and conjugate self-duality of attached Galois representations

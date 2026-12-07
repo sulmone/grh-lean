@@ -1,4 +1,8 @@
-import Lib.Adelic.Witt.WittTheorem
+module
+
+public import Lib.Adelic.Witt.WittTheorem
+
+@[expose] public section
 
 /-!
 # Measures on hermitian quadrics: existence and uniqueness of disintegrations

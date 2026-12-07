@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.FlenstedJensen.Defs
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.Defs
+
+@[expose] public section
 
 /-!
 # gl_n-modules, unitary representations of U(J) and a Casimir bound on K-highest vectors

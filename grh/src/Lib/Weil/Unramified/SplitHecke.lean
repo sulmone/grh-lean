@@ -1,5 +1,9 @@
-import Lib.General.LinearAlgebra.Eigenvalues
-import Lib.Weil.Unramified.HeckeGL
+module
+
+public import Lib.General.LinearAlgebra.Eigenvalues
+public import Lib.Weil.Unramified.HeckeGL
+
+@[expose] public section
 
 /-!
 # Hecke operators and Hecke polynomials at split places; spherical eigenvectors

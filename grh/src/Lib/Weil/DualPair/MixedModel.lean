@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.WeilAction
+module
+
+public import Lib.Weil.DualPair.WeilAction
+
+@[expose] public section
 
 /-!
 # Mixed models and zero terms of a pair with one split space: Levi and radical laws

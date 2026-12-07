@@ -1,5 +1,9 @@
-import Lib.Adelic.Adeles.SemilocalProducts
-import New.Spanning.Unfolding.Setup
+module
+
+public import Lib.Adelic.Adeles.SemilocalProducts
+public import New.Spanning.Unfolding.Setup
+
+@[expose] public section
 
 /-!
 # The box

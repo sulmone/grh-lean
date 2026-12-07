@@ -1,4 +1,8 @@
-import New.Derivatives.Sharpness.OneCurve
+module
+
+public import New.Derivatives.Sharpness.OneCurve
+
+@[expose] public section
 
 /-!
 # Least valuations of coefficients of theta products

@@ -1,4 +1,8 @@
-import Lib.Shimura.ComplexTheta.DimensionFormula
+module
+
+public import Lib.Shimura.ComplexTheta.DimensionFormula
+
+@[expose] public section
 
 /-!
 # Sizes of theta functions at torsion points: products, bounds and shift bounds

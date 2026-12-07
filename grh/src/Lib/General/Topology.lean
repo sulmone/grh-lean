@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Open subgroups, a tube lemma, and procyclic images of ℓ-adic characters

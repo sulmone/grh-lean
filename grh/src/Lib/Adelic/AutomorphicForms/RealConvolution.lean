@@ -1,6 +1,10 @@
-import Lib.Adelic.AutomorphicForms.Basic
-import Lib.Adelic.QuotientMeasure.IwasawaUnfolding
-import Lib.DiscreteSeries.Rigidity.KernelFixes
+module
+
+public import Lib.Adelic.AutomorphicForms.Basic
+public import Lib.Adelic.QuotientMeasure.IwasawaUnfolding
+public import Lib.DiscreteSeries.Rigidity.KernelFixes
+
+@[expose] public section
 
 /-!
 # Convolution over real points, cusp kernels, the Petersson product and Poincaré series

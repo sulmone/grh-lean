@@ -1,4 +1,8 @@
-import Lib.CM.Sigma.Basic
+module
+
+public import Lib.CM.Sigma.Basic
+
+@[expose] public section
 
 /-!
 # Kronecker's first limit formula

@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Theta.BlockRule
+module
+
+public import Lib.DiscreteSeries.Theta.BlockRule
+
+@[expose] public section
 
 /-!
 # Inserting a block into a parameter

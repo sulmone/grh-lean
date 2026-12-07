@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.FlenstedJensen.FlagDensities
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.FlagDensities
+
+@[expose] public section
 
 /-!
 # Flensted-Jensen's integral, analyticity of c_λ and its Casimir eigenvalue

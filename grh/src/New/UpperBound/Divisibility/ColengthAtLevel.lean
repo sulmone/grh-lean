@@ -1,6 +1,10 @@
-import New.Reduction.Lattices.Colength
-import New.UpperBound.Divisibility.SetupAtLevel
-import New.UpperBound.Objects.Rows
+module
+
+public import New.Reduction.Lattices.Colength
+public import New.UpperBound.Divisibility.SetupAtLevel
+public import New.UpperBound.Objects.Rows
+
+@[expose] public section
 
 /-!
 # The colength of source forms at p = N

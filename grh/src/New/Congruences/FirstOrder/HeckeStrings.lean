@@ -1,6 +1,10 @@
-import Lib.General.Algebra.SeriesBounds
-import Lib.LocalGL.SphericalChainLemma
-import New.Congruences.GaloisRepresentations.SelmerHypotheses
+module
+
+public import Lib.General.Algebra.SeriesBounds
+public import Lib.LocalGL.SphericalChainLemma
+public import New.Congruences.GaloisRepresentations.SelmerHypotheses
+
+@[expose] public section
 
 /-!
 # Chains of roots for weak lifts, and Hecke-stable subspaces of forms

@@ -1,6 +1,10 @@
-import Lib.ClassField.HeckeL.EulerProduct
-import Lib.ClassField.HeckeL.IdelicThetaSum
-import Lib.General.Analysis.HolomorphicIntegrals
+module
+
+public import Lib.ClassField.HeckeL.EulerProduct
+public import Lib.ClassField.HeckeL.IdelicThetaSum
+public import Lib.General.Analysis.HolomorphicIntegrals
+
+@[expose] public section
 
 /-!
 # Analyticity at 1 of L-functions of nontrivial Hecke characters

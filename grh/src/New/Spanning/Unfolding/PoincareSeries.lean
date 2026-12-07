@@ -1,6 +1,10 @@
-import New.Spanning.Bessel.LargeFunction
-import New.Spanning.Unfolding.AmplitudeSums
-import New.UpperBound.Objects.Rows
+module
+
+public import New.Spanning.Bessel.LargeFunction
+public import New.Spanning.Unfolding.AmplitudeSums
+public import New.UpperBound.Objects.Rows
+
+@[expose] public section
 
 /-!
 # Poincaré series of fitting spaces, unfolding, Petersson products and source form coordinates

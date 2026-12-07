@@ -1,4 +1,8 @@
-import New.Spanning.Frames.OneFrame
+module
+
+public import New.Spanning.Frames.OneFrame
+
+@[expose] public section
 
 /-!
 # Two frames: separation and the gains at one position

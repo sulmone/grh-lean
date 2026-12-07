@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.DenseSubfunctors
+module
+
+public import Lib.Cohomology.Etale.DenseSubfunctors
+
+@[expose] public section
 
 /-!
 # Continuity of cohomology along filtered limits, via test rings and relatively affine maps

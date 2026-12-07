@@ -1,5 +1,9 @@
-import Lib.ClassField.GaloisCohomology.KummerCyclicClasses
-import Lib.ClassField.GaloisCohomology.TateIndexFormula
+module
+
+public import Lib.ClassField.GaloisCohomology.KummerCyclicClasses
+public import Lib.ClassField.GaloisCohomology.TateIndexFormula
+
+@[expose] public section
 
 /-!
 # Index of l-th powers in a local field and finiteness of Kummer 1-cocycles

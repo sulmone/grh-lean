@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Holomorphic.MaximalCompactMinors
-import Lib.Weil.MixedModel.NamedData
-import Lib.Weil.MixedModel.RealTheta
+module
+
+public import Lib.DiscreteSeries.Holomorphic.MaximalCompactMinors
+public import Lib.Weil.MixedModel.NamedData
+public import Lib.Weil.MixedModel.RealTheta
+
+@[expose] public section
 
 /-!
 # Zero term and mixed model of the Weil representation: slices and θ as a sum of slices

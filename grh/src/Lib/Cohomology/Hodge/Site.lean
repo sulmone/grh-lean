@@ -1,5 +1,9 @@
-import Lib.Cohomology.Hodge.CupProduct
-import Lib.General.Geometry.EtaleCharts
+module
+
+public import Lib.Cohomology.Hodge.CupProduct
+public import Lib.General.Geometry.EtaleCharts
+
+@[expose] public section
 
 /-!
 # Hodge cohomology on algebras with free modules; universal points of charts
@@ -326,7 +330,7 @@ variable {k : Type} [Field k] {d : ℕ} {X : CommAlg k ⥤ Type 1} (a : EtaleCha
 /-- Étale maps lift uniquely along square-zero extensions, so exactly one k-algebra map u :
 a.coordRing → a.coordRing ⊕ a.coordRing^d lifts the identity and sends each coordinate x_i to (x_i,
 e_i). -/
-private lemma EtaleChart.existsUnique_univPoint :
+lemma EtaleChart.existsUnique_univPoint :
     ∃! u : a.coordRing ⟶ HodgeTest.sqZeroExt.obj ⟨a.coordRing, Fin d⟩,
       u ≫ baseProj ⟨a.coordRing, Fin d⟩ = 𝟙 a.coordRing ∧
         ∀ i : Fin d, u (a.coordinate i) = (a.coordinate i, single i 1) :=

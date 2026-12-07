@@ -1,4 +1,8 @@
-import Lib.General.Measure.IntegralOperators
+module
+
+public import Lib.General.Measure.IntegralOperators
+
+@[expose] public section
 
 /-!
 # Packing bounds for separated points and Sobolev trace inequalities

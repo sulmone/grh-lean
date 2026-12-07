@@ -1,4 +1,8 @@
-import Lib.Analytic.EntireLFunction
+module
+
+public import Lib.Analytic.EntireLFunction
+
+@[expose] public section
 
 /-!
 # Growth of Dirichlet L-functions near the line `re s = 1`

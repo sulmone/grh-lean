@@ -1,4 +1,8 @@
-import Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth
+module
+
+public import Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth
+
+@[expose] public section
 
 /-!
 # A zero-free region for Dirichlet L-functions

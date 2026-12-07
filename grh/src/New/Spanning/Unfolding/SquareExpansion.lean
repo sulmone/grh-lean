@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.Sum
+module
+
+public import New.Spanning.RemainingTerms.Sum
+
+@[expose] public section
 
 /-!
 # The expansion of the squares and the second moment near the Bessel subgroup

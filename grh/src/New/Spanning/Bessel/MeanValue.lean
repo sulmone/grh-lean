@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Bessel.FrameFibre
-import Lib.DiscreteSeries.Bruhat.ComplexPlace
-import New.Spanning.Bessel.GramSection
+module
+
+public import Lib.DiscreteSeries.Bessel.FrameFibre
+public import Lib.DiscreteSeries.Bruhat.ComplexPlace
+public import New.Spanning.Bessel.GramSection
+
+@[expose] public section
 
 /-!
 # The mean value inequality over the Gram matrix of two frames

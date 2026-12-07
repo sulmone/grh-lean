@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Bessel.SchurBound
-import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
-import New.Spanning.Bessel.Basic
+module
+
+public import Lib.DiscreteSeries.Bessel.SchurBound
+public import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+public import New.Spanning.Bessel.Basic
+
+@[expose] public section
 
 /-!
 # Normalisation of a Bessel function and of its cut

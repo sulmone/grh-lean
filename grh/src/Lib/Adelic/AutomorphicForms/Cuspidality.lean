@@ -1,7 +1,11 @@
-import Lib.Adelic.Adeles.SemilocalProducts
-import Lib.Adelic.AutomorphicForms.UnipotentRadical
-import Lib.Weil.Construction.AdelicRepresentation
-import Lib.Weil.Unramified.HeckeGL
+module
+
+public import Lib.Adelic.Adeles.SemilocalProducts
+public import Lib.Adelic.AutomorphicForms.UnipotentRadical
+public import Lib.Weil.Construction.AdelicRepresentation
+public import Lib.Weil.Unramified.HeckeGL
+
+@[expose] public section
 
 /-!
 # Cuspidality bounds, unipotent reduction, rapid decay and finite dimension of forms
@@ -84,8 +88,10 @@ noncomputable def cuspConst (E n : Type) [Field E] [CMType E] [Fintype n] (N : �
 
 lemma one_le_cuspConst (E n : Type) [Field E] [CMType E] [Fintype n] (N : ℕ) :
     1 ≤ cuspConst E n N := by
-  rw [cuspConst, rootDiscr, ← add_assoc]
-  bound
+  have h_rd : 0 ≤ rootDiscr E := (rootDiscr_pos E).le
+  rw [cuspConst, ← add_assoc]
+  linarith [show 0 ≤ 8 * (Core.numInfPlaces E * Fintype.card n) * rootDiscr E +
+    48 * Fintype.card n ^ 6 * Core.numInfPlaces E ^ 2 * N by positivity]
 
 variable {E n : Type} [Field E] [CMType E] [Fintype n] [DecidableEq n] {s : n → ℤˣ}
   {V : Space E n s} {F : G E s → ℂ} {B : ℕ} {e : GInf E s → ℂ}

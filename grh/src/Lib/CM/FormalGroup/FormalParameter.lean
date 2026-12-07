@@ -1,5 +1,9 @@
-import Lib.CM.FormalGroup.InseparableDegree
-import Lib.CM.Integrality.LogTheta
+module
+
+public import Lib.CM.FormalGroup.InseparableDegree
+public import Lib.CM.Integrality.LogTheta
+
+@[expose] public section
 
 /-!
 # The formal parameter

@@ -1,4 +1,8 @@
-import Lib.ClassField.GreenbergWiles.Relations
+module
+
+public import Lib.ClassField.GreenbergWiles.Relations
+
+@[expose] public section
 
 /-!
 # Relations modulo ℓ

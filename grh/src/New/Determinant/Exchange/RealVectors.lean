@@ -1,4 +1,8 @@
-import New.Determinant.Exchange.LargeTriple
+module
+
+public import New.Determinant.Exchange.LargeTriple
+
+@[expose] public section
 
 /-!
 # Smooth local Witt theorem and the exchange identity for `V' ⊕ W₁` and `V'`

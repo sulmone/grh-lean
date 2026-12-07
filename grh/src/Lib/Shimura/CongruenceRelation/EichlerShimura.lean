@@ -1,4 +1,8 @@
-import Lib.Cohomology.SmoothBaseChange
+module
+
+public import Lib.Cohomology.SmoothBaseChange
+
+@[expose] public section
 
 /-!
 # The congruence relation and the trivial action of inertia on ℓ-adic cohomology

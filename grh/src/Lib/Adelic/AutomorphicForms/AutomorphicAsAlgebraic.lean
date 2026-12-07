@@ -1,5 +1,9 @@
-import Lib.Adelic.AutomorphicForms.RealConvolution
-import Lib.GLn.SchurModule.SchurNorm
+module
+
+public import Lib.Adelic.AutomorphicForms.RealConvolution
+public import Lib.GLn.SchurModule.SchurNorm
+
+@[expose] public section
 
 /-!
 # Automorphic forms on standard definite spaces as algebraic forms

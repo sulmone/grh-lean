@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.PartnerAlgebra
+module
+
+public import Lib.General.LinearAlgebra.PartnerAlgebra
+
+@[expose] public section
 
 /-!
 # The Gram matrix of a space is invertible and hermitian; group elements from isometries

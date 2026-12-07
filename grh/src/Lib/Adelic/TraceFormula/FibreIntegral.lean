@@ -1,5 +1,9 @@
-import Lib.Adelic.TraceFormula.TestFunction
-import Lib.DiscreteSeries.Haar.CayleyChart
+module
+
+public import Lib.Adelic.TraceFormula.TestFunction
+public import Lib.DiscreteSeries.Haar.CayleyChart
+
+@[expose] public section
 
 /-!
 # Integration over the fibres of a conjugation map

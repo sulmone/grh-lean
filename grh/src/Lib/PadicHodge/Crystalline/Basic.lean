@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.DecompositionCompletion
-import Lib.PadicHodge.PeriodRings.DeRhamPeriods
+module
+
+public import Lib.ClassField.Places.DecompositionCompletion
+public import Lib.PadicHodge.PeriodRings.DeRhamPeriods
+
+@[expose] public section
 
 /-!
 # Crystalline and potentially crystalline representations and admissibility

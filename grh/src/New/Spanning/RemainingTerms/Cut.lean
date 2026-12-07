@@ -1,5 +1,9 @@
-import New.Spanning.RemainingTerms.LinkLattice
-import New.Spanning.RemainingTerms.LinkVectors
+module
+
+public import New.Spanning.RemainingTerms.LinkLattice
+public import New.Spanning.RemainingTerms.LinkVectors
+
+@[expose] public section
 
 /-!
 # The cut: from the lattice of a link to the vectors common to two links

@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.FloorMeasures
-import Lib.SiegelWeil.Mass
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorMeasures
+public import Lib.SiegelWeil.Mass
+
+@[expose] public section
 
 /-!
 # Local measure bounds and local densities at a finite place

@@ -1,5 +1,9 @@
-import Lib.LocalGL.Iwahori.QuadraticRelation
-import Lib.LocalGL.Shintani.LiftingGreenCharacters
+module
+
+public import Lib.LocalGL.Iwahori.QuadraticRelation
+public import Lib.LocalGL.Shintani.LiftingGreenCharacters
+
+@[expose] public section
 
 /-!
 # Sorted exponents at pro-p Iwahori level

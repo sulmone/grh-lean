@@ -1,6 +1,10 @@
-import New.UpperBound.Seesaw.AdmissibleEvaluation
-import New.UpperBound.Seesaw.LevelIdeles
-import New.UpperBound.Size.ShortColumns
+module
+
+public import New.UpperBound.Seesaw.AdmissibleEvaluation
+public import New.UpperBound.Seesaw.LevelIdeles
+public import New.UpperBound.Size.ShortColumns
+
+@[expose] public section
 
 /-!
 # Evaluated data as admissible combinations of glued translates of the vacuum

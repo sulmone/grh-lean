@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Theta.FockDualPair
+module
+
+public import Lib.DiscreteSeries.Theta.FockDualPair
+
+@[expose] public section
 
 /-!
 # Weights of matched pairs and uniqueness of joint harmonics in Fock space

@@ -1,5 +1,9 @@
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
-import New.Spanning.SecondMoment.PositiveType
+module
+
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+public import New.Spanning.SecondMoment.PositiveType
+
+@[expose] public section
 
 /-!
 # Few translates fill

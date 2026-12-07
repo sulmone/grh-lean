@@ -1,5 +1,9 @@
-import Lib.Adelic.Unitary.RationalPoints
-import Lib.DiscreteSeries.Rigidity.KernelFixes
+module
+
+public import Lib.Adelic.Unitary.RationalPoints
+public import Lib.DiscreteSeries.Rigidity.KernelFixes
+
+@[expose] public section
 
 /-!
 # Graded hermitian spaces X ⊕ J_s, Bessel subgroups, the map T, and c_λ in a frame
@@ -137,12 +141,18 @@ def unipotent : Subgroup (G E ε) :=
 /-- The homomorphism from the adelic unitary group of the standard definite space on X to that
 of V, acting on X and fixing the string vectors. -/
 def inclX : G E (1 : X → ℤˣ) →* G E ε :=
-  ((U.reindex Y.indexEquiv (by
-        -- The Gram matrix in the adeles is block diagonal with the standard form on X; the block of
-        -- the string is found by unification. The rewrite has to unfold `gradedGram`, hence `erw`.
-        erw [Y.gram_eq, ← submatrix_map]
-        aesop (add simp fromBlocks_map))).trans V.toRatCoords.symm).toMonoidHom.comp
-    ((U.sum rfl).comp ((G.toUnitary (s := 1)).toMonoidHom.prod 1))
+  let B : Matrix (Fin s) (Fin s) (𝔸 E) :=
+    (of fun a b : Fin s ↦ if a = b.rev then (if a = b then -N else 1) else 0).map toAdele
+  ((U.reindex (J := fromBlocks (stdForm E (1 : X → ℤˣ)) 0 0 B) Y.indexEquiv (by
+        rw [Y.gram_eq, gradedGram, gradedBlocks, ← submatrix_map, fromBlocks_map]
+        congr 2
+        · refine Matrix.ext fun i j ↦ ?_
+          by_cases h : i = j <;> simp [h, stdForm]
+          rfl
+        · simp
+        · simp)).trans V.toRatCoords.symm).toMonoidHom.comp
+    ((U.sum (J := stdForm E (1 : X → ℤˣ)) (J' := B) rfl).comp
+      ((G.toUnitary (s := 1)).toMonoidHom.prod 1))
 
 /-- In rational coordinates, `Y.inclX h` is block diagonal: the matrix of `h` on `X` and the
 identity on the string. -/

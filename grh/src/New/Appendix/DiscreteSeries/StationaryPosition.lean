@@ -1,6 +1,10 @@
-import Lib.General.Algebra.ResidueSums
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
-import New.Appendix.DiscreteSeries.Positions
+module
+
+public import Lib.General.Algebra.ResidueSums
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+public import New.Appendix.DiscreteSeries.Positions
+
+@[expose] public section
 
 /-!
 # The stationary position

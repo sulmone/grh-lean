@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.Tower.FiniteTateIntegral
-import New.Determinant.Twist.FitTwists
+module
+
+public import Lib.SiegelWeil.Tower.FiniteTateIntegral
+public import New.Determinant.Twist.FitTwists
+
+@[expose] public section
 
 /-!
 # The algebraic part as a Hecke L-value, and products of L-values of twists

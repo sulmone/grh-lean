@@ -1,5 +1,9 @@
-import New.OneLift.ComparisonOperator.ExchangeData
-import New.UpperBound.Seesaw.EdgePairEvaluation
+module
+
+public import New.OneLift.ComparisonOperator.ExchangeData
+public import New.UpperBound.Seesaw.EdgePairEvaluation
+
+@[expose] public section
 
 /-!
 # Valuations of the chosen ideles, and lattices and levels at the chosen places

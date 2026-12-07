@@ -1,4 +1,8 @@
-import New.Derivatives.FormalGroup.ThetaProducts
+module
+
+public import New.Derivatives.FormalGroup.ThetaProducts
+
+@[expose] public section
 
 /-!
 # Derivatives of integral expansions

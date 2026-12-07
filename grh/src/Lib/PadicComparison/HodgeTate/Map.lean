@@ -1,4 +1,8 @@
-import Lib.PadicComparison.Primitive.PeriodCoefficients
+module
+
+public import Lib.PadicComparison.Primitive.PeriodCoefficients
+
+@[expose] public section
 
 /-!
 # The Hodge–Tate maps λ_h on pairs (S, M): construction, properties and restriction

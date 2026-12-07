@@ -1,5 +1,9 @@
-import Lib.General.NumberTheory.ImaginaryQuadraticField
-import Lib.Shimura.ComplexTheta.DimensionFormula
+module
+
+public import Lib.General.NumberTheory.ImaginaryQuadraticField
+public import Lib.Shimura.ComplexTheta.DimensionFormula
+
+@[expose] public section
 
 /-!
 # Sigma and Weierstrass functions, lattice invariants and lattices with complex multiplication

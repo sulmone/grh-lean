@@ -1,6 +1,10 @@
-import Lib.Weil.DualPair.KernelLaws
-import New.Derivatives.Vacuum.Divisibility
-import New.UpperBound.Kernels.JetConjugatesAndBounds
+module
+
+public import Lib.Weil.DualPair.KernelLaws
+public import New.Derivatives.Vacuum.Divisibility
+public import New.UpperBound.Kernels.JetConjugatesAndBounds
+
+@[expose] public section
 
 /-!
 # p-adic gauge bounds for one theta lift and data from functions modulo an ideal

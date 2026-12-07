@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.RightDerivatives
-import Lib.Weil.Fock.PolynomialVectors
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.RightDerivatives
+public import Lib.Weil.Fock.PolynomialVectors
+
+@[expose] public section
 
 /-!
 # Harmonic matrix coefficients of the Weil representation and oscillator pairs on matrices

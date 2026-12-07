@@ -1,4 +1,8 @@
-import Lib.PadicHodge.PeriodRings.Ainf
+module
+
+public import Lib.PadicHodge.PeriodRings.Ainf
+
+@[expose] public section
 
 /-!
 # The period rings A, B⁺, B and B_dR⁺: θ, Frobenius, domains and contraction

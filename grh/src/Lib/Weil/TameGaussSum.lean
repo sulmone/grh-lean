@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.LocalFactors
+module
+
+public import Lib.Adelic.Adeles.LocalFactors
+
+@[expose] public section
 
 /-!
 # Tame local characters, integral frames and the local Gauss sum

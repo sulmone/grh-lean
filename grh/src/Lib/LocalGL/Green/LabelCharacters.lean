@@ -1,5 +1,9 @@
-import Lib.General.Geometry.GaloisCovers
-import Lib.LocalGL.Shintani.CosetDescent
+module
+
+public import Lib.General.Geometry.GaloisCovers
+public import Lib.LocalGL.Shintani.CosetDescent
+
+@[expose] public section
 
 /-!
 # Label characters Ξ_c: orthonormality, central idempotents and twisting by χ∘det

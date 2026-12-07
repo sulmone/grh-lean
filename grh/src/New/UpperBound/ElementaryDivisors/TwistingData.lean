@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.Basic
-import Lib.General.Groups.BesselGroups
+module
+
+public import Lib.GLn.SchurModule.Basic
+public import Lib.General.Groups.BesselGroups
+
+@[expose] public section
 
 /-!
 # Frobenius cycles, the twisted action of GL_k(W), depth and defect

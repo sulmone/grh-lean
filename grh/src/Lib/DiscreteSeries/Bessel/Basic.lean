@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.FloorMeasures
-import Lib.DiscreteSeries.Haar.CayleyChart
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorMeasures
+public import Lib.DiscreteSeries.Haar.CayleyChart
+
+@[expose] public section
 
 /-!
 # The real unitary group G₁, unipotent coordinates and Bessel functions

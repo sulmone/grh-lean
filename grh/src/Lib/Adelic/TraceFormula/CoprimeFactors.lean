@@ -1,5 +1,9 @@
-import Lib.Adelic.TraceFormula.FibreIntegral
-import Lib.General.LinearAlgebra.Eigenvalues
+module
+
+public import Lib.Adelic.TraceFormula.FibreIntegral
+public import Lib.General.LinearAlgebra.Eigenvalues
+
+@[expose] public section
 
 /-!
 # Coprime factors

@@ -1,4 +1,8 @@
-import Lib.Weil.Fock.Basic
+module
+
+public import Lib.Weil.Fock.Basic
+
+@[expose] public section
 
 /-!
 # Moments on Fock space, approximation by polynomial vectors, bounds for functionals

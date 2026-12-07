@@ -1,7 +1,11 @@
-import Lib.Adelic.Reduction.DefiniteClassSums
-import Lib.GLn.SchurModule.SchurOrthogonality
-import Lib.GaloisRep.Main.Defs
-import Lib.Weil.Construction.ThetaJets
+module
+
+public import Lib.Adelic.Reduction.DefiniteClassSums
+public import Lib.GLn.SchurModule.SchurOrthogonality
+public import Lib.GaloisRep.Main.Defs
+public import Lib.Weil.Construction.ThetaJets
+
+@[expose] public section
 
 /-!
 # Algebraic forms on definite unitary groups, their pairing and Harish-Chandra parameters

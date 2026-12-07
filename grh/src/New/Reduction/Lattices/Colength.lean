@@ -1,4 +1,8 @@
-import Lib.General.Algebra.FittingIdealsAndLengths
+module
+
+public import Lib.General.Algebra.FittingIdealsAndLengths
+
+@[expose] public section
 
 /-!
 # Colength of modules, and endomorphisms surjective up to a bounded colength

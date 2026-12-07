@@ -1,6 +1,10 @@
-import Lib.ClassField.GreenbergWiles.RelationsModL
-import Lib.GaloisRep.Main.Defs
-import New.Congruences.FirstOrder.EvenClasses
+module
+
+public import Lib.ClassField.GreenbergWiles.RelationsModL
+public import Lib.GaloisRep.Main.Defs
+public import New.Congruences.FirstOrder.EvenClasses
+
+@[expose] public section
 
 /-!
 # Kummer maps

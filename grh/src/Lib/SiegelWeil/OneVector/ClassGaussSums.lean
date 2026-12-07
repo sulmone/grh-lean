@@ -1,4 +1,8 @@
-import Lib.SiegelWeil.OneVector.ResidueClasses
+module
+
+public import Lib.SiegelWeil.OneVector.ResidueClasses
+
+@[expose] public section
 
 /-!
 # Gauss sums of classes modulo a lattice at a finite place

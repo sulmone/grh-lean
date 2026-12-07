@@ -1,6 +1,10 @@
-import Lib.Cohomology.Etale.ProperFunctors
-import Lib.Cohomology.ProjectiveLine.ChernClass
-import Lib.Cohomology.ProperBaseChange.SubringSplitting
+module
+
+public import Lib.Cohomology.Etale.ProperFunctors
+public import Lib.Cohomology.ProjectiveLine.ChernClass
+public import Lib.Cohomology.ProperBaseChange.SubringSplitting
+
+@[expose] public section
 
 /-!
 # Proper base change over AIC valuation rings and its consequences for ℤ/ℓ-cohomology
@@ -141,7 +145,7 @@ variable {Y : PointFunctor} {D P : CommRingCat} {s : Y ⟶ reprBy D} {ξ : Y.obj
 /-- For a place `y` with values in `C` that vanishes on the maximal ideal `q` of `P`, the ring map
 from `finiteValueSubring z y` to `C` that sends the residue of `t` to the value of `y` at `t`. It
 is well defined: a pair `(t, c)` of the graph `placeGraph y` with `t ∈ q` has `c = 0`. -/
-private def New.Variety.ResiduePlace.residueValue {C : CommRingCat} (y : killingPlaces z q C) :
+def New.Variety.ResiduePlace.residueValue {C : CommRingCat} (y : killingPlaces z q C) :
     finiteValueSubring z y →+* C :=
   .liftOfSurjective _ (rangeRestrict_surjective _)
     ⟨(snd P C).domRestrict (placeGraph y.val), fun w hw ↦
@@ -150,14 +154,14 @@ private def New.Variety.ResiduePlace.residueValue {C : CommRingCat} (y : killing
           (congrArg Subtype.val (RingHom.mem_ker.mp hw))))⟩
 
 /-- `residueValue y` sends the residue of `t` to `c` when `(t, c)` lies in the graph of `y`. -/
-private lemma New.Variety.ResiduePlace.residueValue_apply {C : CommRingCat}
+lemma New.Variety.ResiduePlace.residueValue_apply {C : CommRingCat}
     {y : killingPlaces z q C} {t : P} {c : C} (h_graph : (t, c) ∈ placeGraph y.val) :
     residueValue y ⟨_, ⟨(t, c), h_graph⟩, rfl⟩ = c :=
   liftOfSurjective_comp_apply ..
 
 /-- For a place `x` that is finite on `B` and kills `J`, the restriction of `residueValue x` to `B`
 kills the ideal `J B`. -/
-private lemma New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp
+lemma New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp
     {B : absIntegrallyClosedSubrings ((algebraMap P q.ResidueField).comp (baseRingMap s ξ).hom)}
     {C : CommRingCat} (x : (placesFiniteOn z J B.val).toFunctor.obj C) :
     extendedIdeal J ((algebraMap P q.ResidueField).comp (baseRingMap s ξ).hom) B ≤

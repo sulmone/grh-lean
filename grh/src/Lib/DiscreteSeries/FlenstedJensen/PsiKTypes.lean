@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
-import Lib.General.NumberTheory.FrobeniusOrbits
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
+public import Lib.General.NumberTheory.FrobeniusOrbits
+
+@[expose] public section
 
 /-!
 # First properties of c_λ and its K-types

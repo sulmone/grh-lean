@@ -1,5 +1,9 @@
-import New.Spanning.RemainingTerms.Box
-import New.UpperBound.Size.ShortColumns
+module
+
+public import New.Spanning.RemainingTerms.Box
+public import New.UpperBound.Size.ShortColumns
+
+@[expose] public section
 
 /-!
 # Explicit bound for the number of classes in the genus

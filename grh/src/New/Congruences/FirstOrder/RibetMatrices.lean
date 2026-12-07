@@ -1,4 +1,8 @@
-import New.Congruences.FirstOrder.FittingBlock
+module
+
+public import New.Congruences.FirstOrder.FittingBlock
+
+@[expose] public section
 
 /-!
 # Tied rows and the matrices of Ribet's method to first order

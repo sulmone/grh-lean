@@ -1,4 +1,8 @@
-import Lib.GLn.Branching.NormBound
+module
+
+public import Lib.GLn.Branching.NormBound
+
+@[expose] public section
 
 /-!
 # Branching from GL(n+1) to GL(n) × GL(1): integral equivariant branching maps

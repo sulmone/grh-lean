@@ -1,4 +1,8 @@
-import New.Derivatives.Sharpness.LeastValuation
+module
+
+public import New.Derivatives.Sharpness.LeastValuation
+
+@[expose] public section
 
 /-!
 # Least valuations along couplings

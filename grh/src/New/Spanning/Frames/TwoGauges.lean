@@ -1,4 +1,8 @@
-import New.Spanning.Frames.Lengths
+module
+
+public import New.Spanning.Frames.Lengths
+
+@[expose] public section
 
 /-!
 # Comparing the lengths at two points; minors and heads

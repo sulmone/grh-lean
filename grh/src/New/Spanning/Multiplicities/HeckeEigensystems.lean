@@ -1,5 +1,9 @@
-import Lib.Adelic.TraceFormula.LevelAlgebra
-import New.UpperBound.Objects.Rows
+module
+
+public import Lib.Adelic.TraceFormula.LevelAlgebra
+public import New.UpperBound.Objects.Rows
+
+@[expose] public section
 
 /-!
 # Spherical Hecke operators away from the level, and eigensystems

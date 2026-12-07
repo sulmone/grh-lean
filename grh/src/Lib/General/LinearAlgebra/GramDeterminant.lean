@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.MinorProducts
+module
+
+public import Lib.General.LinearAlgebra.MinorProducts
+
+@[expose] public section
 
 /-!
 # Gram determinants

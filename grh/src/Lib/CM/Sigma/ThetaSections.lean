@@ -1,5 +1,9 @@
-import Lib.General.Analysis.MeanValueAndTaylor
-import Lib.General.NumberTheory.SUnitsAndClassNumber
+module
+
+public import Lib.General.Analysis.MeanValueAndTaylor
+public import Lib.General.NumberTheory.SUnitsAndClassNumber
+
+@[expose] public section
 
 /-!
 # Theta functions of a CM elliptic curve: Weierstrass equation and spanning monomials

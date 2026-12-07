@@ -1,4 +1,8 @@
-import Lib.Weil.MixedModel.NamedData
+module
+
+public import Lib.Weil.MixedModel.NamedData
+
+@[expose] public section
 
 /-!
 # Hom(S,T), the Weil representation and theta kernel of a pair, and data modulo an ideal

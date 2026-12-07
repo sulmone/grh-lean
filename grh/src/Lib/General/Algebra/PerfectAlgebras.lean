@@ -1,4 +1,8 @@
-import Lib.PadicComparison.Descent.TestCovers
+module
+
+public import Lib.PadicComparison.Descent.TestCovers
+
+@[expose] public section
 
 /-!
 # Perfect algebras, étale algebras over perfect rings, and constant Laurent polynomials

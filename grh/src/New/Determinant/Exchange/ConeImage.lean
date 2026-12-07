@@ -1,6 +1,10 @@
-import Lib.Adelic.Witt.SmoothWitt
-import Lib.SiegelWeil.Tower.LargeSideConstantTerm
-import Lib.Weil.MixedModel.TargetZeroTerm
+module
+
+public import Lib.Adelic.Witt.SmoothWitt
+public import Lib.SiegelWeil.Tower.LargeSideConstantTerm
+public import Lib.Weil.MixedModel.TargetZeroTerm
+
+@[expose] public section
 
 /-!
 # The image of the cone integral

@@ -1,6 +1,10 @@
-import Lib.GLn.SchurModule.SchurNorm
-import Lib.General.LinearAlgebra.BlockEmbeddings
-import Lib.General.LinearAlgebra.MatrixNormBounds
+module
+
+public import Lib.GLn.SchurModule.SchurNorm
+public import Lib.General.LinearAlgebra.BlockEmbeddings
+public import Lib.General.LinearAlgebra.MatrixNormBounds
+
+@[expose] public section
 
 /-!
 # Duality of integral GL(n) representations, mixed weights and the Cartan product

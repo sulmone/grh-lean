@@ -1,6 +1,10 @@
-import Lib.Cohomology.Etale.FilteredLimits
-import Lib.General.Algebra.CohomologyBaseChange
-import Lib.General.Geometry.EtaleCharts
+module
+
+public import Lib.Cohomology.Etale.FilteredLimits
+public import Lib.General.Algebra.CohomologyBaseChange
+public import Lib.General.Geometry.EtaleCharts
+
+@[expose] public section
 
 /-!
 # p-adic tests: tilts, Fontaine's map, covers by tests and flat base change

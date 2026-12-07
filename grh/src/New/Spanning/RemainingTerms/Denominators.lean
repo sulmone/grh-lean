@@ -1,4 +1,8 @@
-import New.Spanning.Unfolding.TermStructure
+module
+
+public import New.Spanning.Unfolding.TermStructure
+
+@[expose] public section
 
 /-!
 # Denominators: bases of `A⁺ / I_γ` and `γ A⁺ / I_γ`

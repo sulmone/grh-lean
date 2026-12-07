@@ -1,4 +1,8 @@
-import Lib.General.Geometry.PointsOfProperSchemes
+module
+
+public import Lib.General.Geometry.PointsOfProperSchemes
+
+@[expose] public section
 
 /-!
 # Étale coordinates at zero, infinitesimal points and unramified torsion

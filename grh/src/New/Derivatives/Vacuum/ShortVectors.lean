@@ -1,4 +1,8 @@
-import New.Derivatives.Field.ChosenPlaces
+module
+
+public import New.Derivatives.Field.ChosenPlaces
+
+@[expose] public section
 
 /-!
 # Tight frames in `𝔞₀`

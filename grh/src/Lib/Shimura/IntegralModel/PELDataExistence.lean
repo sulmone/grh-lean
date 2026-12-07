@@ -1,5 +1,9 @@
-import Lib.GaloisRep.Main.QuadraticStep
-import Lib.Shimura.HeckeTower.Model
+module
+
+public import Lib.GaloisRep.Main.QuadraticStep
+public import Lib.Shimura.HeckeTower.Model
+
+@[expose] public section
 
 /-!
 # Existence of PEL data at levels good at all safe places, with the form ξ and a Lagrangian

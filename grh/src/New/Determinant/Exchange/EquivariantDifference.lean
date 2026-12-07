@@ -1,4 +1,8 @@
-import New.Determinant.Exchange.MatchingPartners
+module
+
+public import New.Determinant.Exchange.MatchingPartners
+
+@[expose] public section
 
 /-!
 # The difference in the exchange identity as an equivariant lift

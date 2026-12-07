@@ -1,5 +1,9 @@
-import Lib.General.Groups.BesselGroups
-import Lib.General.Measure.IntegralOperators
+module
+
+public import Lib.General.Groups.BesselGroups
+public import Lib.General.Measure.IntegralOperators
+
+@[expose] public section
 
 /-!
 # Sieve systems over places: products, positivity and lower semicontinuity

@@ -1,4 +1,8 @@
-import Lib.Analytic.ZeroSymmetry
+module
+
+public import Lib.Analytic.ZeroSymmetry
+
+@[expose] public section
 
 /-!
 # A small nonzero integer in all Stickelberger ideals via Voronoi's congruence

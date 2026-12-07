@@ -1,4 +1,8 @@
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Unfolding over orbits and integration in Iwasawa coordinates

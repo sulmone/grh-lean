@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Haar.CayleyChart
+module
+
+public import Lib.DiscreteSeries.Haar.CayleyChart
+
+@[expose] public section
 
 /-!
 # Coordinates for the Gram map

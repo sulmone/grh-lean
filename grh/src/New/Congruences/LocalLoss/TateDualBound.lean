@@ -1,4 +1,8 @@
-import New.Congruences.LocalLoss.CrystallineCocycles
+module
+
+public import New.Congruences.LocalLoss.CrystallineCocycles
+
+@[expose] public section
 
 /-!
 # A bound for non-crystalline cocycles modulo `ℓ ^ m` by the Tate dual lattice

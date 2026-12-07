@@ -1,4 +1,8 @@
-import New.UpperBound.Size.ClassCount
+module
+
+public import New.UpperBound.Size.ClassCount
+
+@[expose] public section
 
 /-!
 # Numerical inequalities between the parameters of the data

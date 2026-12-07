@@ -1,6 +1,10 @@
-import Lib.Adelic.TraceFormula.CuspidalComparison
-import Lib.Adelic.TraceFormula.CuspidalType
-import New.Determinant.Norms.AdjointThetaLift
+module
+
+public import Lib.Adelic.TraceFormula.CuspidalComparison
+public import Lib.Adelic.TraceFormula.CuspidalType
+public import New.Determinant.Norms.AdjointThetaLift
+
+@[expose] public section
 
 /-!
 # Equality of multiplicities

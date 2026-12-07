@@ -1,4 +1,8 @@
-import Lib.GaloisRep.Main.OddRank
+module
+
+public import Lib.GaloisRep.Main.OddRank
+
+@[expose] public section
 
 /-!
 # Local-global compatibility for the ℓ-adic avatar of an algebraic Hecke character

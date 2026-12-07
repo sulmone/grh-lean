@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.Cut
+module
+
+public import New.Spanning.RemainingTerms.Cut
+
+@[expose] public section
 
 /-!
 # The gain: a discriminant bound for the common lattice of two terms over one block

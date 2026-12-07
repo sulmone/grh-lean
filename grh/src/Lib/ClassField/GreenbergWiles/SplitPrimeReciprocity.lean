@@ -1,4 +1,8 @@
-import Lib.ClassField.GreenbergWiles.SelmerLevels
+module
+
+public import Lib.ClassField.GreenbergWiles.SelmerLevels
+
+@[expose] public section
 
 /-!
 # Trivialised cocycles and power residue relations at split primes

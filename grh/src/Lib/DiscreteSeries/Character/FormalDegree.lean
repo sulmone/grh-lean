@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Character.MultiplicityOrbitalIntegral
-import Lib.DiscreteSeries.Character.OpenOrbitIntegral
+module
+
+public import Lib.DiscreteSeries.Character.MultiplicityOrbitalIntegral
+public import Lib.DiscreteSeries.Character.OpenOrbitIntegral
+
+@[expose] public section
 
 /-!
 # Harish-Chandra's formula for formal degrees and stable orbital integrals

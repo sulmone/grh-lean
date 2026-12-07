@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Bruhat.FloorGroups
-import Lib.General.Measure.IntegralOperators
-import Lib.General.Measure.QuadricDisintegration
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorGroups
+public import Lib.General.Measure.IntegralOperators
+public import Lib.General.Measure.QuadricDisintegration
+
+@[expose] public section
 
 /-!
 # Heisenberg elements, measures of the floors, hyperbolic bases and Plancherel at a place

@@ -1,5 +1,9 @@
-import Lib.Cohomology.Etale.EllAdicCohomology
-import Lib.PadicComparison.Primitive.PeriodCoefficients
+module
+
+public import Lib.Cohomology.Etale.EllAdicCohomology
+public import Lib.PadicComparison.Primitive.PeriodCoefficients
+
+@[expose] public section
 
 /-!
 # The primitive comparison with period coefficients

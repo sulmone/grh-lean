@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Schur modules: semi-invariants, minors, Fock pairing, Schur and Gram matrices

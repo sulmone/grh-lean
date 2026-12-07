@@ -1,4 +1,8 @@
-import Lib.General.Algebra.FittingIdealsAndLengths
+module
+
+public import Lib.General.Algebra.FittingIdealsAndLengths
+
+@[expose] public section
 
 /-!
 # A matrix of relations with small block determinant valuation

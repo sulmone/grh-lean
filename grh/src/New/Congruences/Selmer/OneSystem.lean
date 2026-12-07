@@ -1,5 +1,9 @@
-import Lib.General.Algebra.SharpMinors
-import New.Congruences.Selmer.SelmerData
+module
+
+public import Lib.General.Algebra.SharpMinors
+public import New.Congruences.Selmer.SelmerData
+
+@[expose] public section
 
 /-!
 # The universal twist and one system of equations for all twists

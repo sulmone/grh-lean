@@ -1,4 +1,8 @@
-import Lib.ClassField.GaloisCohomology.ContinuousCocycles
+module
+
+public import Lib.ClassField.GaloisCohomology.ContinuousCocycles
+
+@[expose] public section
 
 /-!
 # Profinite Galois groups: continuity, restriction maps and the Galois correspondence

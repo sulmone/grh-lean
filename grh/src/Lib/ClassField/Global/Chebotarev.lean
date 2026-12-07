@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.NormTheorems
+module
+
+public import Lib.ClassField.Global.NormTheorems
+
+@[expose] public section
 
 /-!
 # Chebotarev: Frobenii at primes of degree one in every nonempty open set

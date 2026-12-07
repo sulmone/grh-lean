@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Holomorphic.HighestVectorExtension
+module
+
+public import Lib.DiscreteSeries.Holomorphic.HighestVectorExtension
+
+@[expose] public section
 
 /-!
 # Integrals of densities over unitary groups and over the flag variety of `K_ℂ`

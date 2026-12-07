@@ -1,5 +1,9 @@
-import Lib.Adelic.Unitary.CongruenceLevels
-import Lib.LocalGL.Iwahori.ParahoricStructure
+module
+
+public import Lib.Adelic.Unitary.CongruenceLevels
+public import Lib.LocalGL.Iwahori.ParahoricStructure
+
+@[expose] public section
 
 /-!
 # Hecke operators of GL_n at a finite place and local criteria for principal level

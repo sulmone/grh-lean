@@ -1,6 +1,10 @@
-import Lib.Adelic.Unitary.ComponentsAndBlockSums
-import Lib.LocalGL.Green.CuspidalFunctions
-import Lib.LocalGL.Shintani.CosetRootChoice
+module
+
+public import Lib.Adelic.Unitary.ComponentsAndBlockSums
+public import Lib.LocalGL.Green.CuspidalFunctions
+public import Lib.LocalGL.Shintani.CosetRootChoice
+
+@[expose] public section
 
 /-!
 # Descent of class functions along a coset and lifts from GL_n(k') ⋊ Gal(k'/k)
@@ -110,7 +114,7 @@ variable {k k' Z : Type*} {k₀ R : Type*} [Field k] [Field k'] [Field k₀] [Al
   {Φ : GalSemidirect k k' n → ℂ} (X : Hall k₀)
 
 /-- Renumbering the rows and columns along `e` commutes with the action of `τ` on the entries. -/
-private lemma reindexGL_comp_galActionGL {n' : Type*} [Fintype n'] [DecidableEq n'] (e : n ≃ n')
+lemma reindexGL_comp_galActionGL {n' : Type*} [Fintype n'] [DecidableEq n'] (e : n ≃ n')
     (τ : Gal(k'/k)) :
     (reindexGL e).toMonoidHom.comp (galActionGL k k' n τ).toMonoidHom =
       (galActionGL k k' n' (MonoidHom.id Gal(k'/k) τ)).toMonoidHom.comp (reindexGL e).toMonoidHom :=

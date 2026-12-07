@@ -1,5 +1,9 @@
-import Lib.General.Analysis.GaussianIntegral
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.General.Analysis.GaussianIntegral
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # Determinants of positive semidefinite matrices, principal minors and hermitian involutions

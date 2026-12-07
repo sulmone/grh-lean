@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.GramMatrix
+module
+
+public import Lib.GLn.SchurModule.GramMatrix
+
+@[expose] public section
 
 /-!
 # Auerbach's lemma, ultrametric matrix bounds and Gram norms

@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.HolomorphicData
+module
+
+public import Lib.Weil.DualPair.HolomorphicData
+
+@[expose] public section
 
 /-!
 # The peaks of a bounded holomorphic form lie away from the cusps

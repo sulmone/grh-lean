@@ -1,5 +1,9 @@
-import New.Derivatives.Vacuum.IntegralVacuum
-import New.Reduction.Zeros.PrimeError
+module
+
+public import New.Derivatives.Vacuum.IntegralVacuum
+public import New.Reduction.Zeros.PrimeError
+
+@[expose] public section
 
 /-!
 # Admissible data

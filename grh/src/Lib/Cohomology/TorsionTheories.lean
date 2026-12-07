@@ -1,8 +1,12 @@
-import Lib.Adelic.Unitary.Defs
-import Lib.Cohomology.Etale.RelativeChains
-import Lib.Cohomology.LerayHirsch
-import Lib.General.Algebra.CohomologyBaseChange
-import Lib.PadicComparison.HodgeTate.ExtCocycles
+module
+
+public import Lib.Adelic.Unitary.Defs
+public import Lib.Cohomology.Etale.RelativeChains
+public import Lib.Cohomology.LerayHirsch
+public import Lib.General.Algebra.CohomologyBaseChange
+public import Lib.PadicComparison.HodgeTate.ExtCocycles
+
+@[expose] public section
 
 /-!
 # Tensoring degree-two classes; cohomology theories with ℓ-torsion coefficients
@@ -448,7 +452,10 @@ def sliceEquiv :
     TotalH (abTensor N (freeAb X)) F ≃+ TotalH (elementsProj X ⋙ N) (elementsProj X ⋙ F) :=
   -- restrict to the points of `X`, then pull back along
   -- `tensorPoint (freeAbMap tautologicalSection)`, the map `n ↦ n ⊗ [tautological point]`
-  AddEquiv.ofBijective ((TotalH.comp _).comp (TotalH.map (restrictAlong (elementsProj X)))) <| by
+  AddEquiv.ofBijective
+      ((TotalH.comp (.homClass (((restrictAlong (elementsProj X)).whiskerLeft
+        (tensorPoint (freeAbMap tautologicalSection))).app N))).comp
+        (TotalH.map (restrictAlong (elementsProj X)))) <| by
     -- by dévissage it suffices to treat `N = ℤ[Y]`, `Y` a sum of representable functors
     -- `h_bij`: the comparison is bijective in every degree at `N`
     have h_bij :=

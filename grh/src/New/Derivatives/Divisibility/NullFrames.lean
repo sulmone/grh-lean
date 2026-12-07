@@ -1,5 +1,9 @@
-import Lib.Cohomology.Etale.Basic
-import Lib.General.Algebra.SeriesCongruences
+module
+
+public import Lib.Cohomology.Etale.Basic
+public import Lib.General.Algebra.SeriesCongruences
+
+@[expose] public section
 
 /-!
 # The change of directions

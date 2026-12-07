@@ -1,4 +1,8 @@
-import Lib.PadicHodge.PeriodRings.DeRhamPeriods
+module
+
+public import Lib.PadicHodge.PeriodRings.DeRhamPeriods
+
+@[expose] public section
 
 /-!
 # Power series charts Λ⟦z⟧ in A_inf: Weierstrass division and fixed elements

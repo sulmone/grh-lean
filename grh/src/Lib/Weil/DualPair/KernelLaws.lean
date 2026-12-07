@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.FiniteAction
+module
+
+public import Lib.Weil.DualPair.FiniteAction
+
+@[expose] public section
 
 /-!
 # Theta kernels of unitary pairs modulo an ideal: formal laws and seesaw identities

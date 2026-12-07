@@ -1,4 +1,8 @@
-import New.Determinant.Exchange.LargeTriple
+module
+
+public import New.Determinant.Exchange.LargeTriple
+
+@[expose] public section
 
 /-!
 # Change of point and sign, and descent of the exchange identity by removing hyperbolic planes
@@ -269,8 +273,12 @@ lemma realSlice_zero_congr (U : Space E b u) (A : W'.Splitting W p) [IsBaseAdapt
   have h_orth : B.kᴴ * W'.J * A.k = 0 := by
     rw [h_frame]
     exact congrArg (·.submatrix e id) A.gram_kk
-  simp [realSlice, matrixToVec_zero, ← Pi.zero_def, IsAdapted.mixedModel,
-    A.zeroTerm_homSource_congr U h_orth h_incl]
+  refine ContinuousLinearMap.ext fun v ↦
+    eq_of_integrated_zeroTerm_eq (isAdapted_homSource A U) fun f ↦ ?_
+  have h_zt := A.zeroTerm_homSource_congr U h_orth h_incl
+  simp only [realSlice, matrixToVec_zero, Pi.zero_apply, Prod.fst_zero, ← Pi.zero_def]
+  rw [← zeroTerm_integrated (isAdapted_homSource A U) v f, ← h_zt]
+  exact zeroTerm_integrated (isAdapted_homSource B U) v f
 
 /-- Let `A` split `card p` hyperbolic planes off `W'`, with complement `W`, and let `B` split
 `card r` planes off `W`, with complement `V'`, both adapted. For a vector `y` of the Fock space of

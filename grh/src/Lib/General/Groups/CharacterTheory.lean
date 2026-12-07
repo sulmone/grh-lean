@@ -1,4 +1,8 @@
-import Lib.Adelic.Unitary.Defs
+module
+
+public import Lib.Adelic.Unitary.Defs
+
+@[expose] public section
 
 /-!
 # Characters of finite groups: averages, virtual characters and central projections

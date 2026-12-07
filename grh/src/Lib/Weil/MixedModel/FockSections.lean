@@ -1,5 +1,9 @@
-import Lib.General.Analysis.MeanValueAndTaylor
-import Lib.Weil.Fock.WeightedNorms
+module
+
+public import Lib.General.Analysis.MeanValueAndTaylor
+public import Lib.Weil.Fock.WeightedNorms
+
+@[expose] public section
 
 /-!
 # Mixed Schrödinger–Fock models and rapid sections with prescribed values

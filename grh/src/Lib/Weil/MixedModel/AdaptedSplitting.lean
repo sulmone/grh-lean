@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.MixedModel
+module
+
+public import Lib.Weil.DualPair.MixedModel
+
+@[expose] public section
 
 /-!
 # Adapted splittings: hyperbolic polarisation, Hom spaces, composition and stages

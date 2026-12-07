@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.Eigenvalues
+module
+
+public import Lib.General.LinearAlgebra.Eigenvalues
+
+@[expose] public section
 
 /-!
 # Amitsur's formula and Ribet's method for matrices over an algebra

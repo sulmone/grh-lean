@@ -1,4 +1,8 @@
-import Lib.SiegelWeil.Tower.LineGaussSums
+module
+
+public import Lib.SiegelWeil.Tower.LineGaussSums
+
+@[expose] public section
 
 /-!
 # Matched functions, sections over GL cosets and same-section pairs of matrix functions

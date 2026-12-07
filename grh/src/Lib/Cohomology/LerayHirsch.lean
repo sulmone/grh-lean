@@ -1,4 +1,8 @@
-import Lib.Cohomology.Hodge.CupProduct
+module
+
+public import Lib.Cohomology.Hodge.CupProduct
+
+@[expose] public section
 
 /-!
 # The Leray–Hirsch map as a map of δ-functors, and dévissage from representable functors

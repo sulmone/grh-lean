@@ -1,7 +1,11 @@
-import Lib.Weil.DualPair.TwoEdges
-import Lib.Weil.MixedModel.AdaptedSplitting
-import Lib.Weil.Periods.ConstantTerm
-import New.UpperBound.Objects.Rows
+module
+
+public import Lib.Weil.DualPair.TwoEdges
+public import Lib.Weil.MixedModel.AdaptedSplitting
+public import Lib.Weil.Periods.ConstantTerm
+public import New.UpperBound.Objects.Rows
+
+@[expose] public section
 
 /-!
 # Finite zero terms and the evaluation of pairs of edges in the tower of spaces `Y_k`
@@ -1161,10 +1165,13 @@ def lastGrading {M : ℕ} (e : D.m = M) : Grading (D.spaceY M) D.N (D.InitIndex 
         N_ne_zero_and_star_eq := by simp [ne]
         genericConst := ⟨1, by simp⟩ }
 
+open scoped TensorProduct in
 /-- The finite evaluation `New.Seesaw.DoubleLiftData.finEval` of the double lift
 Y_{2i} → Y_{2i+1} → Y_{2i+2}: for the middle double lift if i < ϱ, the last double lift if i = ϱ,
 and 0 beyond. -/
-def doubleLiftEvalY (i : ℕ) := by
+def doubleLiftEvalY (i : ℕ) :
+    𝒮 ((D.spaceY (2 * i + 1)).hom (flipSum (D.spaceY (2 * i)) (D.spaceY (2 * i + 2)))) →ₗ[ℂ]
+      (D.homX (2 * i)).finitePart ⊗[ℂ] (D.homX (2 * i + 1)).finitePart := by
   refine if _ : i < D.ϱ then
     (middleDoubleLift (D.gradingY (2 * i)) (D.gradingY (2 * i + 1)) (D.gradingY (2 * i + 2))
       ⟨?_, ?_, ?_, ?_⟩ ?_ ?_).finEval

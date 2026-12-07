@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.ArtinReciprocity
+module
+
+public import Lib.ClassField.Global.ArtinReciprocity
+
+@[expose] public section
 
 /-!
 # Surjectivity of the Artin map, Hasse's norm theorem and norm groups of cyclic extensions

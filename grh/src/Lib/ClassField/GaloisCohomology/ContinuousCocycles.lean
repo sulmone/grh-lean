@@ -1,4 +1,8 @@
-import Lib.ClassField.Places.GaloisDefs
+module
+
+public import Lib.ClassField.Places.GaloisDefs
+
+@[expose] public section
 
 /-!
 # Continuous cohomology of discrete modules: cocycles, H², cyclic classes, local Artin map
@@ -57,7 +61,7 @@ variable {R G M H N : Type*} [CommRing R] [Group G] [TopologicalSpace G] [AddCom
   [Module R M] [TopologicalSpace M] [DiscreteTopology M] (ρ : Representation R G M)
   [Group H] [TopologicalSpace H] [AddCommGroup N] [Module R N] [TopologicalSpace N]
   [DiscreteTopology N] {ρ' : Representation R H N} (φ : H →ₜ* G) (u : M →ₗ[R] N)
-  (h : ∀ (g : H) (m : M), u (ρ (φ g) m) = ρ' g (u m) := by bound)
+  (h : ∀ (g : H) (m : M), u (ρ (φ g) m) = ρ' g (u m))
 
 /-- On a discrete module, scalar multiplication by each constant of `R` is continuous. -/
 instance (priority := 100) : ContinuousConstSMul R M := ⟨by fun_prop⟩
@@ -547,7 +551,7 @@ abbrev restrictTo (U : Subgroup Γ) : DiscreteModule R U := A.restrictAlong (sub
 
 /-- For a subgroup U of Γ, the restriction map H²(Γ,A) → H²(U,A). -/
 abbrev resH2 (U : Subgroup Γ) : A.H2 →ₗ[R] (A.restrictTo U).H2 :=
-  pairMapH2 (subgroupIncl U) LinearMap.id
+  pairMapH2 (subgroupIncl U) LinearMap.id (fun _ _ ↦ rfl)
 
 /-- The linear map H²(Γ,M) → H²(Γ,N) induced by composing cocycles with a Γ-equivariant linear
 map M → N. -/
@@ -574,7 +578,7 @@ lemma IsShortExact.restrictAlong (h_exact : IsShortExact ι π) :
 restricted action. -/
 abbrev submodule : DiscreteModule R Γ := of (A.ρ.subrepresentation W h)
 
-private lemma discreteTopology_quotient : DiscreteTopology (A.V ⧸ W) :=
+lemma discreteTopology_quotient : DiscreteTopology (A.V ⧸ W) :=
   discreteTopology_iff_forall_isOpen.mpr fun s ↦
     (W.isOpenQuotientMap_mkQ.isQuotientMap.isOpen_preimage (s := s)).mp (isOpen_discrete _)
 

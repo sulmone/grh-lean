@@ -1,5 +1,9 @@
-import Lib.GaloisRep.Main.SelmerModules
-import Lib.General.Algebra.BlockFittingBound
+module
+
+public import Lib.GaloisRep.Main.SelmerModules
+public import Lib.General.Algebra.BlockFittingBound
+
+@[expose] public section
 
 /-!
 # Selmer modules with divisible coefficients

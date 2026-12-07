@@ -1,4 +1,8 @@
-import New.Determinant.Exchange.MatchingPartners
+module
+
+public import New.Determinant.Exchange.MatchingPartners
+
+@[expose] public section
 
 /-!
 # Criteria for a function with a matched function to lie in a stable space; vanishing of lifts

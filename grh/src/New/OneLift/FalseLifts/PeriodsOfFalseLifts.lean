@@ -1,4 +1,8 @@
-import New.OneLift.FalseLifts.HyperbolicPlaneStep
+module
+
+public import New.OneLift.FalseLifts.HyperbolicPlaneStep
+
+@[expose] public section
 
 /-!
 # The tower of descents and the periods of false lifts

@@ -1,4 +1,8 @@
-import Lib.ClassField.Local.ArtinMap
+module
+
+public import Lib.ClassField.Local.ArtinMap
+
+@[expose] public section
 
 /-!
 # The global Artin map: product of local symbols, continuity, splitting and norms

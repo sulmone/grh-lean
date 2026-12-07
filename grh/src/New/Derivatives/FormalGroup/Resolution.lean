@@ -1,5 +1,9 @@
-import Lib.CM.Integrality.LogTheta
-import Lib.Weil.Construction.ThetaJets
+module
+
+public import Lib.CM.Integrality.LogTheta
+public import Lib.Weil.Construction.ThetaJets
+
+@[expose] public section
 
 /-!
 # Resolutions of the identity and power series in the compositions `y(μ_i z)`

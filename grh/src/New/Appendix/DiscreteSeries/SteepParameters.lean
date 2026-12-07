@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.MatricesNearIdentity
+module
+
+public import Lib.General.LinearAlgebra.MatricesNearIdentity
+
+@[expose] public section
 
 /-!
 # Steep parameters and the setting of Laplace's method

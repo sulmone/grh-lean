@@ -1,5 +1,9 @@
-import Lib.General.Groups.BesselGroups
-import Lib.General.Groups.CharacterTheory
+module
+
+public import Lib.General.Groups.BesselGroups
+public import Lib.General.Groups.CharacterTheory
+
+@[expose] public section
 
 /-!
 # Hall algebra of class functions: induction product, Mackey formula, Frobenius reciprocity
@@ -415,17 +419,20 @@ instance : CommRing (Hall k) := by
     have h_sums_sub (W : StableSubspace g) :=
       sum_comap (g := W.endOnSub) W.val.subtype (congrFun rfl)
     have h_sums_quot (W : StableSubspace g) :=
-      sum_comap (g' := W.endOnQuot) W.val.mkQ (by aesop)
+      sum_comap (g := g) (g' := W.endOnQuot) W.val.mkQ (fun _ ↦ rfl)
     simp_all [mul_assoc, sum_comm, sum_filter, finsum_eq_sum_of_fintype, sum_mul, mul_sum]
     -- For `U ≤ W`, the quotient of `W` by `U` is the image of `W` in the quotient by `U`.
     congr!
-    apply simClassOf_endOnQuot ((mkQ _).submoduleComap _) ?h_comm _ ?h_surj
-    case h_comm => tauto
-    case h_surj =>
-      rintro ⟨⟨x⟩⟩
-      tauto
-    simp [submoduleComap, ker_restrict]
-    rfl
+    · apply simClassOf_endOnQuot ((mkQ _).submoduleComap _) ?h_comm _ ?h_surj
+      case h_comm => tauto
+      case h_surj =>
+        rintro ⟨⟨x⟩⟩
+        tauto
+      simp [submoduleComap, ker_restrict]
+      rfl
+    · refine simClassOf_endOnQuot ((Submodule.mkQ _).comp (Submodule.mkQ _)) (fun _ ↦ rfl) _
+        ((Submodule.mkQ_surjective _).comp (Submodule.mkQ_surjective _)) ?_
+      simp [StableSubspace.comap, LinearMap.ker_comp]
   · -- Commutativity. Replace `g` by its transpose on the right. Taking annihilators matches the
     -- stable subspaces of `g` and of its transpose, and exchanges restriction and quotient up to
     -- transposition.

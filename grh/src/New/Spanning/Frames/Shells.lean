@@ -1,4 +1,8 @@
-import New.Spanning.Frames.Gains
+module
+
+public import New.Spanning.Frames.Gains
+
+@[expose] public section
 
 /-!
 # The sum over the shells

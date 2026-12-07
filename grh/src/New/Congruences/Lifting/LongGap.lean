@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.SidePoints
+module
+
+public import New.Congruences.Lifting.SidePoints
+
+@[expose] public section
 
 /-!
 # The long gap lemma for a side of a Kummer chart, by expansion in powers of E

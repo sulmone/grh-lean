@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Character.WeylCharacterFormula
+module
+
+public import Lib.DiscreteSeries.Character.WeylCharacterFormula
+
+@[expose] public section
 
 /-!
 # Orbital integrals of discrete series coefficients and Weyl characters of U(n)

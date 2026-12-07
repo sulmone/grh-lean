@@ -1,6 +1,10 @@
-import Lib.Analytic.Landau
-import Lib.Analytic.QuadraticTwist
-import New.Reduction.Zeros.PrimeError
+module
+
+public import Lib.Analytic.Landau
+public import Lib.Analytic.QuadraticTwist
+public import New.Reduction.Zeros.PrimeError
+
+@[expose] public section
 
 /-!
 # The one-sided criterion for a zero-free half-plane

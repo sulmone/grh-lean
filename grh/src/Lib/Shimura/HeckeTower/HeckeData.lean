@@ -1,6 +1,10 @@
-import Lib.General.NumberTheory.ImaginaryQuadraticField
-import Lib.Shimura.Uniformisation.AdelicFrames
-import Lib.Weil.Unramified.HeckeGL
+module
+
+public import Lib.General.NumberTheory.ImaginaryQuadraticField
+public import Lib.Shimura.Uniformisation.AdelicFrames
+public import Lib.Weil.Unramified.HeckeGL
+
+@[expose] public section
 
 /-!
 # Hecke elements in group rings, marked triples, local terms and neat levels

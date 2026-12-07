@@ -1,5 +1,9 @@
-import Lib.Adelic.TraceFormula.Convergence
-import Lib.Adelic.TraceFormula.CoprimeFactors
+module
+
+public import Lib.Adelic.TraceFormula.Convergence
+public import Lib.Adelic.TraceFormula.CoprimeFactors
+
+@[expose] public section
 
 /-!
 # The geometric side, polynomial by polynomial

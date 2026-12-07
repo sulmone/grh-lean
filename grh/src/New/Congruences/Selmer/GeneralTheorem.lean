@@ -1,5 +1,9 @@
-import New.Congruences.Selmer.Line
-import New.Congruences.Selmer.RootsOfUnity
+module
+
+public import New.Congruences.Selmer.Line
+public import New.Congruences.Selmer.RootsOfUnity
+
+@[expose] public section
 
 /-!
 # Twisting, general form

@@ -1,4 +1,8 @@
-import Lib.LocalGL.Iwahori.HeckeDegrees
+module
+
+public import Lib.LocalGL.Iwahori.HeckeDegrees
+
+@[expose] public section
 
 /-!
 # Exponents that survive on spherical vectors, and a Hecke operator on parahoric eigenvectors

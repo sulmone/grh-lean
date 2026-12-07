@@ -1,4 +1,8 @@
-import Lib.GaloisRep.Main.Defs
+module
+
+public import Lib.GaloisRep.Main.Defs
+
+@[expose] public section
 
 /-!
 # Free cocharacter weights force rank n and identify killing polynomials

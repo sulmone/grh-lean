@@ -1,5 +1,9 @@
-import Lib.General.LinearAlgebra.PolarDecomposition
-import Lib.General.NumberTheory.FrobeniusOrbits
+module
+
+public import Lib.General.LinearAlgebra.PolarDecomposition
+public import Lib.General.NumberTheory.FrobeniusOrbits
+
+@[expose] public section
 
 /-!
 # Adelic Minkowski theorems and counts of rational points in boxes

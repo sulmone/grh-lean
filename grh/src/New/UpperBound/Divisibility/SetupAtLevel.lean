@@ -1,4 +1,8 @@
-import New.UpperBound.Divisibility.MarkedPrimes
+module
+
+public import New.UpperBound.Divisibility.MarkedPrimes
+
+@[expose] public section
 
 /-!
 # The places `Σ_N` above N and the set-up at p = N

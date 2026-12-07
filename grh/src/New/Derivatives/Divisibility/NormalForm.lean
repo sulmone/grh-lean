@@ -1,6 +1,10 @@
-import Lib.General.Algebra.SeriesBounds
-import Lib.General.Algebra.SeriesCongruences
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.General.Algebra.SeriesBounds
+public import Lib.General.Algebra.SeriesCongruences
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # Couplings and the normal form

@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.FrameParts
+module
+
+public import New.Spanning.RemainingTerms.FrameParts
+
+@[expose] public section
 
 /-!
 # Counting frames over a lattice of small discriminant

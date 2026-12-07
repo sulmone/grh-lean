@@ -1,4 +1,8 @@
-import New.Spanning.Bessel.LargeFunction
+module
+
+public import New.Spanning.Bessel.LargeFunction
+
+@[expose] public section
 
 /-!
 # Schur's bound for a Bessel function and its derivatives

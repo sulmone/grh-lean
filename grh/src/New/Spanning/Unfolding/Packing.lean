@@ -1,4 +1,8 @@
-import New.Spanning.Unfolding.ReducedPoints
+module
+
+public import New.Spanning.Unfolding.ReducedPoints
+
+@[expose] public section
 
 /-!
 # Class cutoffs and counting frames in boxes

@@ -1,6 +1,10 @@
-import New.Spanning.RemainingTerms.Discriminants
-import New.Spanning.RemainingTerms.OrthogonalLifts
-import New.Spanning.Unfolding.ReducedPoints
+module
+
+public import New.Spanning.RemainingTerms.Discriminants
+public import New.Spanning.RemainingTerms.OrthogonalLifts
+public import New.Spanning.Unfolding.ReducedPoints
+
+@[expose] public section
 
 /-!
 # The lattice of a link

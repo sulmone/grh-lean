@@ -1,6 +1,10 @@
-import New.UpperBound.Divisibility.ChainDatumExpansion
-import New.UpperBound.Divisibility.SetupAtLevel
-import New.UpperBound.Objects.CharactersAtLevel
+module
+
+public import New.UpperBound.Divisibility.ChainDatumExpansion
+public import New.UpperBound.Divisibility.SetupAtLevel
+public import New.UpperBound.Objects.CharactersAtLevel
+
+@[expose] public section
 
 /-!
 # N-adic valuation of the lifts between the X_j at the level prime N

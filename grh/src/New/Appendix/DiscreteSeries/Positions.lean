@@ -1,5 +1,9 @@
-import Lib.Adelic.Witt.WittTheorem
-import New.Appendix.DiscreteSeries.SteepParameters
+module
+
+public import Lib.Adelic.Witt.WittTheorem
+public import New.Appendix.DiscreteSeries.SteepParameters
+
+@[expose] public section
 
 /-!
 # Positions of a smaller unitary group, and the two traces

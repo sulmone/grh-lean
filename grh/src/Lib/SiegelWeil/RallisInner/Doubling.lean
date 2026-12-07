@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.Formula.WeilRange
-import Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients
+module
+
+public import Lib.SiegelWeil.Formula.WeilRange
+public import Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients
+
+@[expose] public section
 
 /-!
 # Doubling: clean data, the doubling identity and the inner product formula

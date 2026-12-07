@@ -1,5 +1,9 @@
-import Lib.Adelic.Adeles.IdeleModulus
-import Lib.GaloisRep.Hilbert90.UnitaryGroups
+module
+
+public import Lib.Adelic.Adeles.IdeleModulus
+public import Lib.GaloisRep.Hilbert90.UnitaryGroups
+
+@[expose] public section
 
 /-!
 # Witt's theorem over fields and over Ô; quasi-reflections, Eichler maps, frames

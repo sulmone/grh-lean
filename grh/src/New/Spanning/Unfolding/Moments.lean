@@ -1,5 +1,9 @@
-import New.Spanning.SecondMoment.FewTranslates
-import New.Spanning.Unfolding.MomentBounds
+module
+
+public import New.Spanning.SecondMoment.FewTranslates
+public import New.Spanning.Unfolding.MomentBounds
+
+@[expose] public section
 
 /-!
 # The second moments of the operators `P* s P`, and good forms

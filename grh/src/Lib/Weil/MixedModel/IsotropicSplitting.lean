@@ -1,5 +1,9 @@
-import Lib.General.LinearAlgebra.Eigenvalues
-import Lib.Weil.Construction.AdelicRepresentation
+module
+
+public import Lib.General.LinearAlgebra.Eigenvalues
+public import Lib.Weil.Construction.AdelicRepresentation
+
+@[expose] public section
 
 /-!
 # Hyperbolic space and splittings of a hermitian space along isotropic subspaces

@@ -1,5 +1,9 @@
-import Lib.PadicHodge.Crystalline.FixedRatios
-import Lib.PadicHodge.Crystalline.HodgeTateJumps
+module
+
+public import Lib.PadicHodge.Crystalline.FixedRatios
+public import Lib.PadicHodge.Crystalline.HodgeTateJumps
+
+@[expose] public section
 
 /-!
 # Bloch–Kato crystalline cocycles: reduction modulo p^m, rank and vanishing

@@ -1,5 +1,9 @@
-import New.Derivatives.Vacuum.JetIntegrality
-import New.Derivatives.Vacuum.ShortVectors
+module
+
+public import New.Derivatives.Vacuum.JetIntegrality
+public import New.Derivatives.Vacuum.ShortVectors
+
+@[expose] public section
 
 /-!
 # Standard data as products of theta functions of the curve

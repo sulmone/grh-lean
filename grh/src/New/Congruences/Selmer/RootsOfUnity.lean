@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.GaussValuation
+module
+
+public import Lib.General.NumberTheory.GaussValuation
+
+@[expose] public section
 
 /-!
 # Roots of unity `ζ` with polynomials hardly more divisible at `ζ - 1` than at given points

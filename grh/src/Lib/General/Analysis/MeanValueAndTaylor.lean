@@ -1,4 +1,8 @@
-import Lib.CM.Sigma.Basic
+module
+
+public import Lib.CM.Sigma.Basic
+
+@[expose] public section
 
 /-!
 # Circle means, Taylor series at zero, a power bound, and smooth matrix operations

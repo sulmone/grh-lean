@@ -1,5 +1,9 @@
-import Lib.Weil.Construction.ProductsAndTransport
-import Lib.Weil.MixedModel.IsotropicSplitting
+module
+
+public import Lib.Weil.Construction.ProductsAndTransport
+public import Lib.Weil.MixedModel.IsotropicSplitting
+
+@[expose] public section
 
 /-!
 # Real data, the entire theta function, and the real vacuum in the mixed model
@@ -123,7 +127,9 @@ variable {E : Type _} [Field E] [CMType E] [WeilData E] {n : Type _} [Fintype n]
 omit [Fintype n] [DecidableEq n] in
 @[fun_prop]
 lemma continuous_realVec :
-    Continuous (realVec : (NumberField.InfinitePlace E × n → ℂ) → n → 𝔸 E) := by continuity
+    Continuous (realVec : (NumberField.InfinitePlace E × n → ℂ) → n → 𝔸 E) :=
+  continuous_pi fun i ↦
+    (continuous_pi fun w ↦ continuous_const.mul (continuous_apply (w, i))).prodMk continuous_const
 
 /-- For f in 𝒮(V), the function Θ_f(y) = θ(ϱ(y)f)·exp(|y|²/2) of a real vector y in Fock
 coordinates, placed in the adelic vectors with finite part zero. -/

@@ -1,4 +1,8 @@
-import Lib.Adelic.Unitary.WeakApproximation
+module
+
+public import Lib.Adelic.Unitary.WeakApproximation
+
+@[expose] public section
 
 /-!
 # Rational points and vectors of spaces under sums, moves and block embeddings

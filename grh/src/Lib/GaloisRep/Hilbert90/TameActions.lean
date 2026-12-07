@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.MatrixPolynomials
+module
+
+public import Lib.General.LinearAlgebra.MatrixPolynomials
+
+@[expose] public section
 
 /-!
 # Hilbert 90 for GL_n and units under tame actions on Artinian, finite or profinite rings

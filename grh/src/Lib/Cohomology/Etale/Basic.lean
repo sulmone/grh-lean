@@ -1,4 +1,8 @@
-import Lib.General.Algebra.AbsIntegrallyClosed
+module
+
+public import Lib.General.Algebra.AbsIntegrallyClosed
+
+@[expose] public section
 
 /-!
 # Cohomology of functors as Ext: test rings, points, functoriality, coefficients

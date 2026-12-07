@@ -1,6 +1,10 @@
-import Lib.Weil.CompactLift.DefiniteThetaLift
-import New.Determinant.Norms.VectorKernel
-import New.UpperBound.Kernels.JetConjugatesAndBounds
+module
+
+public import Lib.Weil.CompactLift.DefiniteThetaLift
+public import New.Determinant.Norms.VectorKernel
+public import New.UpperBound.Kernels.JetConjugatesAndBounds
+
+@[expose] public section
 
 /-!
 # The lift of a character from U(1): kernel, descent and Galois conjugates

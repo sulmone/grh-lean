@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.FilteredLimits
+module
+
+public import Lib.Cohomology.Etale.FilteredLimits
+
+@[expose] public section
 
 /-!
 # The space of places of residue fields and its properness over the base

@@ -1,6 +1,10 @@
-import Lib.Adelic.AutomorphicForms.Cuspidality
-import Lib.Adelic.TraceFormula.IsotropicStabiliser
-import Lib.Adelic.TraceFormula.KernelBound
+module
+
+public import Lib.Adelic.AutomorphicForms.Cuspidality
+public import Lib.Adelic.TraceFormula.IsotropicStabiliser
+public import Lib.Adelic.TraceFormula.KernelBound
+
+@[expose] public section
 
 /-!
 # Convergence of the geometric side

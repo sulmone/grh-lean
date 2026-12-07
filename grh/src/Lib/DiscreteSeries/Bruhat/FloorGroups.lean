@@ -1,4 +1,8 @@
-import Lib.Adelic.Witt.WittTheorem
+module
+
+public import Lib.Adelic.Witt.WittTheorem
+
+@[expose] public section
 
 /-!
 # Floor groups, Weyl elements and the Bessel subgroup of a split unitary group

@@ -1,5 +1,9 @@
-import Lib.ClassField.Global.Chebotarev
-import Lib.Weil.Unramified.SplitHecke
+module
+
+public import Lib.ClassField.Global.Chebotarev
+public import Lib.Weil.Unramified.SplitHecke
+
+@[expose] public section
 
 /-!
 # Weights, Hecke polynomials, eigenforms and the filter of most Frobenii

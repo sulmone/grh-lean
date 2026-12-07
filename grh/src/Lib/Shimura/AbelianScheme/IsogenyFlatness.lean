@@ -1,5 +1,9 @@
-import Lib.General.Geometry.GeometricPoints
-import Lib.General.Geometry.PointsOfProperSchemes
+module
+
+public import Lib.General.Geometry.GeometricPoints
+public import Lib.General.Geometry.PointsOfProperSchemes
+
+@[expose] public section
 
 /-!
 # Isogenies: factorisation of homomorphisms, finiteness and flatness

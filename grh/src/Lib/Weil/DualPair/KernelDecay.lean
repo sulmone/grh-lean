@@ -1,5 +1,9 @@
-import Lib.Weil.DualPair.ShortIsotropicVectors
-import Lib.Weil.DualPair.ThetaLiftConvergence
+module
+
+public import Lib.Weil.DualPair.ShortIsotropicVectors
+public import Lib.Weil.DualPair.ThetaLiftConvergence
+
+@[expose] public section
 
 /-!
 # Rapid decay of theta kernels of unitary dual pairs under support conditions

@@ -1,4 +1,8 @@
-import New.Spanning.Frames.StandardLevel
+module
+
+public import New.Spanning.Frames.StandardLevel
+
+@[expose] public section
 
 /-!
 # Fiber measures of the standard form, and the top quadric by its last entry

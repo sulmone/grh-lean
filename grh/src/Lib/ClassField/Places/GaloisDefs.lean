@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Vocabulary of Galois theory: places, decomposition, Frobenius elements and inertia

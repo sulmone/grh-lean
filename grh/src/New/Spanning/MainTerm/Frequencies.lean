@@ -1,5 +1,9 @@
-import Lib.ClassField.HeckeL.EulerProduct
-import Lib.General.Analysis.PackingAndSobolev
+module
+
+public import Lib.ClassField.HeckeL.EulerProduct
+public import Lib.General.Analysis.PackingAndSobolev
+
+@[expose] public section
 
 /-!
 # Sums over frequencies

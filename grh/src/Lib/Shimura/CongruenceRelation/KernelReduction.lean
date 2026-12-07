@@ -1,4 +1,8 @@
-import Lib.Shimura.HeckeTower.Model
+module
+
+public import Lib.Shimura.HeckeTower.Model
+
+@[expose] public section
 
 /-!
 # Reduction of isogeny kernels: Cartier density, the tangent line and torsion sections

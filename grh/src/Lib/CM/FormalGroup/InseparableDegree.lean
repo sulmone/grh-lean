@@ -1,5 +1,9 @@
-import Lib.CM.FormalGroup.PrimeNotation
-import Lib.CM.Integrality.IsogenyIntegrality
+module
+
+public import Lib.CM.FormalGroup.PrimeNotation
+public import Lib.CM.Integrality.IsogenyIntegrality
+
+@[expose] public section
 
 /-!
 # The inseparable degree

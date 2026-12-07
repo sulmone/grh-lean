@@ -1,7 +1,11 @@
-import Lib.Adelic.Unitary.Defs
-import Lib.Cohomology.Hodge.DiagonalClass
-import Lib.Cohomology.Hodge.Kunneth
-import Lib.General.Algebra.MultivariatePolynomials
+module
+
+public import Lib.Adelic.Unitary.Defs
+public import Lib.Cohomology.Hodge.DiagonalClass
+public import Lib.Cohomology.Hodge.Kunneth
+public import Lib.General.Algebra.MultivariatePolynomials
+
+@[expose] public section
 
 /-!
 # Reduced coincidences and the fixed point formula in Hodge cohomology

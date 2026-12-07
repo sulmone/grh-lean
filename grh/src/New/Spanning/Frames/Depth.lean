@@ -1,4 +1,8 @@
-import New.Spanning.Frames.QuadricPlancherel
+module
+
+public import New.Spanning.Frames.QuadricPlancherel
+
+@[expose] public section
 
 /-!
 # Depth

@@ -1,4 +1,8 @@
-import New.Spanning.Unfolding.Link
+module
+
+public import New.Spanning.Unfolding.Link
+
+@[expose] public section
 
 /-!
 # Links, lifts and gauges of a term

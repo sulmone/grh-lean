@@ -1,5 +1,9 @@
-import Lib.Adelic.Hecke.Basic
-import Lib.General.Groups.BesselGroups
+module
+
+public import Lib.Adelic.Hecke.Basic
+public import Lib.General.Groups.BesselGroups
+
+@[expose] public section
 
 /-!
 # Integral matrices over subrings: Smith normal form, Gelfand's condition and lattices

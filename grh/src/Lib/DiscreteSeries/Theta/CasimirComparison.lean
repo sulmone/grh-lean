@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
-import Lib.DiscreteSeries.Theta.FockDualPair
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
+public import Lib.DiscreteSeries.Theta.FockDualPair
+
+@[expose] public section
 
 /-!
 # The Casimir elements of an oscillator pair

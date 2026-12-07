@@ -1,6 +1,10 @@
-import Lib.CM.Integrality.IsogenyIntegrality
-import Lib.General.Algebra.SeriesBounds
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.CM.Integrality.IsogenyIntegrality
+public import Lib.General.Algebra.SeriesBounds
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # The logarithm of the theta function of a CM lattice and the integral group law

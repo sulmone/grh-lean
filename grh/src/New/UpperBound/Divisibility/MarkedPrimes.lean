@@ -1,4 +1,8 @@
-import New.UpperBound.Divisibility.JetExponent
+module
+
+public import New.UpperBound.Divisibility.JetExponent
+
+@[expose] public section
 
 /-!
 # Marked primes above `p`, full marks and the scaled Hecke operator

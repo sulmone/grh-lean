@@ -1,4 +1,8 @@
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Product measures, layer cake bounds, cocompact subgroups and L² bounds of integral operators

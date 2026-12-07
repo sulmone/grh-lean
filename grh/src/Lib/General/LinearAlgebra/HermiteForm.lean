@@ -1,4 +1,8 @@
-import Lib.Adelic.Witt.WittTheorem
+module
+
+public import Lib.Adelic.Witt.WittTheorem
+
+@[expose] public section
 
 /-!
 # Hermite forms over valuation pairs and integral matrices over valued fields

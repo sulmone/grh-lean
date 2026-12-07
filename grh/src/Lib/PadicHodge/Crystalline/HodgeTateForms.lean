@@ -1,5 +1,9 @@
-import Lib.General.NumberTheory.CoefficientRings
-import Lib.PadicHodge.TateSen
+module
+
+public import Lib.General.NumberTheory.CoefficientRings
+public import Lib.PadicHodge.TateSen
+
+@[expose] public section
 
 /-!
 # Semilinear forms of given weight: independence, finiteness, and jumps read off a basis

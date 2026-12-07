@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.SchurOrthogonality
-import Lib.General.LinearAlgebra.Eigenvalues
+module
+
+public import Lib.GLn.SchurModule.SchurOrthogonality
+public import Lib.General.LinearAlgebra.Eigenvalues
+
+@[expose] public section
 
 /-!
 # Laurent polynomials on the torus and Weyl's character and dimension formulas

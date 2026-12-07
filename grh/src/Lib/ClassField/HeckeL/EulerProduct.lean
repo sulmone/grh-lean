@@ -1,4 +1,8 @@
-import Lib.ClassField.Places.Ideles
+module
+
+public import Lib.ClassField.Places.Ideles
+
+@[expose] public section
 
 /-!
 # Euler products over primes of a number field and densities at primes of degree one

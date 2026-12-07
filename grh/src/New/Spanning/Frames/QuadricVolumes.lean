@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.FourierKernels
-import New.Spanning.Frames.Correlations
+module
+
+public import Lib.DiscreteSeries.Bruhat.FourierKernels
+public import New.Spanning.Frames.Correlations
+
+@[expose] public section
 
 /-!
 # Volumes on quadrics and on sections

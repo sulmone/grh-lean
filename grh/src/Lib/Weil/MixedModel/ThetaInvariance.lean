@@ -1,4 +1,8 @@
-import Lib.Weil.MixedModel.ZeroTerm
+module
+
+public import Lib.Weil.MixedModel.ZeroTerm
+
+@[expose] public section
 
 /-!
 # Mixed model of the Weil representation: Levi intertwining and invariance of θ

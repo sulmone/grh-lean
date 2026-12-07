@@ -1,4 +1,8 @@
-import Lib.Weil.Construction.ProductsAndTransport
+module
+
+public import Lib.Weil.Construction.ProductsAndTransport
+
+@[expose] public section
 
 /-!
 # Data named by Schwartz–Bruhat functions: Heisenberg laws, transport, Weil action

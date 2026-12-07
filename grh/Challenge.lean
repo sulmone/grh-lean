@@ -1,4 +1,8 @@
-import Statements
+module
+
+public import Statements
+
+@[expose] public section
 
 /-! The five theorems of `src/Main.lean`, with `sorry` in place of their proofs, for the tool
 Comparator. This file imports only `src/Statements.lean`, which imports only Mathlib. Nothing

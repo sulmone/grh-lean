@@ -1,8 +1,12 @@
-import New.Congruences.FitTwistsExist
-import New.Determinant.AuxiliaryForms.SpanningForms
-import New.OneLift.LiftVolumeHeight
-import New.Reduction.IntegralTargetForms
-import New.UpperBound.Size.ArchimedeanSize
+module
+
+public import New.Congruences.FitTwistsExist
+public import New.Determinant.AuxiliaryForms.SpanningForms
+public import New.OneLift.LiftVolumeHeight
+public import New.Reduction.IntegralTargetForms
+public import New.UpperBound.Size.ArchimedeanSize
+
+@[expose] public section
 
 /-!
 # Theorem C: integral forms are long

@@ -1,7 +1,11 @@
-import Lib.GaloisRep.BaseChange.IwahoriEigenforms
-import Lib.GaloisRep.Main.AllRanks
-import Lib.LocalGL.Iwahori.SortedExponents
-import Lib.LocalGL.Iwahori.SphericalExponents
+module
+
+public import Lib.GaloisRep.BaseChange.IwahoriEigenforms
+public import Lib.GaloisRep.Main.AllRanks
+public import Lib.LocalGL.Iwahori.SortedExponents
+public import Lib.LocalGL.Iwahori.SphericalExponents
+
+@[expose] public section
 
 /-!
 # Local-global compatibility at split places for Iwahori eigencharacters and parahoric types

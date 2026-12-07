@@ -1,5 +1,9 @@
-import New.Spanning.Frames.Densities
-import New.Spanning.Frames.StandardLevel
+module
+
+public import New.Spanning.Frames.Densities
+public import New.Spanning.Frames.StandardLevel
+
+@[expose] public section
 
 /-!
 # The Bessel vector at the finite places

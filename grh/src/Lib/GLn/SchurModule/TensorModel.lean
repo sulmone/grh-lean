@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.SchurMatrix
-import Lib.General.LinearAlgebra.MinorProducts
+module
+
+public import Lib.GLn.SchurModule.SchurMatrix
+public import Lib.General.LinearAlgebra.MinorProducts
+
+@[expose] public section
 
 /-!
 # The Weyl module inside the tensors of its diagram

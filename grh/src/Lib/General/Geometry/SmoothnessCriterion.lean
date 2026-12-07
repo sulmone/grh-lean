@@ -1,5 +1,9 @@
-import Lib.General.Analysis.HolomorphicIntegrals
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
+module
+
+public import Lib.General.Analysis.HolomorphicIntegrals
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+
+@[expose] public section
 
 /-!
 # Smoothness near an arc from an immersive generic family and a bound on the tangent space

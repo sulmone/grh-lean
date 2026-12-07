@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Bruhat.ComplexPlace
-import Lib.DiscreteSeries.Bruhat.QuadricBlocks
-import Mathlib.Probability.Kernel.WithDensity
+module
+
+public import Lib.DiscreteSeries.Bruhat.ComplexPlace
+public import Lib.DiscreteSeries.Bruhat.QuadricBlocks
+public import Mathlib.Probability.Kernel.WithDensity
+
+@[expose] public section
 
 /-!
 # The spheres of ℂ^κ as fibres of the standard form

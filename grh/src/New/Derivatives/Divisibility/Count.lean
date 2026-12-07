@@ -1,5 +1,9 @@
-import New.Derivatives.Divisibility.NullFrames
-import New.Derivatives.FormalGroup.ThetaProducts
+module
+
+public import New.Derivatives.Divisibility.NullFrames
+public import New.Derivatives.FormalGroup.ThetaProducts
+
+@[expose] public section
 
 /-!
 # Divisibility of the jets of a series with the normal form along products of minors

@@ -1,8 +1,12 @@
-import Lib.DiscreteSeries.Bruhat.ComplexPlace
-import New.UpperBound.Divisibility.ChainValuation
-import New.UpperBound.Objects.PoincareMap
-import New.UpperBound.Seesaw.Cut
-import New.UpperBound.Seesaw.GoodDatum
+module
+
+public import Lib.DiscreteSeries.Bruhat.ComplexPlace
+public import New.UpperBound.Divisibility.ChainValuation
+public import New.UpperBound.Objects.PoincareMap
+public import New.UpperBound.Seesaw.Cut
+public import New.UpperBound.Seesaw.GoodDatum
+
+@[expose] public section
 
 /-!
 # The seesaw identity and the top of the chain

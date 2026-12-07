@@ -1,5 +1,9 @@
-import Lib.General.LinearAlgebra.MatrixNormBounds
-import New.Congruences.Lifting.ExponentLattices
+module
+
+public import Lib.General.LinearAlgebra.MatrixNormBounds
+public import New.Congruences.Lifting.ExponentLattices
+
+@[expose] public section
 
 /-!
 # Exponents of lattice elements in a Hodge basis and the length of one step on a line

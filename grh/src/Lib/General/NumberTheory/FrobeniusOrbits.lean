@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.Basic
+module
+
+public import Lib.Adelic.Adeles.Basic
+
+@[expose] public section
 
 /-!
 # Frobenius orbits of roots over finite fields and residue fields at self-conjugate places

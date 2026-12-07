@@ -1,4 +1,8 @@
-import Lib.Adelic.Hecke.Basic
+module
+
+public import Lib.Adelic.Hecke.Basic
+
+@[expose] public section
 
 /-!
 # Uniqueness of Haar measure, integrals over subgroups and Gaussian normalisation of volumes

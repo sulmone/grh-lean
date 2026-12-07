@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.TameInertia
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.ClassField.Places.TameInertia
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # Tate's vanishing theorem, Hodge–Tate elimination and the filtration of B_dR

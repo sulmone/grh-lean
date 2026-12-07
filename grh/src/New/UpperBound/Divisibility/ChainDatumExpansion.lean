@@ -1,4 +1,8 @@
-import New.UpperBound.Divisibility.ChainValuation
+module
+
+public import New.UpperBound.Divisibility.ChainValuation
+
+@[expose] public section
 
 /-!
 # Two invariant sums of translates attached to a chain datum

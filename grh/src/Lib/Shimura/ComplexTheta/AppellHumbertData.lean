@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.AdditiveCharacter
-import Lib.General.Analysis.FourierTransforms
-import Lib.General.Topology
+module
+
+public import Lib.Adelic.Adeles.AdditiveCharacter
+public import Lib.General.Analysis.FourierTransforms
+public import Lib.General.Topology
+
+@[expose] public section
 
 /-!
 # Theta functions on complex tori: Appell–Humbert data and factors of automorphy

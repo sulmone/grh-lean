@@ -1,4 +1,8 @@
-import Lib.Weil.Unramified.HeckeGL
+module
+
+public import Lib.Weil.Unramified.HeckeGL
+
+@[expose] public section
 
 /-!
 # Norms, logarithms and first-order deformations of the norm

@@ -1,6 +1,10 @@
-import New.Congruences.GaloisRepresentations.AttachedRepresentations
-import New.Congruences.LocalLoss.LocalLattices
-import New.Congruences.Selmer.SelmerData
+module
+
+public import New.Congruences.GaloisRepresentations.AttachedRepresentations
+public import New.Congruences.LocalLoss.LocalLattices
+public import New.Congruences.Selmer.SelmerData
+
+@[expose] public section
 
 /-!
 # Main summands are Selmer data

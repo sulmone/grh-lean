@@ -1,4 +1,8 @@
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Fourier inversion for periodic functions and decay of Fourier transforms

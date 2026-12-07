@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+module
+
+public import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+
+@[expose] public section
 
 /-!
 # The place ℂ: polar coordinates, Cartan decomposition and the measure of the hyperboloid
@@ -75,13 +79,23 @@ instance complexPlace : Place ℂ := by
       ⟨_, by fun_prop, integrable, fun _ ↦ (exp_pos _).le, by norm_num, ?ker⟩)
   case haar =>
     -- `r ↦ r * I` is a bicontinuous additive isomorphism onto the skew elements
-    refine AddEquiv.isAddHaarMeasure_map _ ⟨⟨_, (·.1.im), by
-      norm_num [LeftInverse], ?_⟩, by norm_num [add_mul]⟩
-      ?_ ?_
-    · simp_all [RightInverse, Complex.ext_iff, self_eq_neg, LeftInverse, skewAdjoint.mem_iff]
-    all_goals
-      norm_num
-      fun_prop
+    let e : ℝ ≃+ skewAdjoint ℂ :=
+      { toFun := fun r ↦ ⟨r * I, by simp [skewAdjoint.mem_iff]⟩
+        invFun := fun x ↦ x.1.im
+        left_inv := by intro r; simp
+        right_inv := by
+          intro x
+          apply Subtype.ext
+          apply Complex.ext
+          · have h : star (x : ℂ) = -(x : ℂ) := skewAdjoint.mem_iff.mp x.2
+            have hre := congrArg Complex.re h
+            simp only [Complex.star_def, Complex.conj_re, Complex.neg_re] at hre
+            simp; linarith
+          · simp
+        map_add' := by intro x y; ext; simp [add_mul] }
+    refine AddEquiv.isAddHaarMeasure_map _ e ?_ ?_
+    · exact (continuous_ofReal.mul continuous_const).subtype_mk _
+    · exact Complex.continuous_im.comp continuous_subtype_val
   case split =>
     -- with `τ = 1 / 2` and `δ = I / 2` the splitting sends `(r I, s I)` to `r + s I`
     rw [map_prod_map, Measure.map_map, ← volume_preserving_equiv_real_prod.symm.2] <;> try fun_prop

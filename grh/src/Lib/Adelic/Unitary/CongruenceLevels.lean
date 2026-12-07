@@ -1,4 +1,8 @@
-import Lib.Adelic.Unitary.ComponentsAndBlockSums
+module
+
+public import Lib.Adelic.Unitary.ComponentsAndBlockSums
+
+@[expose] public section
 
 /-!
 # Principal levels and levels defined by reductions in the finite adelic unitary group

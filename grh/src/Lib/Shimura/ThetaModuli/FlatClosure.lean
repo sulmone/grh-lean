@@ -1,6 +1,10 @@
-import Lib.General.Algebra.MultivariatePolynomials
-import Lib.General.Geometry.GeometricPoints
-import Lib.General.LinearAlgebra.MatrixPolynomials
+module
+
+public import Lib.General.Algebra.MultivariatePolynomials
+public import Lib.General.Geometry.GeometricPoints
+public import Lib.General.LinearAlgebra.MatrixPolynomials
+
+@[expose] public section
 
 /-!
 # Flat families of ideals cut out by points and the flat closure of theta points

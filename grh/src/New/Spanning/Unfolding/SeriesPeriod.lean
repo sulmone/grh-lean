@@ -1,8 +1,12 @@
-import Lib.Adelic.QuotientMeasure.MovingTheQuotient
-import Lib.Weil.Periods.RealAndFinitePoints
-import New.Spanning.Unfolding.BesselFormula
-import New.Spanning.Unfolding.FillingAdmissible
-import New.UpperBound.Objects.PoincareMap
+module
+
+public import Lib.Adelic.QuotientMeasure.MovingTheQuotient
+public import Lib.Weil.Periods.RealAndFinitePoints
+public import New.Spanning.Unfolding.BesselFormula
+public import New.Spanning.Unfolding.FillingAdmissible
+public import New.UpperBound.Objects.PoincareMap
+
+@[expose] public section
 
 /-!
 # The Poincaré map as a Poincaré series of the Bessel function

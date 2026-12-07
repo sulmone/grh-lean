@@ -1,4 +1,8 @@
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # Block triangular groups, unipotent Bessel groups, Levi and parahoric subgroups

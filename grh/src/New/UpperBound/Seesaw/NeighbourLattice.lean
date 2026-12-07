@@ -1,4 +1,8 @@
-import New.UpperBound.Seesaw.EdgePairEvaluation
+module
+
+public import New.UpperBound.Seesaw.EdgePairEvaluation
+
+@[expose] public section
 
 /-!
 # The neighbour lattice of a pair of edges

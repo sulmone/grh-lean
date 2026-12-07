@@ -1,5 +1,9 @@
-import Lib.Adelic.Reduction.FiniteVolume
-import Lib.Adelic.Reduction.FirstMinimumShortBases
+module
+
+public import Lib.Adelic.Reduction.FiniteVolume
+public import Lib.Adelic.Reduction.FirstMinimumShortBases
+
+@[expose] public section
 
 /-!
 # Mahler's criterion for hermitian spaces and class sums for definite spaces

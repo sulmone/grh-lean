@@ -1,4 +1,8 @@
-import New.Congruences.Selmer.OneSystem
+module
+
+public import New.Congruences.Selmer.OneSystem
+
+@[expose] public section
 
 /-!
 # The failure to be tied

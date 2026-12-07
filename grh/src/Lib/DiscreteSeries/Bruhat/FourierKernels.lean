@@ -1,6 +1,10 @@
-import Mathlib.Probability.Kernel.Composition.IntegralCompProd
-import Lib.DiscreteSeries.Bruhat.FloorMeasures
-import Lib.DiscreteSeries.Bruhat.QuadricBlocks
+module
+
+public import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+public import Lib.DiscreteSeries.Bruhat.FloorMeasures
+public import Lib.DiscreteSeries.Bruhat.QuadricBlocks
+
+@[expose] public section
 
 /-!
 # Fourier kernels between solved measures

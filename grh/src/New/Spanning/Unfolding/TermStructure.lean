@@ -1,4 +1,8 @@
-import New.Spanning.Unfolding.Climbing
+module
+
+public import New.Spanning.Unfolding.Climbing
+
+@[expose] public section
 
 /-!
 # The structure of a term

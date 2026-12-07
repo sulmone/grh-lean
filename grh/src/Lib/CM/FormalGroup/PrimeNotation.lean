@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # Notation at a prime, and elements of prime-power norm at split primes

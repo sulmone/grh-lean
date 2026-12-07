@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bessel.Basic
-import New.Spanning.MainTerm.SieveSystem
+module
+
+public import Lib.DiscreteSeries.Bessel.Basic
+public import New.Spanning.MainTerm.SieveSystem
+
+@[expose] public section
 
 /-!
 # Bessel systems at a real place: length and norm bounds, lattice basis, discriminant

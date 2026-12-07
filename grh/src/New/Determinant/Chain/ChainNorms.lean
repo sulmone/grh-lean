@@ -1,7 +1,11 @@
-import New.Determinant.Chain.Moduli
-import New.Determinant.Chain.TriangleLifts
-import New.Determinant.Chain.TriangleNorms
-import New.Determinant.Exchange.OneSquare
+module
+
+public import New.Determinant.Chain.Moduli
+public import New.Determinant.Chain.TriangleLifts
+public import New.Determinant.Chain.TriangleNorms
+public import New.Determinant.Exchange.OneSquare
+
+@[expose] public section
 
 /-!
 # Norms along the chain of theta lifts and injectivity of ι_ϑ

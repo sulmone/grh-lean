@@ -1,5 +1,9 @@
-import New.Determinant.AuxiliaryForms.GridFirstColumns
-import New.Determinant.AuxiliaryForms.RegularParameters
+module
+
+public import New.Determinant.AuxiliaryForms.GridFirstColumns
+public import New.Determinant.AuxiliaryForms.RegularParameters
+
+@[expose] public section
 
 /-!
 # The branching pairing and the periods on the last path

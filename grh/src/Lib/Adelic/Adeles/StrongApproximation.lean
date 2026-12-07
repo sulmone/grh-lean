@@ -1,6 +1,10 @@
-import Lib.Adelic.Unitary.Defs
-import Lib.General.Analysis.FourierTransforms
-import Lib.General.NumberTheory.EmbeddingsAndDifferent
+module
+
+public import Lib.Adelic.Unitary.Defs
+public import Lib.General.Analysis.FourierTransforms
+public import Lib.General.NumberTheory.EmbeddingsAndDifferent
+
+@[expose] public section
 
 /-!
 # Standard character, self-duality, strong approximation and one-sided Poisson summation

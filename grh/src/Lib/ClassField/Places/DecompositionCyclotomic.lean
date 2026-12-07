@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.ProfiniteGalois
-import Lib.General.Topology
+module
+
+public import Lib.ClassField.Places.ProfiniteGalois
+public import Lib.General.Topology
+
+@[expose] public section
 
 /-!
 # Decomposition and inertia groups, and cyclotomic characters at Frobenii and inertia

@@ -1,4 +1,8 @@
-import Lib.Cohomology.PointClass.ProjectiveNonvanishing
+module
+
+public import Lib.Cohomology.PointClass.ProjectiveNonvanishing
+
+@[expose] public section
 
 /-!
 # The Hodge–Tate map keeps classes of points on a projective variety linearly independent
@@ -298,6 +302,15 @@ lemma New.Variety.exists_etale_projection {k : Type} [Field k] [CharZero k] {R :
     -- The localisation at `⊥` is the fraction field, which is separable over that of `S`.
     change Algebra.FormallyEtale S (Localization (⊥ : Ideal c.coordRing).primeCompl)
     rw [primeCompl_bot]
+    have : IsScalarTower S (FractionRing S) (FractionRing c.coordRing) :=
+      FractionRing.isScalarTower_liftAlgebra S (FractionRing c.coordRing)
+    have : Algebra.IsAlgebraic S (FractionRing c.coordRing) :=
+      (IsFractionRing.isAlgebraic_iff' S c.coordRing (FractionRing c.coordRing)).1 h_alg
+    have : Algebra.IsAlgebraic (FractionRing S) (FractionRing c.coordRing) :=
+      ⟨fun _ ↦ (IsFractionRing.isAlgebraic_iff S (FractionRing S) (FractionRing c.coordRing)).1
+        (Algebra.IsAlgebraic.isAlgebraic _)⟩
+    have : Algebra.FormallyEtale (FractionRing S) (FractionRing c.coordRing) :=
+      FormallyEtale.of_isSeparable (FractionRing S) (FractionRing c.coordRing)
     exact .comp S (FractionRing S) (FractionRing c.coordRing)
   obtain ⟨δ, hδ, h_etale⟩ : ∃ δ ∉ (⊥ : Ideal c.coordRing), Algebra.Etale S (Localization.Away δ) :=
     exists_etale_of_isEtaleAt ⊥

@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.BorderedDeterminant
+module
+
+public import New.Spanning.RemainingTerms.BorderedDeterminant
+
+@[expose] public section
 
 /-!
 # The weight of Schur's test at one real place

@@ -1,4 +1,8 @@
-import New.Spanning.Frames.Densities
+module
+
+public import New.Spanning.Frames.Densities
+
+@[expose] public section
 
 /-!
 # One frame

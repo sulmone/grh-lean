@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.IdeleModulus
+module
+
+public import Lib.Adelic.Adeles.IdeleModulus
+
+@[expose] public section
 
 /-!
 # Idelic theta sums over principal ideles as Riemann sums

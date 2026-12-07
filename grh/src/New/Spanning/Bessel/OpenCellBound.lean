@@ -1,5 +1,9 @@
-import New.Spanning.Bessel.SobolevBound
-import New.Spanning.Unfolding.Link
+module
+
+public import New.Spanning.Bessel.SobolevBound
+public import New.Spanning.Unfolding.Link
+
+@[expose] public section
 
 /-!
 # Bounds near a point of Ω and the open cell bound for a Bessel system

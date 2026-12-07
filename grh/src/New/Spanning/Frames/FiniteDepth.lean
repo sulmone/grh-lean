@@ -1,5 +1,9 @@
-import New.Spanning.Frames.BesselVector
-import New.Spanning.Frames.OneFrame
+module
+
+public import New.Spanning.Frames.BesselVector
+public import New.Spanning.Frames.OneFrame
+
+@[expose] public section
 
 /-!
 # Depth, heads and far positions at the finite places

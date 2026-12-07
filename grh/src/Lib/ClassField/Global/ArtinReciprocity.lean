@@ -1,5 +1,9 @@
-import Lib.Adelic.Adeles.LocalFactors
-import Lib.ClassField.Global.AlbertBrauerHasseNoether
+module
+
+public import Lib.Adelic.Adeles.LocalFactors
+public import Lib.ClassField.Global.AlbertBrauerHasseNoether
+
+@[expose] public section
 
 /-!
 # Artin's reciprocity law and the sign law

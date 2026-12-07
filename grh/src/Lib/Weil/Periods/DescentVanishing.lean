@@ -1,6 +1,10 @@
-import Lib.Adelic.QuotientMeasure.UnfoldingInStages
-import Lib.SiegelWeil.SingularForms.UnimodularCoefficients
-import Lib.Weil.DualPair.ThetaIntegrals
+module
+
+public import Lib.Adelic.QuotientMeasure.UnfoldingInStages
+public import Lib.SiegelWeil.SingularForms.UnimodularCoefficients
+public import Lib.Weil.DualPair.ThetaIntegrals
+
+@[expose] public section
 
 /-!
 # Vanishing theta descents for unitary groups: Fourier coefficients and periods

@@ -1,4 +1,8 @@
-import Lib.SiegelWeil.OneVector.ClassGaussSums
+module
+
+public import Lib.SiegelWeil.OneVector.ClassGaussSums
+
+@[expose] public section
 
 /-!
 # Bounds for local densities at finitely many finite places

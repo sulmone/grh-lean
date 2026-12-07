@@ -1,6 +1,10 @@
-import Lib.SiegelWeil.OneVector.StandardQuadrics
-import New.Spanning.Frames.QuadricPlancherel
-import New.Spanning.Unfolding.BesselLevelStructure
+module
+
+public import Lib.SiegelWeil.OneVector.StandardQuadrics
+public import New.Spanning.Frames.QuadricPlancherel
+public import New.Spanning.Unfolding.BesselLevelStructure
+
+@[expose] public section
 
 /-!
 # Place data and gauges at a finite place from the lattice of integral vectors

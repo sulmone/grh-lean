@@ -1,5 +1,9 @@
-import New.Spanning.Frames.FiniteDepth
-import New.Spanning.Frames.Shells
+module
+
+public import New.Spanning.Frames.FiniteDepth
+public import New.Spanning.Frames.Shells
+
+@[expose] public section
 
 /-!
 # Shells, decay and mass at the finite places

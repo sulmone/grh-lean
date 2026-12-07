@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.NormTheorems
+module
+
+public import Lib.ClassField.Global.NormTheorems
+
+@[expose] public section
 
 /-!
 # Kummer characters, power indices and the existence theorem for totally complex fields

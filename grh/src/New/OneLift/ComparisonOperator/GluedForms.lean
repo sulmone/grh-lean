@@ -1,4 +1,8 @@
-import New.OneLift.ComparisonOperator.GluedLattices
+module
+
+public import New.OneLift.ComparisonOperator.GluedLattices
+
+@[expose] public section
 
 /-!
 # Gluing: the descent of product forms and the denominators

@@ -1,7 +1,11 @@
-import Lib.General.Geometry.GeometricPoints
-import Lib.Shimura.ThetaGroup
-import Lib.Shimura.ThetaNormality.NormalGeneration
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
+module
+
+public import Lib.General.Geometry.GeometricPoints
+public import Lib.Shimura.ThetaGroup
+public import Lib.Shimura.ThetaNormality.NormalGeneration
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+
+@[expose] public section
 
 /-!
 # Uniformisations over an arc: theta coordinates, Weil pairing and extension of maps
@@ -136,7 +140,7 @@ variable {L : LineBundle A.left κ} {χ : V → ℂ} {θ : V → κ → ℂ} {Λ
   {B : ThetaTori.LatticeForm Λ}
 
 /-- For theta coordinates `θ` of `L` along `s`, a chart in which `θ z` does not vanish. -/
-private noncomputable def thetaChart (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (z : V) : κ :=
+noncomputable def thetaChart (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (z : V) : κ :=
   (h.hasFieldCoords z).exists_ne_zero.choose
 
 /-- The theta function `θ z` does not vanish in the chart `thetaChart h z`. -/

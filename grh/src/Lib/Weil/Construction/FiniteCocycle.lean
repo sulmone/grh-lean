@@ -1,6 +1,10 @@
-import Lib.General.NumberTheory.FrobeniusOrbits
-import Lib.Weil.Construction.FiniteMultiplier
-import Lib.Weil.Construction.WeilOperators
+module
+
+public import Lib.General.NumberTheory.FrobeniusOrbits
+public import Lib.Weil.Construction.FiniteMultiplier
+public import Lib.Weil.Construction.WeilOperators
+
+@[expose] public section
 
 /-!
 # The finite cocycle as a finite Gauss sum, and its triviality

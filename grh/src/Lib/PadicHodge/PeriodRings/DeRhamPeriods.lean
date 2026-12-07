@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.DecompositionCyclotomic
-import Lib.PadicHodge.PeriodRings.CrystallineRings
+module
+
+public import Lib.ClassField.Places.DecompositionCyclotomic
+public import Lib.PadicHodge.PeriodRings.CrystallineRings
+
+@[expose] public section
 
 /-!
 # The cyclotomic action on μ, the period t, and the de Rham field B_dR

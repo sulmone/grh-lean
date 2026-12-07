@@ -1,4 +1,8 @@
-import Lib.Analytic.EntireLFunction
+module
+
+public import Lib.Analytic.EntireLFunction
+
+@[expose] public section
 
 /-!
 # A Tauberian theorem with a power of the logarithm

@@ -1,7 +1,11 @@
-import Lib.General.LinearAlgebra.PolarDecomposition
-import Lib.Shimura.ComplexTheta.DimensionFormula
-import Lib.Weil.DualPair.Defs
-import Lib.Weil.MixedModel.RealTheta
+module
+
+public import Lib.General.LinearAlgebra.PolarDecomposition
+public import Lib.Shimura.ComplexTheta.DimensionFormula
+public import Lib.Weil.DualPair.Defs
+public import Lib.Weil.MixedModel.RealTheta
+
+@[expose] public section
 
 /-!
 # Jet series of theta functions and translation by rational vectors

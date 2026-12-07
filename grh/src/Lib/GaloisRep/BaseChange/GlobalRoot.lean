@@ -1,7 +1,11 @@
-import Lib.ClassField.Global.CMSplittingCharacters
-import Lib.ClassField.Global.ExistenceTheorem
-import Lib.GaloisRep.BaseChange.CommutingHeckeFamilies
-import Lib.General.NumberTheory.CMFields
+module
+
+public import Lib.ClassField.Global.CMSplittingCharacters
+public import Lib.ClassField.Global.ExistenceTheorem
+public import Lib.GaloisRep.BaseChange.CommutingHeckeFamilies
+public import Lib.General.NumberTheory.CMFields
+
+@[expose] public section
 
 /-!
 # Idele Hasse principle, unitary roots and rationality of adelic roots up to coboundary

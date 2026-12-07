@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.Tower.LargeSideConstantTerm
-import Lib.SiegelWeil.Tower.TestVector
+module
+
+public import Lib.SiegelWeil.Tower.LargeSideConstantTerm
+public import Lib.SiegelWeil.Tower.TestVector
+
+@[expose] public section
 
 /-!
 # The functional equation of the `L`-function of a tamely ramified character

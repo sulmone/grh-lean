@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
-import New.Appendix.DiscreteSeries.SteepParameters
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
+public import New.Appendix.DiscreteSeries.SteepParameters
+
+@[expose] public section
 
 /-!
 # Localizing products of discrete series coefficients near the compact subgroups

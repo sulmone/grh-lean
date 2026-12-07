@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
-import Lib.Weil.Periods.Grading
+module
+
+public import Lib.DiscreteSeries.Bessel.UnipotentHaarMeasure
+public import Lib.Weil.Periods.Grading
+
+@[expose] public section
 
 /-!
 # The group of the Bessel period at a real place

@@ -1,4 +1,8 @@
-import Lib.Cohomology.TorsionTheories
+module
+
+public import Lib.Cohomology.TorsionTheories
+
+@[expose] public section
 
 /-!
 # Tate module, Kummer sequence and the first Chern class of O(1) on the projective line

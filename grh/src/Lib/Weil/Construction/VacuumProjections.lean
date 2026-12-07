@@ -1,6 +1,10 @@
-import Lib.Weil.Construction.AdelicRepresentation
-import Lib.Weil.Fock.PolynomialVectors
-import Lib.Weil.MixedModel.SchwartzBruhat
+module
+
+public import Lib.Weil.Construction.AdelicRepresentation
+public import Lib.Weil.Fock.PolynomialVectors
+public import Lib.Weil.MixedModel.SchwartzBruhat
+
+@[expose] public section
 
 /-!
 # Vacuum projections and the finite part of the Weil representation

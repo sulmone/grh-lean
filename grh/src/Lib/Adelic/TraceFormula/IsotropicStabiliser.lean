@@ -1,4 +1,8 @@
-import Lib.Adelic.Reduction.FirstMinimumShortBases
+module
+
+public import Lib.Adelic.Reduction.FirstMinimumShortBases
+
+@[expose] public section
 
 /-!
 # The stabiliser of an isotropic subspace

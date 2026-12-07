@@ -1,5 +1,9 @@
-import New.Determinant.Twist.LongForms
-import New.Reduction.ShortAndEnough
+module
+
+public import New.Determinant.Twist.LongForms
+public import New.Reduction.ShortAndEnough
+
+@[expose] public section
 
 /-!
 # The main inequality

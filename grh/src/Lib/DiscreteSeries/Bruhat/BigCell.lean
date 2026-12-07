@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Bruhat.FloorMeasures
+module
+
+public import Lib.DiscreteSeries.Bruhat.FloorMeasures
+
+@[expose] public section
 
 /-!
 # The big cell: Bruhat decomposition of terms with non-zero leading minors, and its freeness

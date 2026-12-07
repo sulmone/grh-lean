@@ -1,5 +1,9 @@
-import Lib.ClassField.Global.NormTheorems
-import Lib.GaloisRep.Main.SelmerModules
+module
+
+public import Lib.ClassField.Global.NormTheorems
+public import Lib.GaloisRep.Main.SelmerModules
+
+@[expose] public section
 
 /-!
 # CM fields: complex conjugation, invariant ideles and splitting characters

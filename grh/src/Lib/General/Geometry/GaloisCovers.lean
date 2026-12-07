@@ -1,6 +1,10 @@
-import Lib.General.Geometry.GeometricPoints
-import Lib.LocalGL.Green.TauFunctions
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
+module
+
+public import Lib.General.Geometry.GeometricPoints
+public import Lib.LocalGL.Green.TauFunctions
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+
+@[expose] public section
 
 /-!
 # Complex points over countable rings, Zariski generic members and Galois coverings

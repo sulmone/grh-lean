@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.CupProductBound
+module
+
+public import New.Congruences.Lifting.CupProductBound
+
+@[expose] public section
 
 /-!
 # Tame Kummer charts and the power of p that kills cokernels of Kisin modules

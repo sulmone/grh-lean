@@ -1,5 +1,9 @@
-import Lib.Shimura.Uniformisation.AdelicFrames
-import Lib.Weil.Construction.ThetaJets
+module
+
+public import Lib.Shimura.Uniformisation.AdelicFrames
+public import Lib.Weil.Construction.ThetaJets
+
+@[expose] public section
 
 /-!
 # The dictionary between vectors and theta functions

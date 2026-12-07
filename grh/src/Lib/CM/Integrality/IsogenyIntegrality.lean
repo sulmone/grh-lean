@@ -1,4 +1,8 @@
-import Lib.CM.Integrality.IntegralSections
+module
+
+public import Lib.CM.Integrality.IntegralSections
+
+@[expose] public section
 
 /-!
 # Isogenies and translates act integrally on expansions

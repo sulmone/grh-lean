@@ -1,4 +1,8 @@
-import Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion
+module
+
+public import Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion
+
+@[expose] public section
 
 /-!
 # Primes congruent to `1` modulo `M ^ k` with logarithm in a prescribed window

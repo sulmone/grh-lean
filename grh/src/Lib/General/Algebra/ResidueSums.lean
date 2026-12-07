@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.FlenstedJensen.Defs
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.Defs
+
+@[expose] public section
 
 /-!
 # Sums of residues at simple real poles

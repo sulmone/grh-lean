@@ -1,6 +1,10 @@
-import New.Spanning.MainTerm.Frequencies
-import New.Spanning.RemainingTerms.Box
-import New.Spanning.Unfolding.BesselLevelStructure
+module
+
+public import New.Spanning.MainTerm.Frequencies
+public import New.Spanning.RemainingTerms.Box
+public import New.Spanning.Unfolding.BesselLevelStructure
+
+@[expose] public section
 
 /-!
 # One-sided Poisson summation, sums over frequencies, and the sieve over all places

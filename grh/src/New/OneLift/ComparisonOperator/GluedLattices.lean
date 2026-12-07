@@ -1,5 +1,9 @@
-import New.OneLift.ComparisonOperator.OneExchange
-import New.OneLift.TestedForms
+module
+
+public import New.OneLift.ComparisonOperator.OneExchange
+public import New.OneLift.TestedForms
+
+@[expose] public section
 
 /-!
 # Gluing: residue rings, divided lattices, the congruence group and glued lattices

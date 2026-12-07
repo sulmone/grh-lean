@@ -1,5 +1,9 @@
-import Lib.PadicComparison.Crystalline.DividedPowerEnvelope
-import Lib.PadicComparison.Primitive.PeriodCoefficients
+module
+
+public import Lib.PadicComparison.Crystalline.DividedPowerEnvelope
+public import Lib.PadicComparison.Primitive.PeriodCoefficients
+
+@[expose] public section
 
 /-!
 # Crystalline comparison: bijectivity on étale charts and spanning of period cohomology

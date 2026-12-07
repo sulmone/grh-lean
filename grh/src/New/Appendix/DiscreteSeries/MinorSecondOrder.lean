@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.MatricesNearIdentity
+module
+
+public import Lib.General.LinearAlgebra.MatricesNearIdentity
+
+@[expose] public section
 
 /-!
 # One minor of a product of three exponentials, to second order

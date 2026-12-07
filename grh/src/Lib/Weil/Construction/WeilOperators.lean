@@ -1,4 +1,8 @@
-import Lib.Weil.Construction.HeisenbergModel
+module
+
+public import Lib.Weil.Construction.HeisenbergModel
+
+@[expose] public section
 
 /-!
 # Weil operators, orthogonal sums and transport of the reproducing model

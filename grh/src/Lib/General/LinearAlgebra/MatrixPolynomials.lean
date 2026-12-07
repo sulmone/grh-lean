@@ -1,4 +1,8 @@
-import Lib.GaloisRep.BaseChange.Defs
+module
+
+public import Lib.GaloisRep.BaseChange.Defs
+
+@[expose] public section
 
 /-!
 # Minors, polynomials of matrices and twisted norms

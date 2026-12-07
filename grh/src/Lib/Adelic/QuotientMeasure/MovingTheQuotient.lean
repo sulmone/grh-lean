@@ -1,4 +1,8 @@
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Moving a quotient from one variable to another

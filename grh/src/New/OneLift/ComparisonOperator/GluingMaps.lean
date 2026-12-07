@@ -1,8 +1,12 @@
-import New.Determinant.Chain.NormOfChain
-import New.OneLift.ComparisonOperator.GluedForms
-import New.OneLift.ComparisonOperator.ProductsSpan
-import New.OneLift.FalseLifts.PeriodsOfFalseLifts
-import New.Spanning.SecondMoment.SpanningTheorem
+module
+
+public import New.Determinant.Chain.NormOfChain
+public import New.OneLift.ComparisonOperator.GluedForms
+public import New.OneLift.ComparisonOperator.ProductsSpan
+public import New.OneLift.FalseLifts.PeriodsOfFalseLifts
+public import New.Spanning.SecondMoment.SpanningTheorem
+
+@[expose] public section
 
 /-!
 # The first factors and the gluing maps

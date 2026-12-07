@@ -1,4 +1,8 @@
-import Lib.General.Algebra.LongExactSequences
+module
+
+public import Lib.General.Algebra.LongExactSequences
+
+@[expose] public section
 
 /-!
 # Criteria for comparison maps of Ext cohomology of functors of points to be bijective

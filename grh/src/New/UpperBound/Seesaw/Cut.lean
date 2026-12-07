@@ -1,6 +1,10 @@
-import Lib.Weil.Periods.LatticeBounds
-import New.UpperBound.Seesaw.IntegralAsCosetSum
-import New.UpperBound.Seesaw.UnfoldingStages
+module
+
+public import Lib.Weil.Periods.LatticeBounds
+public import New.UpperBound.Seesaw.IntegralAsCosetSum
+public import New.UpperBound.Seesaw.UnfoldingStages
+
+@[expose] public section
 
 /-!
 # The outer variables: finitely many classes, with weights

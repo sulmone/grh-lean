@@ -1,6 +1,10 @@
-import Lib.DiscreteSeries.Haar.TotalMass
-import Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs
-import Lib.General.Analysis.HolomorphicIntegrals
+module
+
+public import Lib.DiscreteSeries.Haar.TotalMass
+public import Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs
+public import Lib.General.Analysis.HolomorphicIntegrals
+
+@[expose] public section
 
 /-!
 # Right derivatives and bump convolution for smooth functions on U(p,q)

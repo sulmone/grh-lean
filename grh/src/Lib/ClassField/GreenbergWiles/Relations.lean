@@ -1,5 +1,9 @@
-import Lib.ClassField.GreenbergWiles.CocycleCounts
-import Lib.ClassField.GreenbergWiles.SelmerRelations
+module
+
+public import Lib.ClassField.GreenbergWiles.CocycleCounts
+public import Lib.ClassField.GreenbergWiles.SelmerRelations
+
+@[expose] public section
 
 /-!
 # Relations at split primes

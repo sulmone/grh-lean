@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.KernelLaws
+module
+
+public import Lib.Weil.DualPair.KernelLaws
+
+@[expose] public section
 
 /-!
 # Flipping a dual pair by adjoints: Weil actions and theta kernels modulo ideals

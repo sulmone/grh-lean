@@ -1,4 +1,8 @@
-import Lib.ClassField.HeckeCharacter.SplitTameCharacters
+module
+
+public import Lib.ClassField.HeckeCharacter.SplitTameCharacters
+
+@[expose] public section
 
 /-!
 # Splitting characters

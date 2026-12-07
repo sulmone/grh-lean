@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # Coefficient rings with a large residue field

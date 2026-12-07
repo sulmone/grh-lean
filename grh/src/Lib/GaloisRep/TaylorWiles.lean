@@ -1,5 +1,9 @@
-import Lib.GaloisRep.LocalGlobal.LocalFormTypes
-import Lib.GaloisRep.Main.AllRanks
+module
+
+public import Lib.GaloisRep.LocalGlobal.LocalFormTypes
+public import Lib.GaloisRep.Main.AllRanks
+
+@[expose] public section
 
 /-!
 # Auxiliary places, base level, integral Hecke algebra and operators at the auxiliary places

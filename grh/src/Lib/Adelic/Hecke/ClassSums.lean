@@ -1,5 +1,9 @@
-import Lib.Adelic.Hecke.Basic
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.Hecke.Basic
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Class sums as integrals over Γ\G, orbit unfolding and means over compact subgroups

@@ -1,5 +1,9 @@
-import New.Spanning.Bessel.Basic
-import New.Spanning.Frames.Depth
+module
+
+public import New.Spanning.Bessel.Basic
+public import New.Spanning.Frames.Depth
+
+@[expose] public section
 
 /-!
 # The densities as integrals over pairs of frames

@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.Basic
+module
+
+public import Lib.Cohomology.Etale.Basic
+
+@[expose] public section
 
 /-!
 # Long exact sequences, four and five lemmas, and Ext with disjoint unions and products

@@ -1,4 +1,8 @@
-import Lib.Shimura.ThetaModuli.PELThetaTori
+module
+
+public import Lib.Shimura.ThetaModuli.PELThetaTori
+
+@[expose] public section
 
 /-!
 # Riemann's theta relation and the reduction of theta functions at a valuation

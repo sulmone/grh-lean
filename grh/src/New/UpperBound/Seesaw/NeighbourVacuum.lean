@@ -1,4 +1,8 @@
-import New.UpperBound.Seesaw.NeighbourLattice
+module
+
+public import New.UpperBound.Seesaw.NeighbourLattice
+
+@[expose] public section
 
 /-!
 # The vacuum of the neighbour lattice

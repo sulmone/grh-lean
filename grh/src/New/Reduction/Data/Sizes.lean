@@ -1,4 +1,8 @@
-import New.Reduction.Data.LevelAndTwists
+module
+
+public import New.Reduction.Data.LevelAndTwists
+
+@[expose] public section
 
 /-!
 # Sizes of the data

@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.SchurOrthogonality
+module
+
+public import Lib.GLn.SchurModule.SchurOrthogonality
+
+@[expose] public section
 
 /-!
 # Irreducibility under U(n)^Φ, polarisation and averaging of determinant polynomials

@@ -1,5 +1,9 @@
-import Lib.General.Algebra.BlockFittingBound
-import New.Congruences.LocalLoss.Basic
+module
+
+public import Lib.General.Algebra.BlockFittingBound
+public import New.Congruences.LocalLoss.Basic
+
+@[expose] public section
 
 /-!
 # Modules of functions, Fitting ideals and trace ideals for Ribet's method

@@ -1,7 +1,11 @@
-import Lib.DiscreteSeries.Bessel.SchurBound
-import New.Appendix.DiscreteSeries.PositionGroup
-import New.Spanning.Bessel.Average
-import New.Spanning.Bessel.Basic
+module
+
+public import Lib.DiscreteSeries.Bessel.SchurBound
+public import New.Appendix.DiscreteSeries.PositionGroup
+public import New.Spanning.Bessel.Average
+public import New.Spanning.Bessel.Basic
+
+@[expose] public section
 
 /-!
 # Bessel systems of discrete series type and a Bessel function large at a point

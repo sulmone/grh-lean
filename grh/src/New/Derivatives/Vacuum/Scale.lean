@@ -1,5 +1,9 @@
-import New.Derivatives.FormalGroup.Resolution
-import New.Derivatives.Vacuum.IntegralVacuum
+module
+
+public import New.Derivatives.FormalGroup.Resolution
+public import New.Derivatives.Vacuum.IntegralVacuum
+
+@[expose] public section
 
 /-!
 # The scale of the Taylor series of a vector

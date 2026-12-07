@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.SidePoints
+module
+
+public import New.Congruences.Lifting.SidePoints
+
+@[expose] public section
 
 /-!
 # Safe moves and the walk for pairings of sides of a Kummer chart

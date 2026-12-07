@@ -1,6 +1,10 @@
-import Lib.Adelic.AutomorphicForms.HeckeEigenforms
-import Lib.General.LinearAlgebra.BlockEmbeddings
-import Lib.LocalGL.Shintani.LiftingGreenCharacters
+module
+
+public import Lib.Adelic.AutomorphicForms.HeckeEigenforms
+public import Lib.General.LinearAlgebra.BlockEmbeddings
+public import Lib.LocalGL.Shintani.LiftingGreenCharacters
+
+@[expose] public section
 
 /-!
 # Local GL_N(E_w)-action on forms, parahoric types and labels at a split place

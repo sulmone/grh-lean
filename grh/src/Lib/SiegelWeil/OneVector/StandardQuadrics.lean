@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Bruhat.QuadricBlocks
-import Lib.SiegelWeil.OneVector.SemilocalDensityBounds
+module
+
+public import Lib.DiscreteSeries.Bruhat.QuadricBlocks
+public import Lib.SiegelWeil.OneVector.SemilocalDensityBounds
+
+@[expose] public section
 
 /-!
 # The quadrics of the standard form at a finite place

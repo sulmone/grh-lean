@@ -1,5 +1,9 @@
-import Lib.Adelic.TraceFormula.TestFunction
-import Lib.LocalGL.Green.LabelCharacters
+module
+
+public import Lib.Adelic.TraceFormula.TestFunction
+public import Lib.LocalGL.Green.LabelCharacters
+
+@[expose] public section
 
 /-!
 # An irreducible label in a tuple gives a cuspidal test function

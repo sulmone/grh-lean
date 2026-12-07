@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.AdditiveCharacter
+module
+
+public import Lib.Adelic.Adeles.AdditiveCharacter
+
+@[expose] public section
 
 /-!
 # Principal ideles and a majorant on the complex torus

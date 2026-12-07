@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.CMSplittingCharacters
+module
+
+public import Lib.ClassField.Global.CMSplittingCharacters
+
+@[expose] public section
 
 /-!
 # Sums of two squares, Landherr's theorem and the Hasse principle for unitary cocycles

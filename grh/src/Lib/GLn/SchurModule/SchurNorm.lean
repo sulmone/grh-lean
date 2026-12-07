@@ -1,4 +1,8 @@
-import Lib.Adelic.AutomorphicForms.SmoothAlgebraicForms
+module
+
+public import Lib.Adelic.AutomorphicForms.SmoothAlgebraicForms
+
+@[expose] public section
 
 /-!
 # Norm bound for Schur matrices and basic facts on the weight representations

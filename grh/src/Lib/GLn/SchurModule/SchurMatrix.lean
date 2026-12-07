@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.MinorBasis
-import Lib.General.Groups.CongruenceSubgroups
+module
+
+public import Lib.GLn.SchurModule.MinorBasis
+public import Lib.General.Groups.CongruenceSubgroups
+
+@[expose] public section
 
 /-!
 # Schur matrices, the standard basis of ∇, its weights and the highest vector

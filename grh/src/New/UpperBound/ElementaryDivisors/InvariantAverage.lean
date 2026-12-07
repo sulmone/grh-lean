@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.Basic
-import Lib.General.Groups.BesselGroups
+module
+
+public import Lib.GLn.SchurModule.Basic
+public import Lib.General.Groups.BesselGroups
+
+@[expose] public section
 
 /-!
 # An average on polynomials in the entries of a matrix

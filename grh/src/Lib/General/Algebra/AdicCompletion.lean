@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Adic completeness: p-adic tools, extension by continuity, topological bases
@@ -250,7 +254,7 @@ from the I-adic completion of R to the J-adic completion of S. -/
 @[irreducible]
 def adicMap (h : I ≤ comap f J) : AdicCompletion I R →+* AdicCompletion J S :=
   -- the component in `S / J ^ n` is the image of the component in `R / I ^ n`
-  liftRingHom J (fun n ↦ (quotientMap (J ^ n) f (by grw [← le_comap_pow, ← h])).comp (evalₐ I n))
+  liftRingHom J (fun n ↦ (quotientMap (J ^ n) f (by grw [← le_comap_pow, ← h])).comp (evalₐ I n).toRingHom)
     fun {m n} hmn ↦ by
       -- these components are compatible because those of `x` are
       ext x

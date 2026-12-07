@@ -1,5 +1,9 @@
-import Lib.PadicComparison.Crystalline.ComparisonMap
-import Lib.PadicComparison.HodgeTate.PeriodMap
+module
+
+public import Lib.PadicComparison.Crystalline.ComparisonMap
+public import Lib.PadicComparison.HodgeTate.PeriodMap
+
+@[expose] public section
 
 /-!
 # Crystallinity of p-adic cohomology of charted proper schemes and Frobenius congruences

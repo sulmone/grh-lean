@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # Zeros of L(s, χ) and of L(1 − s, χ⁻¹)

@@ -1,5 +1,9 @@
-import Lib.PadicHodge.Crystalline.HodgeTateForms
-import Lib.PadicHodge.Kisin.Charts
+module
+
+public import Lib.PadicHodge.Crystalline.HodgeTateForms
+public import Lib.PadicHodge.Kisin.Charts
+
+@[expose] public section
 
 /-!
 # Witt coefficients, the Frobenius group action and existence of Kummer charts

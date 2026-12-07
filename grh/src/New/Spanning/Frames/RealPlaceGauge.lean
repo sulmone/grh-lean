@@ -1,10 +1,14 @@
-import Lib.CM.Sigma.Basic
-import Lib.DiscreteSeries.Bessel.FrameFibre
-import Lib.DiscreteSeries.Bruhat.FloorFibre
-import Lib.DiscreteSeries.Bruhat.SphereFibres
-import Lib.Weil.Construction.HeisenbergModel
-import New.Spanning.Bessel.Basic
-import New.Spanning.Frames.Correlations
+module
+
+public import Lib.CM.Sigma.Basic
+public import Lib.DiscreteSeries.Bessel.FrameFibre
+public import Lib.DiscreteSeries.Bruhat.FloorFibre
+public import Lib.DiscreteSeries.Bruhat.SphereFibres
+public import Lib.Weil.Construction.HeisenbergModel
+public import New.Spanning.Bessel.Basic
+public import New.Spanning.Frames.Correlations
+
+@[expose] public section
 
 /-!
 # Floor measures at the complex place: Haar measure, place datum and gauge
@@ -1082,6 +1086,18 @@ lemma RealPlaceSizes.smul_mem_closePairs (hF : RealPlaceSizes 𝔰 ρ s b) (hρ 
         rw [div_lt_one (by positivity)]
         linarith [le_self_pow₀ (a := L) (by linarith) four_ne_zero]
 
+lemma RealPlaceSizes.gauge_modulus_le (h4 : 4 ≤ L) (j : ℕ) (u : ℂˣ) (hu : ‖(u : ℂ)‖ ≤ L ^ j) :
+    Place.modulus (A := ℂ) u ≤ (ENNReal.ofReal L ^ 2) ^ j := by
+  simp (disch := positivity) [← ofReal_norm, pow_right_comm]
+  bound
+
+lemma RealPlaceSizes.gauge_volume_ofSize_le (h4 : 4 ≤ L) (j : ℕ) :
+    volume {x : ℂ | ‖x‖ ≤ L ^ j} ≤ (ENNReal.ofReal L ^ 2) ^ (j + 1) := by
+  simp (disch := positivity) [← mem_closedBall_zero_iff, -mem_closedBall]
+  grw [pi_le_four, h4]
+  ring_nf
+  bound
+
 /-- The gauge of scale `L ≥ ρ` for the place datum at `ℂ`: a number has size `j` if its modulus is
 at most `L ^ j`, and the constant whose powers bound moduli and volumes is the field `loss`, equal
 to `L²`. -/
@@ -1106,15 +1122,14 @@ def RealPlaceSizes.gauge (hρ : ρ ≤ L := by rfl) : Gauge hF.complexData := by
       levelUnit_mem_ofSize := by simpa using by linarith
       hasMatrixSize_basisMatrix := ?basis
       traceOne_div_mem_ofSize := ?trace
-      hasMatrixSize_boxSet := by
-              simp +contextual [HasMatrixSize, (norm_apply_le_l2_opNorm ..).trans, hρ.trans']
+      hasMatrixSize_boxSet := ?box
       mem_vecsOfSize_of_mem_closePairs := fun ω₁ ω₂ h_close ↦ ?close
       exists_unit_smul_mem_closePairs i _ :=
         ⟨(Units.mk0 ((L : ℂ) ^ (i + 2)) (by simpa using by linarith))⁻¹,
           by simp [abs_of_nonneg, h4.trans'],
           fun _ h₁ _ h₂ ↦ hF.smul_mem_closePairs hρ h₁ h₂⟩
-      modulus_le := ?md
-      volume_ofSize_le := ?vol
+      modulus_le := fun j u hu ↦ RealPlaceSizes.gauge_modulus_le h4 j u hu
+      volume_ofSize_le := fun j ↦ RealPlaceSizes.gauge_volume_ofSize_le h4 j
       two_mul_blockRank_le := by simp [hk, PlaceData.blockRank]
       exists_blockKernel := ?block
       exists_commonBound x _ y _ := hF.exists_isCommonBound hρ (fun _ ↦ rfl) x y }
@@ -1142,28 +1157,22 @@ def RealPlaceSizes.gauge (hρ : ρ ≤ L := by rfl) : Gauge hF.complexData := by
     simp
     bound
   case le =>
-    simp (disch := positivity)
-    bound [sq_nonneg (L - 1)]
+    rw [← ENNReal.ofReal_pow (by linarith), show (2 : ENNReal) = ENNReal.ofReal 2 by norm_num]
+    exact ENNReal.ofReal_le_ofReal (by nlinarith)
   case basis =>
     simp [HasMatrixSize, apply_ite, complexBasis, Pi.single_apply, Matrix.one_apply]
     grind [norm_add_le, norm_one, norm_I]
   case trace =>
     simp
     linarith
+  case box =>
+    simp +contextual [HasMatrixSize, (norm_apply_le_l2_opNorm ..).trans, hρ.trans']
   case close =>
     have h_entry (k : 𝔰.BesselIndex) : ‖ω₁ k‖ ≤ 1 ∧ ‖ω₂ k‖ ≤ 1 :=
       norm_apply_le_one_of_sq_add_sq_lt_one h_close k
     refine ⟨fun k ↦ ?_, fun k ↦ ?_⟩
     · simpa using (h_entry k).1.trans (by linarith)
     · simpa using (norm_sub_le_of_le (h_entry k).1 (h_entry k).2).trans (by linarith)
-  case md =>
-    simp (disch := positivity) [← ofReal_norm, pow_right_comm]
-    bound
-  case vol =>
-    simp (disch := positivity) [← mem_closedBall_zero_iff, -mem_closedBall]
-    grw [pi_le_four, h4]
-    ring_nf
-    bound
 
 /-- A number has size `j` in the gauge of scale `L` if and only if its modulus is at most
 `L ^ j`. -/

@@ -1,4 +1,8 @@
-import Lib.Weil.Periods.PointLattice
+module
+
+public import Lib.Weil.Periods.PointLattice
+
+@[expose] public section
 
 /-!
 # The string of a graded space as the powers `𝔢 ^ i`

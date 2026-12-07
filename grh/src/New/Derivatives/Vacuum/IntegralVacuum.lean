@@ -1,6 +1,10 @@
-import Lib.CM.FiniteLattices
-import Lib.Weil.Construction.CanonicalTheta
-import New.Derivatives.Vacuum.TightFrames
+module
+
+public import Lib.CM.FiniteLattices
+public import Lib.Weil.Construction.CanonicalTheta
+public import New.Derivatives.Vacuum.TightFrames
+
+@[expose] public section
 
 /-!
 # The integral vacuum θ°: integrality and bounds of its values, standard data at p

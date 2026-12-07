@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+module
+
+public import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+
+@[expose] public section
 
 /-!
 # The radius lemma: after Frobenius a frame is a constant basis times a unit over A

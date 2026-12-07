@@ -1,5 +1,9 @@
-import Lib.General.Analysis.HolomorphicIntegrals
-import Lib.Shimura.ComplexTheta.AppellHumbertData
+module
+
+public import Lib.General.Analysis.HolomorphicIntegrals
+public import Lib.Shimura.ComplexTheta.AppellHumbertData
+
+@[expose] public section
 
 /-!
 # Theta functions on complex tori: dimension formula, base points, multipliers

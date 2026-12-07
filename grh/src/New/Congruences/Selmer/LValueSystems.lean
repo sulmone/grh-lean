@@ -1,5 +1,9 @@
-import New.Congruences.Selmer.ClassSums
-import New.Congruences.Selmer.StickelbergerSystems
+module
+
+public import New.Congruences.Selmer.ClassSums
+public import New.Congruences.Selmer.StickelbergerSystems
+
+@[expose] public section
 
 /-!
 # The Stickelberger systems of the L-values

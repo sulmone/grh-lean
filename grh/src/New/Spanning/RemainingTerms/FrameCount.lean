@@ -1,5 +1,9 @@
-import Lib.GLn.SchurModule.Basic
-import New.Spanning.Unfolding.ReducedPoints
+module
+
+public import Lib.GLn.SchurModule.Basic
+public import New.Spanning.Unfolding.ReducedPoints
+
+@[expose] public section
 
 /-!
 # Frames of near terms: short shared vectors and moves between frames

@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.PadicLimitsValuation
+module
+
+public import Lib.General.NumberTheory.PadicLimitsValuation
+
+@[expose] public section
 
 /-!
 # The Gauss valuation of a polynomial over the ring of integers of ℚ̄_ℓ

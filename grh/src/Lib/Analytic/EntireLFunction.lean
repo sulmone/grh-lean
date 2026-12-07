@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.ImaginaryQuadraticField
+module
+
+public import Lib.General.NumberTheory.ImaginaryQuadraticField
+
+@[expose] public section
 
 /-!
 # Quadratic twists, polar functions and logarithmic derivatives of Dirichlet L-functions

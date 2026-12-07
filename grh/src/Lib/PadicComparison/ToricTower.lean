@@ -1,4 +1,8 @@
-import Lib.PadicComparison.Descent.AlmostDescent
+module
+
+public import Lib.PadicComparison.Descent.AlmostDescent
+
+@[expose] public section
 
 /-!
 # Wang sequence on C × Bℕ, lines, and root systems of units via periodic sequences
@@ -134,7 +138,7 @@ private def wangRetraction {X : Type 1} (t : X → X) : ℕ → X → FreeAbelia
 /-- The maps `(x, k) ↦ γ^k x` from `Y × ℕ` to `Y`, with `γ = shiftEnd Y 1`, are natural on
 C × Bℕ: a map `(f, j)` sends `(x, k)` to `(Y(f, 0) x, k + j)`, and `Y(f, j) ∘ γ^k` is
 `γ^(k + j) ∘ Y(f, 0)`. -/
-private lemma TimesBNat.shiftEnd_naturality {D D' : TimesBNat C} (f : D ⟶ D') :
+lemma TimesBNat.shiftEnd_naturality {D D' : TimesBNat C} (f : D ⟶ D') :
     (fst C ⋙ incl C ⋙ Y ⊗ natWithShift).map f ≫
         (↾fun x ↦ (shiftEnd Y x.2.down).asHom.app D'.1 x.1 :
           (fst C ⋙ incl C ⋙ Y ⊗ natWithShift).obj D' ⟶ Y.obj D') =

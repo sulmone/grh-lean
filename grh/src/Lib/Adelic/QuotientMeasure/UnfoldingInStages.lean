@@ -1,4 +1,8 @@
-import Lib.Adelic.QuotientMeasure.Basic
+module
+
+public import Lib.Adelic.QuotientMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Pushing forward quotient measures, unfolding in stages and vanishing criteria

@@ -1,5 +1,9 @@
-import New.OneLift.ComparisonOperator.DeterminantProducts
-import New.UpperBound.Kernels.ThetaLiftGauge
+module
+
+public import New.OneLift.ComparisonOperator.DeterminantProducts
+public import New.UpperBound.Kernels.ThetaLiftGauge
+
+@[expose] public section
 
 /-!
 # Rational equivariance, integrality and size of definite theta kernels

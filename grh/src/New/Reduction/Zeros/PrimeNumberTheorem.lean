@@ -1,6 +1,10 @@
-import Lib.Analytic.PrimeNumberTheorem.Tauberian
-import Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion
-import New.Reduction.Zeros.PrimeError
+module
+
+public import Lib.Analytic.PrimeNumberTheorem.Tauberian
+public import Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion
+public import New.Reduction.Zeros.PrimeError
+
+@[expose] public section
 
 /-!
 # The prime number theorem for the remainders `R_q`

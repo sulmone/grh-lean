@@ -1,5 +1,9 @@
-import Lib.LocalGL.Iwahori.QuadraticRelation
-import Lib.Shimura.HeckeTower.Model
+module
+
+public import Lib.LocalGL.Iwahori.QuadraticRelation
+public import Lib.Shimura.HeckeTower.Model
+
+@[expose] public section
 
 /-!
 # Test vectors, and the regular Hecke element that does not kill them

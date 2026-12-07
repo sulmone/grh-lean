@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.LeadingRows
+module
+
+public import Lib.GLn.SchurModule.LeadingRows
+
+@[expose] public section
 
 /-!
 # Branching from GL(n+1) to GL(n) × GL(1): the branching vector and the norm bound

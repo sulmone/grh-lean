@@ -1,5 +1,9 @@
-import New.Spanning.Frames.FixedLines
-import New.Spanning.MainTerm.SiegelTopBound
+module
+
+public import New.Spanning.Frames.FixedLines
+public import New.Spanning.MainTerm.SiegelTopBound
+
+@[expose] public section
 
 /-!
 # The sieve system at the finite places

@@ -1,5 +1,9 @@
-import New.UpperBound.Divisibility.MarkedPrimes
-import New.UpperBound.Objects.Rows
+module
+
+public import New.UpperBound.Divisibility.MarkedPrimes
+public import New.UpperBound.Objects.Rows
+
+@[expose] public section
 
 /-!
 # Characters of the lifts of the chain above the level N

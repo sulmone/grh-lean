@@ -1,7 +1,11 @@
-import Lib.General.Algebra.IntegralPowerSeries
-import New.Congruences.Lifting.CutExponentBounds
-import New.Congruences.Lifting.FewLowJumps
-import New.Congruences.Lifting.TameCharts
+module
+
+public import Lib.General.Algebra.IntegralPowerSeries
+public import New.Congruences.Lifting.CutExponentBounds
+public import New.Congruences.Lifting.FewLowJumps
+public import New.Congruences.Lifting.TameCharts
+
+@[expose] public section
 
 /-!
 # From sides to lattices: few low jumps, b-letters and tame types

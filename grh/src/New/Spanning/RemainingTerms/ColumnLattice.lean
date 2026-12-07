@@ -1,4 +1,8 @@
-import New.Spanning.RemainingTerms.FrameCount
+module
+
+public import New.Spanning.RemainingTerms.FrameCount
+
+@[expose] public section
 
 /-!
 # The covolume of the lattice of columns

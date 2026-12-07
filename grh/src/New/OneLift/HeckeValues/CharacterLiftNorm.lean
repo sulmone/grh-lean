@@ -1,4 +1,8 @@
-import New.Determinant.Norms.AdjointThetaLift
+module
+
+public import New.Determinant.Norms.AdjointThetaLift
+
+@[expose] public section
 
 /-!
 # The lift of a character and its squared norm as a Hecke L-value

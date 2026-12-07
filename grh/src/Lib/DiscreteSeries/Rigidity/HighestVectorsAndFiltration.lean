@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Holomorphic.HighestVectorExtension
-import Lib.General.LinearAlgebra.Eigenvalues
+module
+
+public import Lib.DiscreteSeries.Holomorphic.HighestVectorExtension
+public import Lib.General.LinearAlgebra.Eigenvalues
+
+@[expose] public section
 
 /-!
 # K-highest vectors, norm bounds, Casimir growth on the filtration, and analytic vectors

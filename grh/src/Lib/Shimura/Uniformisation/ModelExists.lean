@@ -1,5 +1,9 @@
-import Lib.Shimura.HeckeTower.Model
-import Lib.Shimura.Uniformisation.TorusModel
+module
+
+public import Lib.Shimura.HeckeTower.Model
+public import Lib.Shimura.Uniformisation.TorusModel
+
+@[expose] public section
 
 /-!
 # Every full complex object is modelled on a point (g, ℓ)

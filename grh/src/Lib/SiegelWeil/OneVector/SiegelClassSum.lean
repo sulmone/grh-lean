@@ -1,6 +1,10 @@
-import Lib.Analytic.EntireLFunction
-import Lib.SiegelWeil.Formula.WeilRange
-import Lib.Weil.MixedModel.AdaptedSplitting
+module
+
+public import Lib.Analytic.EntireLFunction
+public import Lib.SiegelWeil.Formula.WeilRange
+public import Lib.Weil.MixedModel.AdaptedSplitting
+
+@[expose] public section
 
 /-!
 # Siegel–Weil for one vector, Siegel's class sum formula and the ratio of masses

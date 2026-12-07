@@ -1,4 +1,8 @@
-import Lib.General.Geometry.LineBundles
+module
+
+public import Lib.General.Geometry.LineBundles
+
+@[expose] public section
 
 /-!
 # Projective space, linear systems and projective embeddings, with Segre and Veronese

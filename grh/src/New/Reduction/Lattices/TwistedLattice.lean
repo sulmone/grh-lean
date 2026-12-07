@@ -1,6 +1,10 @@
-import Lib.General.LinearAlgebra.GramDeterminant
-import New.Reduction.Lattices.Colength
-import New.Reduction.Lattices.Heights
+module
+
+public import Lib.General.LinearAlgebra.GramDeterminant
+public import New.Reduction.Lattices.Colength
+public import New.Reduction.Lattices.Heights
+
+@[expose] public section
 
 /-!
 # Twisted lattices

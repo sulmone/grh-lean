@@ -1,5 +1,9 @@
-import Lib.Weil.Periods.DescentVanishing
-import New.UpperBound.Objects.AuxiliaryPair
+module
+
+public import Lib.Weil.Periods.DescentVanishing
+public import New.UpperBound.Objects.AuxiliaryPair
+
+@[expose] public section
 
 /-!
 # The bottom of the tower: from the block datum to all data

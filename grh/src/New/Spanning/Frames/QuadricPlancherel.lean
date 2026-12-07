@@ -1,4 +1,8 @@
-import New.Spanning.Frames.QuadricVolumes
+module
+
+public import New.Spanning.Frames.QuadricVolumes
+
+@[expose] public section
 
 /-!
 # Plancherel's formula on quadrics

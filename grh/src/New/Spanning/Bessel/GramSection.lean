@@ -1,5 +1,9 @@
-import Lib.General.Analysis.HolomorphicIntegrals
-import New.Spanning.Bessel.Basic
+module
+
+public import Lib.General.Analysis.HolomorphicIntegrals
+public import New.Spanning.Bessel.Basic
+
+@[expose] public section
 
 /-!
 # The Gram section γ_Z of the frame Gram matrix map on the unitary group G₁

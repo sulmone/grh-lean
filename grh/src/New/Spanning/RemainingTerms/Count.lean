@@ -1,5 +1,9 @@
-import New.Spanning.RemainingTerms.Gain
-import New.Spanning.RemainingTerms.LatticesOfCorank
+module
+
+public import New.Spanning.RemainingTerms.Gain
+public import New.Spanning.RemainingTerms.LatticesOfCorank
+
+@[expose] public section
 
 /-!
 # The sum over pairs of near terms

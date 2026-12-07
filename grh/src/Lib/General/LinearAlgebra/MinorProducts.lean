@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.Defs
-import Lib.General.Analysis.HolomorphicIntegrals
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.Defs
+public import Lib.General.Analysis.HolomorphicIntegrals
+
+@[expose] public section
 
 /-!
 # Products of principal minors, Fischer's inequality and the Cauchy–Binet formula

@@ -1,8 +1,12 @@
-import New.UpperBound.Divisibility.ColengthAtLevel
-import New.UpperBound.Divisibility.MarkOperator
-import New.UpperBound.Divisibility.ValuationAtLevel
-import New.UpperBound.Divisibility.ValuationAtNonSplitPrimes
-import New.UpperBound.Size.Estimates
+module
+
+public import New.UpperBound.Divisibility.ColengthAtLevel
+public import New.UpperBound.Divisibility.MarkOperator
+public import New.UpperBound.Divisibility.ValuationAtLevel
+public import New.UpperBound.Divisibility.ValuationAtNonSplitPrimes
+public import New.UpperBound.Size.Estimates
+
+@[expose] public section
 
 /-!
 # The divisibility of the composite lift at each prime

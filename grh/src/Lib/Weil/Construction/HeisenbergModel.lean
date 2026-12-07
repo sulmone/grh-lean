@@ -1,4 +1,8 @@
-import Lib.General.Analysis.HolomorphicIntegrals
+module
+
+public import Lib.General.Analysis.HolomorphicIntegrals
+
+@[expose] public section
 
 /-!
 # Heisenberg cocycles, vacua, the reproducing model and Schur's lemma

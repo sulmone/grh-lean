@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.CupProductBound
+module
+
+public import New.Congruences.Lifting.CupProductBound
+
+@[expose] public section
 
 /-!
 # Jump windows, the gap condition and points of the sides of a Kummer chart

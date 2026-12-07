@@ -1,4 +1,8 @@
-import New.Congruences.Lifting.SafeMoves
+module
+
+public import New.Congruences.Lifting.SafeMoves
+
+@[expose] public section
 
 /-!
 # Deep points and scaled cup coboundaries for a gap below zero or nonpositive jumps

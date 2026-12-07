@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.FiniteAction
+module
+
+public import Lib.Weil.DualPair.FiniteAction
+
+@[expose] public section
 
 /-!
 # Semilinear maps intertwining the Weil action up to σΔ/Δ

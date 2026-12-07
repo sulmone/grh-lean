@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.Haar.TotalMass
-import Lib.General.Measure.FibreMeasure
+module
+
+public import Lib.DiscreteSeries.Haar.TotalMass
+public import Lib.General.Measure.FibreMeasure
+
+@[expose] public section
 
 /-!
 # The fibre measure of the Gram map

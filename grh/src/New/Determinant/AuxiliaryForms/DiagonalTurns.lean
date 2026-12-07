@@ -1,4 +1,8 @@
-import New.Determinant.AuxiliaryForms.Turns
+module
+
+public import New.Determinant.AuxiliaryForms.Turns
+
+@[expose] public section
 
 /-!
 # Turns on the diagonal, and the transfer of periods from the first path to the last

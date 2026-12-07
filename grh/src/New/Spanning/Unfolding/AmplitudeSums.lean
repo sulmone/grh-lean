@@ -1,5 +1,9 @@
-import New.Spanning.Bessel.Orthonormality
-import New.Spanning.Unfolding.CutoffIntegral
+module
+
+public import New.Spanning.Bessel.Orthonormality
+public import New.Spanning.Unfolding.CutoffIntegral
+
+@[expose] public section
 
 /-!
 # Sums of amplitudes over blocks

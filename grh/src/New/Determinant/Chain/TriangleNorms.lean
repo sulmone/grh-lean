@@ -1,4 +1,8 @@
-import New.UpperBound.Objects.RowChain
+module
+
+public import New.UpperBound.Objects.RowChain
+
+@[expose] public section
 
 /-!
 # Orders of block triangular groups and Gram forms of chains in triangles

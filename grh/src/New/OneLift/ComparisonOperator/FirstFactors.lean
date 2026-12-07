@@ -1,7 +1,11 @@
-import New.Determinant.Twist.FitTwists
-import New.OneLift.ComparisonOperator.LineCoordinates
-import New.UpperBound.Kernels.DefiniteKernelSize
-import New.UpperBound.Size.Estimates
+module
+
+public import New.Determinant.Twist.FitTwists
+public import New.OneLift.ComparisonOperator.LineCoordinates
+public import New.UpperBound.Kernels.DefiniteKernelSize
+public import New.UpperBound.Size.Estimates
+
+@[expose] public section
 
 /-!
 # The first factors: P_V along W_j and W^add, integrality and size

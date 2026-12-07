@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.GramMatrix
+module
+
+public import Lib.GLn.SchurModule.GramMatrix
+
+@[expose] public section
 
 /-!
 # Fillings whose columns begin with the leading rows

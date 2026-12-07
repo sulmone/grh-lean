@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.IdeleModulus
-import Lib.ClassField.LocalDuality.DualityInequality
-import Lib.ClassField.Places.TameInertia
+module
+
+public import Lib.Adelic.Adeles.IdeleModulus
+public import Lib.ClassField.LocalDuality.DualityInequality
+public import Lib.ClassField.Places.TameInertia
+
+@[expose] public section
 
 /-!
 # Local and global Artin maps, algebraic Hecke characters and tame inertia

@@ -1,5 +1,9 @@
-import New.Congruences.GaloisRepresentations.AttachedRepresentations
-import New.Congruences.Selmer.AuxiliaryPrimes
+module
+
+public import New.Congruences.GaloisRepresentations.AttachedRepresentations
+public import New.Congruences.Selmer.AuxiliaryPrimes
+
+@[expose] public section
 
 /-!
 # Main summands and conjugate self-dual representations from type polynomials

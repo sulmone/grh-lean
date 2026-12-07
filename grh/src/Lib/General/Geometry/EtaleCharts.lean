@@ -1,4 +1,8 @@
-import Lib.Cohomology.Etale.DenseSubfunctors
+module
+
+public import Lib.Cohomology.Etale.DenseSubfunctors
+
+@[expose] public section
 
 /-!
 # Functors of points on algebras: open subfunctors, étale charts, atlases, charted schemes

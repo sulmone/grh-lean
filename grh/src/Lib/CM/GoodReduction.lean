@@ -1,4 +1,8 @@
-import Lib.CM.Sigma.ThetaSections
+module
+
+public import Lib.CM.Sigma.ThetaSections
+
+@[expose] public section
 
 /-!
 # CM lattices as multiples of fractional ideals, and good reduction of CM curves

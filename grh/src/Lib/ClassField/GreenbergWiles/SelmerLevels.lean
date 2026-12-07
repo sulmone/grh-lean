@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.ExistenceTheorem
+module
+
+public import Lib.ClassField.Global.ExistenceTheorem
+
+@[expose] public section
 
 /-!
 # Selmer cocycles, N-units, split places and the equivariant S-unit theorem

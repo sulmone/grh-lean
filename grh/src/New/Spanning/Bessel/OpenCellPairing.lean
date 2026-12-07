@@ -1,4 +1,8 @@
-import New.Spanning.Bessel.OpenCellBound
+module
+
+public import New.Spanning.Bessel.OpenCellBound
+
+@[expose] public section
 
 /-!
 # One pairing on the open cell, at all places together

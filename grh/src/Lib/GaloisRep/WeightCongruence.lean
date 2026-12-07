@@ -1,5 +1,9 @@
-import Lib.Adelic.AutomorphicForms.PAdicGauge
-import Lib.GaloisRep.Pseudocharacter.Pseudorepresentations
+module
+
+public import Lib.Adelic.AutomorphicForms.PAdicGauge
+public import Lib.GaloisRep.Pseudocharacter.Pseudorepresentations
+
+@[expose] public section
 
 /-!
 # ℓ-adic models of algebraic forms and congruences that change the weight

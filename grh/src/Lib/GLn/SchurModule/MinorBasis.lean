@@ -1,4 +1,8 @@
-import Lib.GLn.SchurModule.Basic
+module
+
+public import Lib.GLn.SchurModule.Basic
+
+@[expose] public section
 
 /-!
 # A basis of minor products for Borel semi-invariants over any ring, by induction on rows

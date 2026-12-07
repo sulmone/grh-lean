@@ -1,5 +1,9 @@
-import Lib.Weil.Periods.PointLattice
-import New.UpperBound.Seesaw.EdgePairEvaluation
+module
+
+public import Lib.Weil.Periods.PointLattice
+public import New.UpperBound.Seesaw.EdgePairEvaluation
+
+@[expose] public section
 
 /-!
 # The shift at a nonzero constant term maps lattices into lattices

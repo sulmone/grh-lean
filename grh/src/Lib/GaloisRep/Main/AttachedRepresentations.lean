@@ -1,6 +1,10 @@
-import Lib.GLn.SchurModule.SchurNorm
-import Lib.PadicHodge.Characters
-import Lib.Weil.DualPair.FiniteAction
+module
+
+public import Lib.GLn.SchurModule.SchurNorm
+public import Lib.PadicHodge.Characters
+public import Lib.Weil.DualPair.FiniteAction
+
+@[expose] public section
 
 /-!
 # Attached Galois representations: traces, characteristic polynomials and rank one

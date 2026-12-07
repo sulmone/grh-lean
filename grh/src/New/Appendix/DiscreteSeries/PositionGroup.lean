@@ -1,5 +1,9 @@
-import New.Appendix.DiscreteSeries.Periods
-import New.Appendix.DiscreteSeries.StationaryPosition
+module
+
+public import New.Appendix.DiscreteSeries.Periods
+public import New.Appendix.DiscreteSeries.StationaryPosition
+
+@[expose] public section
 
 /-!
 # The group of a position

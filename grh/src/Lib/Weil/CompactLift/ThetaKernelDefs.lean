@@ -1,4 +1,8 @@
-import Lib.Weil.DualPair.WeilAction
+module
+
+public import Lib.Weil.DualPair.WeilAction
+
+@[expose] public section
 
 /-!
 # The jet matrix of a definite pair is a kernel for algebraic forms

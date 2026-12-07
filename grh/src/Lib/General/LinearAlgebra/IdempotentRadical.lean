@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.MatrixPolynomials
+module
+
+public import Lib.General.LinearAlgebra.MatrixPolynomials
+
+@[expose] public section
 
 /-!
 # The unipotent radical attached to an idempotent matrix

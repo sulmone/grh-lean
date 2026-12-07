@@ -1,5 +1,9 @@
-import Lib.General.LinearAlgebra.HermitianMatrices
-import Lib.General.Measure.HaarNormalisation
+module
+
+public import Lib.General.LinearAlgebra.HermitianMatrices
+public import Lib.General.Measure.HaarNormalisation
+
+@[expose] public section
 
 /-!
 # Cayley chart and an explicit Haar measure on the unitary group U(J)

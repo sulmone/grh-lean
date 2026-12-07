@@ -1,4 +1,8 @@
-import Lib.Shimura.AbelianScheme.Pairings
+module
+
+public import Lib.Shimura.AbelianScheme.Pairings
+
+@[expose] public section
 
 /-!
 # Lifts of morphisms to sections of line bundles, and theta structures on abelian schemes

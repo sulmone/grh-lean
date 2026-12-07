@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.Bessel.Basic
+module
+
+public import Lib.DiscreteSeries.Bessel.Basic
+
+@[expose] public section
 
 /-!
 # Traces and L² bounds for Bessel functions

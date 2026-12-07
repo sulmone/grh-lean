@@ -1,4 +1,8 @@
-import Lib.SiegelWeil.Tower.RealConeIntegral
+module
+
+public import Lib.SiegelWeil.Tower.RealConeIntegral
+
+@[expose] public section
 
 /-!
 # The test vector of the zeta integral

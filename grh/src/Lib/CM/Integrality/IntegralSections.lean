@@ -1,4 +1,8 @@
-import Lib.CM.FormalGroup.IntegralParameter
+module
+
+public import Lib.CM.FormalGroup.IntegralParameter
+
+@[expose] public section
 
 /-!
 # The integrality principle in one variable

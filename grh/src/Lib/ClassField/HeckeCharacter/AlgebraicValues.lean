@@ -1,7 +1,11 @@
-import Lib.ClassField.HeckeL.EulerProduct
-import Lib.ClassField.Local.ArtinMap
-import Lib.Cohomology.Etale.Basic
-import Lib.Weil.Construction.FiniteMultiplier
+module
+
+public import Lib.ClassField.HeckeL.EulerProduct
+public import Lib.ClassField.Local.ArtinMap
+public import Lib.Cohomology.Etale.Basic
+public import Lib.Weil.Construction.FiniteMultiplier
+
+@[expose] public section
 
 /-!
 # Values of algebraic Hecke characters

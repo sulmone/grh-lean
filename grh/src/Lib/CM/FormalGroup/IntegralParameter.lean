@@ -1,4 +1,8 @@
-import Lib.CM.Integrality.TorsionValues
+module
+
+public import Lib.CM.Integrality.TorsionValues
+
+@[expose] public section
 
 /-!
 # Integral series rings 𝔬[[T]], congruence parts of power series, a functional equation

@@ -1,7 +1,11 @@
-import Lib.GaloisRep.LocalGlobal.IwahoriCompatibility
-import Lib.GaloisRep.TaylorWiles
-import Lib.LocalGL.SphericalChainLemma
-import New.Congruences.FirstOrder.OnePrime
+module
+
+public import Lib.GaloisRep.LocalGlobal.IwahoriCompatibility
+public import Lib.GaloisRep.TaylorWiles
+public import Lib.LocalGL.SphericalChainLemma
+public import New.Congruences.FirstOrder.OnePrime
+
+@[expose] public section
 
 /-!
 # Tied traces and the dictionary at one auxiliary place

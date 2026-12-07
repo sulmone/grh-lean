@@ -1,4 +1,8 @@
-import New.Determinant.Exchange.MatchingPartners
+module
+
+public import New.Determinant.Exchange.MatchingPartners
+
+@[expose] public section
 
 /-!
 # The finite square law for theta lifts: special data, matched functions and Fourier form

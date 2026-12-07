@@ -1,4 +1,8 @@
-import Lib.ClassField.Global.CMSplittingCharacters
+module
+
+public import Lib.ClassField.Global.CMSplittingCharacters
+
+@[expose] public section
 
 /-!
 # Selmer groups unramified outside a set and cocycles of tamely ramified actions

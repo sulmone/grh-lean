@@ -1,5 +1,9 @@
-import Lib.General.Analysis.MeanValueAndTaylor
-import Lib.General.LinearAlgebra.PolarDecomposition
+module
+
+public import Lib.General.Analysis.MeanValueAndTaylor
+public import Lib.General.LinearAlgebra.PolarDecomposition
+
+@[expose] public section
 
 /-!
 # Exponentials in U(diag ε) and holomorphic extension of coefficients of highest vectors

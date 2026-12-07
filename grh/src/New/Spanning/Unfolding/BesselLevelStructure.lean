@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.LocalFactors
-import Lib.Shimura.HeckeTower.HeckeData
-import New.Spanning.Unfolding.Setup
+module
+
+public import Lib.Adelic.Adeles.LocalFactors
+public import Lib.Shimura.HeckeTower.HeckeData
+public import New.Spanning.Unfolding.Setup
+
+@[expose] public section
 
 /-!
 # Bessel data: level subgroup, Eichler maps and strong approximation for the unipotent group

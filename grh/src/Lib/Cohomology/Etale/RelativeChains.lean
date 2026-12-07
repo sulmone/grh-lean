@@ -1,5 +1,9 @@
-import Lib.Cohomology.Etale.DenseSubfunctors
-import Lib.Cohomology.Hodge.CupProduct
+module
+
+public import Lib.Cohomology.Etale.DenseSubfunctors
+public import Lib.Cohomology.Hodge.CupProduct
+
+@[expose] public section
 
 /-!
 # Relative chains ℤ[V]/ℤ[U]: local isomorphisms, transfer, excision and gluing

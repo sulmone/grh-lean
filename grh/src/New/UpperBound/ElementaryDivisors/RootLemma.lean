@@ -1,4 +1,8 @@
-import New.UpperBound.ElementaryDivisors.TwistingData
+module
+
+public import New.UpperBound.ElementaryDivisors.TwistingData
+
+@[expose] public section
 
 /-!
 # Gauss filtrations, Stepanov's count and the root lemma

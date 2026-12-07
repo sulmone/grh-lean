@@ -1,4 +1,8 @@
-import Lib.Weil.Construction.ThetaDictionary
+module
+
+public import Lib.Weil.Construction.ThetaDictionary
+
+@[expose] public section
 
 /-!
 # Fourier inversion for theta functions

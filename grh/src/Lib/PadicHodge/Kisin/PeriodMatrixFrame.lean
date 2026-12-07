@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+module
+
+public import Lib.PadicHodge.Kisin.PeriodMatrixBasis
+
+@[expose] public section
 
 /-!
 # The frame theorem for a period matrix, with Frobenius and Galois action on the frame

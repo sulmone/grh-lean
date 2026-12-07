@@ -1,5 +1,9 @@
-import Lib.ClassField.GaloisCohomology.ContinuousCocycles
-import Lib.General.Topology
+module
+
+public import Lib.ClassField.GaloisCohomology.ContinuousCocycles
+public import Lib.General.Topology
+
+@[expose] public section
 
 /-!
 # ℚ/ℤ, characters of profinite groups, and extension of homomorphisms
@@ -204,7 +208,7 @@ namespace QZChar
 to the character `G → ℚ/ℤ` obtained by composing with the embedding `ofZMod n`. -/
 noncomputable abbrev ofZModCocycle (n : ℕ) [NeZero n] :
     Z1 (Representation.trivial ℤ G (ZMod n)) →+ QZChar G :=
-  pairMapZ1 (ContinuousMonoidHom.id G) (ofZMod n).toIntLinearMap
+  pairMapZ1 (ContinuousMonoidHom.id G) (ofZMod n).toIntLinearMap (fun _ _ ↦ rfl)
 
 omit [IsTopologicalGroup G] in
 lemma continuous_val (χ : QZChar G) : Continuous χ.val :=

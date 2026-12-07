@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.OneVector.SiegelClassSum
-import New.Spanning.Bessel.FillingData
+module
+
+public import Lib.SiegelWeil.OneVector.SiegelClassSum
+public import New.Spanning.Bessel.FillingData
+
+@[expose] public section
 
 /-!
 # Masses of spheres and of frames

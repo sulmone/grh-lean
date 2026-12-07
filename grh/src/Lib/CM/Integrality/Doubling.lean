@@ -1,5 +1,9 @@
-import Lib.CM.Sigma.ThetaSections
-import Lib.General.Algebra.IntegralPowerSeries
+module
+
+public import Lib.CM.Sigma.ThetaSections
+public import Lib.General.Algebra.IntegralPowerSeries
+
+@[expose] public section
 
 /-!
 # Doubling formulas for θ and σ and the quartic forms of doubling

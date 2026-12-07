@@ -1,5 +1,9 @@
-import New.Congruences.FirstOrder.FittingBlock
-import New.Congruences.FirstOrder.TiedTraces
+module
+
+public import New.Congruences.FirstOrder.FittingBlock
+public import New.Congruences.FirstOrder.TiedTraces
+
+@[expose] public section
 
 /-!
 # The family of operators at the auxiliary places

@@ -1,4 +1,8 @@
-import Lib.ClassField.LocalDuality.KummerFiniteness
+module
+
+public import Lib.ClassField.LocalDuality.KummerFiniteness
+
+@[expose] public section
 
 /-!
 # The local invariant Br(k) ≅ Q/Z and its behaviour under restriction and maps of local fields
@@ -230,7 +234,8 @@ lemma pairMapH2_classOfInvariant_of_ordRat_eq (φ : Γ' →ₜ* Γ) (j : Ω →+
     (hj : ∀ (g : Γ') (x : Ω), j (φ g • x) = g • j x) {e f : ℕ} {w : (unitsModule Γ).H0}
     (hw_ord : ordRat k A w = 1) (he : ordRat k' A' ((Units.map j).toAdditive w.val) = e)
     (hf : residueCard k' A' = residueCard k A ^ f) (r : QZ) :
-    (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap) (classOfInvariant Γ k A r) =
+    (pairMapH2 (ρ := unitsRep) (ρ' := unitsRep) φ (Units.map (j : Ω →* Ω')).toAdditive.toIntLinearMap
+      (fun g m ↦ DiscreteUnits.ext (hj g m.toMul.val))) (classOfInvariant Γ k A r) =
       classOfInvariant Γ' k' A' ((e * f) • r) := by
   -- Write `r = χ σ` with `χ` unramified and `σ` a Frobenius, so the class is the cyclic class
   -- `(χ, w)`. Its image is the cyclic class of `χ ∘ φ` and `j w`; here `j w` has order `e`, and
@@ -258,7 +263,8 @@ lemma pairMapH2_classOfInvariant_of_ordRat_eq (φ : Γ' →ₜ* Γ) (j : Ω →+
   have h_cyc' : cyclicClass unitsRep χ' w' = (e : ℤ) • classOfInvariant Γ' k' A' (χ'.val τ) :=
     isClassOfInvariant_classOfInvariant.right χ' χ'_unr τ hτ w' e he
   -- The cocycles of both classes take the values `n • w` and `n • j w` with the same integers.
-  have h_map : (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap) (cyclicClass unitsRep χ w) =
+  have h_map : (pairMapH2 (ρ := unitsRep) (ρ' := unitsRep) φ (Units.map (j : Ω →* Ω')).toAdditive.toIntLinearMap
+      (fun g m ↦ DiscreteUnits.ext (hj g m.toMul.val))) (cyclicClass unitsRep χ w) =
       cyclicClass unitsRep χ' w' :=
     congrArg (Quotient.mk _) (Subtype.ext (funext fun _ ↦ map_zsmul _ _ _))
   rwa [h_cyc, h_cyc', one_zsmul, χ'_frob, natCast_zsmul, ← map_nsmul, ← mul_smul] at h_map
@@ -276,7 +282,8 @@ lemma pairMapH2_classOfInvariant {Γ' k' Ω' : Type} [Group Γ'] [TopologicalSpa
     (hj : ∀ (g : Γ') (x : Ω), j (φ g • x) = g • j x) {e f : ℕ} {w : (unitsModule Γ).H0}
     (he : ordRat k A w = 1 ∧ ordRat k' A' ((Units.map j).toAdditive w.val) = e)
     (hf : residueCard k' A' = residueCard k A ^ f) (r : QZ) :
-    (pairMapH2 φ (Units.map j).toAdditive.toIntLinearMap) (classOfInvariant Γ k A r) =
+    (pairMapH2 (ρ := unitsRep) (ρ' := unitsRep) φ (Units.map (j : Ω →* Ω')).toAdditive.toIntLinearMap
+      (fun g m ↦ DiscreteUnits.ext (hj g m.toMul.val))) (classOfInvariant Γ k A r) =
       classOfInvariant Γ' k' A' ((e * f) • r) :=
   pairMapH2_classOfInvariant_of_ordRat_eq φ j hA hj he.left he.right hf r
 

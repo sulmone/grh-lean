@@ -1,4 +1,8 @@
-import Lib.PadicHodge.Kisin.Charts
+module
+
+public import Lib.PadicHodge.Kisin.Charts
+
+@[expose] public section
 
 /-!
 # The ring S_B of a chart and extension of S-linear maps of A_inf to B^+

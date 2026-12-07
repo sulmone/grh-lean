@@ -1,7 +1,11 @@
-import New.Derivatives.Divisibility.NormalForm
-import New.Derivatives.FormalGroup.Exponent
-import New.Derivatives.FormalGroup.Resolution
-import New.Derivatives.Vacuum.TightFrames
+module
+
+public import New.Derivatives.Divisibility.NormalForm
+public import New.Derivatives.FormalGroup.Exponent
+public import New.Derivatives.FormalGroup.Resolution
+public import New.Derivatives.Vacuum.TightFrames
+
+@[expose] public section
 
 /-!
 # The normal form of theta products at non-split primes

@@ -1,5 +1,9 @@
-import New.Derivatives.Divisibility.Count
-import New.Derivatives.Sharpness.NearPairs
+module
+
+public import New.Derivatives.Divisibility.Count
+public import New.Derivatives.Sharpness.NearPairs
+
+@[expose] public section
 
 /-!
 # A lower bound for the divisibility bound by the gain

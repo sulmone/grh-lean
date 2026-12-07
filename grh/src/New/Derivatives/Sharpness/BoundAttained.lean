@@ -1,4 +1,8 @@
-import New.Derivatives.Sharpness.Cases
+module
+
+public import New.Derivatives.Sharpness.Cases
+
+@[expose] public section
 
 /-!
 # Sharpness of the valuation bound

@@ -1,6 +1,10 @@
-import Lib.ClassField.GaloisCohomology.TameSelmerCocycles
-import Lib.General.NumberTheory.PadicLimitsValuation
-import New.Congruences.Selmer.AuxiliaryPrimes
+module
+
+public import Lib.ClassField.GaloisCohomology.TameSelmerCocycles
+public import Lib.General.NumberTheory.PadicLimitsValuation
+public import New.Congruences.Selmer.AuxiliaryPrimes
+
+@[expose] public section
 
 /-!
 # Even classes and auxiliary places for Selmer cocycles

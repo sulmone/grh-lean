@@ -1,4 +1,8 @@
-import New.Spanning.Bessel.LargeFunction
+module
+
+public import New.Spanning.Bessel.LargeFunction
+
+@[expose] public section
 
 /-!
 # The Bessel function at a real place: decay and cut

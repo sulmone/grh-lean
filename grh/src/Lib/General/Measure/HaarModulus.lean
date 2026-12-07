@@ -1,4 +1,8 @@
-import Lib.General.LinearAlgebra.IntegralLattices
+module
+
+public import Lib.General.LinearAlgebra.IntegralLattices
+
+@[expose] public section
 
 /-!
 # Pushforward of Haar measures, the modulus of GL_n and the generalised index

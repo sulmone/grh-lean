@@ -1,5 +1,9 @@
-import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
-import New.Appendix.DiscreteSeries.MinorSecondOrder
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.CasimirEigenfunction
+public import New.Appendix.DiscreteSeries.MinorSecondOrder
+
+@[expose] public section
 
 /-!
 # One minor near the identity

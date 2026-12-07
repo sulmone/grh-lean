@@ -1,5 +1,9 @@
-import Lib.ClassField.Places.LocalFields
-import Lib.PadicHodge.PeriodRings.AxTheorem
+module
+
+public import Lib.ClassField.Places.LocalFields
+public import Lib.PadicHodge.PeriodRings.AxTheorem
+
+@[expose] public section
 
 /-!
 # Decomposition groups of places above p as Galois groups of local fields in ℚ̄_p

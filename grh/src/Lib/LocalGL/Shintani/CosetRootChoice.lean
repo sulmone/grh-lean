@@ -1,5 +1,9 @@
-import Lib.GaloisRep.Hilbert90.TameActions
-import Lib.LocalGL.Green.HallAlgebra
+module
+
+public import Lib.GaloisRep.Hilbert90.TameActions
+public import Lib.LocalGL.Green.HallAlgebra
+
+@[expose] public section
 
 /-!
 # Root choices in a coset, induction, and extension of invariant characters

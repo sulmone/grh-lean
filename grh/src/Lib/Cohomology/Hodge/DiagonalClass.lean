@@ -1,4 +1,8 @@
-import Lib.Cohomology.Hodge.GrothendieckSymbol
+module
+
+public import Lib.Cohomology.Hodge.GrothendieckSymbol
+
+@[expose] public section
 
 /-!
 # The Hodge class of the diagonal of a variety with an atlas, with its local description

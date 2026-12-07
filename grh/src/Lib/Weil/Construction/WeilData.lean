@@ -1,6 +1,10 @@
-import Lib.Adelic.Unitary.GramMatrix
-import Lib.ClassField.HeckeCharacter.Basic
-import Lib.Weil.Construction.HeisenbergModel
+module
+
+public import Lib.Adelic.Unitary.GramMatrix
+public import Lib.ClassField.HeckeCharacter.Basic
+public import Lib.Weil.Construction.HeisenbergModel
+
+@[expose] public section
 
 /-!
 # Splitting characters, Weil data, and the adelic Heisenberg cocycle and vacuum

@@ -1,4 +1,8 @@
-import New.Spanning.Frames.BesselVector
+module
+
+public import New.Spanning.Frames.BesselVector
+
+@[expose] public section
 
 /-!
 # Scaled orbital integrals of the finite Bessel vector on the floor group

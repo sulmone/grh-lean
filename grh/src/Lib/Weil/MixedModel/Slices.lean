@@ -1,7 +1,11 @@
-import Lib.SiegelWeil.Tower.LineTerms
-import Lib.Weil.DualPair.ThetaIntegrals
-import Lib.Weil.MixedModel.FockSections
-import Lib.Weil.TameGaussSum
+module
+
+public import Lib.SiegelWeil.Tower.LineTerms
+public import Lib.Weil.DualPair.ThetaIntegrals
+public import Lib.Weil.MixedModel.FockSections
+public import Lib.Weil.TameGaussSum
+
+@[expose] public section
 
 /-!
 # Real, named and finite slices of data in the mixed model of an adapted splitting
@@ -115,8 +119,13 @@ noncomputable def _root_.New.Space.Splitting.IsAdapted.mixedModel (h : D.IsAdapt
   -- `T` is the map of Fock spaces with `D.zeroTerm (V.integrated v f) = V₀.integrated (T v)
   -- (D.zeroTerm (V.projReal f))` (`hT`). The two laws of `slice` are tested against such vectors by
   -- `eq_of_integrated_zeroTerm_eq`.
-  choose T hT using by simpa [↓ Splitting.slice] using h.exists_apply_zero_omega_integrated_eq
-                         isMixedLaw_slice
+  let h_ex := h.exists_apply_zero_omega_integrated_eq isMixedLaw_slice
+  let T := h_ex.choose
+  have hT (v : fockSpace (realSigns E s)) (f : 𝒮 V) :
+      D.zeroTerm (V.integrated v f) = V₀.integrated (T v) (D.zeroTerm (V.projReal f)) := by
+    have h_one (x : 𝒮 V) : D.zeroTerm x = D.slice 0 (V.ω 1 x) := by simp [D.slice_zero]
+    rw [h_one, h_one]
+    exact h_ex.choose_spec v f
   refine
     { L := realMatrix (D.lAdelic * t⁻¹.1ᴴ)
       K := realMatrix (D.kAdelic * t.1)

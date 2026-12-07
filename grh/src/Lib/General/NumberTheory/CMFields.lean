@@ -1,4 +1,8 @@
-import Lib.Adelic.Adeles.IdeleModulus
+module
+
+public import Lib.Adelic.Adeles.IdeleModulus
+
+@[expose] public section
 
 /-!
 # Criteria for CM fields

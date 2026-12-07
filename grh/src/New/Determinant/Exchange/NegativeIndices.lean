@@ -1,4 +1,8 @@
-import Lib.Weil.Periods.DescentVanishing
+module
+
+public import Lib.Weil.Periods.DescentVanishing
+
+@[expose] public section
 
 /-!
 # Theta coefficients vanish off negative forms

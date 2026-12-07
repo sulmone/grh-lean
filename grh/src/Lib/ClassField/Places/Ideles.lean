@@ -1,6 +1,10 @@
-import Lib.Adelic.Adeles.StrongApproximation
-import Lib.General.Groups.ProfiniteCharacters
-import Lib.General.Measure.HaarModulus
+module
+
+public import Lib.Adelic.Adeles.StrongApproximation
+public import Lib.General.Groups.ProfiniteCharacters
+public import Lib.General.Measure.HaarModulus
+
+@[expose] public section
 
 /-!
 # Finite ideles, principal ideles and the class group; finite index of open subgroups

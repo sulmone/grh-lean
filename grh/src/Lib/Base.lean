@@ -1,4 +1,8 @@
-import Lib.Speed
+module
+
+public import Lib.Speed
+
+@[expose] public section
 
 /-!
 # The adjoint of a matrix for the Hermitian dot product

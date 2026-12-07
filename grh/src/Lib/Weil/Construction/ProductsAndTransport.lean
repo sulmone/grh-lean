@@ -1,4 +1,8 @@
-import Lib.Weil.Construction.VacuumProjections
+module
+
+public import Lib.Weil.Construction.VacuumProjections
+
+@[expose] public section
 
 /-!
 # Products of data along a splitting of coordinates, and changes of coordinates

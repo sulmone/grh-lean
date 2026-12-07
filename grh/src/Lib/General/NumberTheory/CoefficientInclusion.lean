@@ -1,4 +1,8 @@
-import Lib.General.NumberTheory.GaussValuation
+module
+
+public import Lib.General.NumberTheory.GaussValuation
+
+@[expose] public section
 
 /-!
 # Coefficient rings inside the ring of all integral elements

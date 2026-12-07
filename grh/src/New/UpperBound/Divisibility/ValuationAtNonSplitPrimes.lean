@@ -1,5 +1,9 @@
-import New.UpperBound.Divisibility.ChainValuation
-import New.UpperBound.Objects.CharactersAtLevel
+module
+
+public import New.UpperBound.Divisibility.ChainValuation
+public import New.UpperBound.Objects.CharactersAtLevel
+
+@[expose] public section
 
 /-!
 # Valuations of lifts at non-split primes

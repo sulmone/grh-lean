@@ -1,4 +1,8 @@
-import New.Congruences.Selmer.Count
+module
+
+public import New.Congruences.Selmer.Count
+
+@[expose] public section
 
 /-!
 # Reciprocity at conjugate primes

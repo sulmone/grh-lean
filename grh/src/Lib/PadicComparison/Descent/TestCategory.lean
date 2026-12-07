@@ -1,5 +1,9 @@
-import Lib.Cohomology.Etale.Basic
-import Lib.PadicHodge.PeriodRings.Ainf
+module
+
+public import Lib.Cohomology.Etale.Basic
+public import Lib.PadicHodge.PeriodRings.Ainf
+
+@[expose] public section
 
 /-!
 # Divided power ideal, p-adic test rings, tilt, Witt vectors and reduction modulo p

@@ -1,4 +1,8 @@
-import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
+module
+
+public import Lib.DiscreteSeries.FlenstedJensen.SquareIntegrability
+
+@[expose] public section
 
 /-!
 # The holomorphic model function and discrete series coefficients in the holomorphic chamber

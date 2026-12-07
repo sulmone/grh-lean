@@ -1,8 +1,12 @@
-import Lib.Adelic.AutomorphicForms.PAdicGauge
-import Lib.CM.ChowlaSelberg
-import Lib.Shimura.Uniformisation.HolomorphicFamilies
-import Lib.Weil.Construction.FourierInversion
-import New.Derivatives.Field.WeilData
+module
+
+public import Lib.Adelic.AutomorphicForms.PAdicGauge
+public import Lib.CM.ChowlaSelberg
+public import Lib.Shimura.Uniformisation.HolomorphicFamilies
+public import Lib.Weil.Construction.FourierInversion
+public import New.Derivatives.Field.WeilData
+
+@[expose] public section
 
 /-!
 # Scale of theta Taylor series, tight frames, jet series along lines

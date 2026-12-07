@@ -1,5 +1,9 @@
-import New.Congruences.GaloisRepresentations.SelmerHypotheses
-import New.Congruences.LocalLoss.CrystallineCocycles
+module
+
+public import New.Congruences.GaloisRepresentations.SelmerHypotheses
+public import New.Congruences.LocalLoss.CrystallineCocycles
+
+@[expose] public section
 
 /-!
 # Tame classes from roots of unity and lattices read at a place above ℓ

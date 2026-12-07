@@ -1,4 +1,8 @@
-import New.UpperBound.Divisibility.HeckeEdges
+module
+
+public import New.UpperBound.Divisibility.HeckeEdges
+
+@[expose] public section
 
 /-!
 # Elementary divisors of one scaled Hecke operator on the integral source forms

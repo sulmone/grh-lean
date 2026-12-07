@@ -1,4 +1,8 @@
-import Lib.Cohomology.ProjectiveLine.ChernClass
+module
+
+public import Lib.Cohomology.ProjectiveLine.ChernClass
+
+@[expose] public section
 
 /-!
 # Integration over ℙ¹, compared cohomology theories, and moving kernel classes in (ℙ¹)^d

@@ -1,5 +1,9 @@
-import Lib.Weil.Periods.StringPowers
-import New.UpperBound.Seesaw.AdmissibleCombinations
+module
+
+public import Lib.Weil.Periods.StringPowers
+public import New.UpperBound.Seesaw.AdmissibleCombinations
+
+@[expose] public section
 
 /-!
 # The standard lattice of a graded space, line by line

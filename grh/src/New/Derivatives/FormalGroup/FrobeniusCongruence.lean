@@ -1,4 +1,8 @@
-import Lib.CM.FormalGroup.FormalParameter
+module
+
+public import Lib.CM.FormalGroup.FormalParameter
+
+@[expose] public section
 
 /-!
 # Frobenius congruence for `θ` and the coefficient of `z ^ (p - 1)` in `x`

@@ -1,5 +1,9 @@
-import Lib.Adelic.Unitary.RationalPoints
-import Lib.General.NumberTheory.SUnitsAndClassNumber
+module
+
+public import Lib.Adelic.Unitary.RationalPoints
+public import Lib.General.NumberTheory.SUnitsAndClassNumber
+
+@[expose] public section
 
 /-!
 # Transference, first minima and short bases of lattices of hermitian spaces

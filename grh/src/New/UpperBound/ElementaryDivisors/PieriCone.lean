@@ -1,4 +1,8 @@
-import Lib.Base
+module
+
+public import Lib.Base
+
+@[expose] public section
 
 /-!
 # The Pieri cone, the step map and the slab: interlacing and volume of the cone

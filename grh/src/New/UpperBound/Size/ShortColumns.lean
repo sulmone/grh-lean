@@ -1,7 +1,11 @@
-import Lib.CM.FormalGroup.PrimeNotation
-import Lib.GLn.Dual
-import New.UpperBound.Kernels.JetConjugatesAndBounds
-import New.UpperBound.Objects.Columns
+module
+
+public import Lib.CM.FormalGroup.PrimeNotation
+public import Lib.GLn.Dual
+public import New.UpperBound.Kernels.JetConjugatesAndBounds
+public import New.UpperBound.Objects.Columns
+
+@[expose] public section
 
 /-!
 # Prime-by-prime divisibility measures; short forms span the ramified source forms

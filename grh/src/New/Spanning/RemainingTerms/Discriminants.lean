@@ -1,5 +1,9 @@
-import Lib.SiegelWeil.Mass
-import New.Spanning.RemainingTerms.SiegelLemma
+module
+
+public import Lib.SiegelWeil.Mass
+public import New.Spanning.RemainingTerms.SiegelLemma
+
+@[expose] public section
 
 /-!
 # Discriminants of lattices and sums over sublattices

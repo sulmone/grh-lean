@@ -1,4 +1,8 @@
-import Lib.Shimura.GoodReduction.TorsionSizes
+module
+
+public import Lib.Shimura.GoodReduction.TorsionSizes
+
+@[expose] public section
 
 /-!
 # Orthogonality of theta translates and balls of integral theta functions
